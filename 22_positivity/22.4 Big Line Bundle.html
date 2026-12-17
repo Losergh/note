@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-12">
+<meta name="dcterms.date" content="2026-12-17">
 
 <title>22.4 Big Line Bundles – Math Notes</title>
 <style>
@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ece319cf83569c875f03cf0888487a42.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -474,7 +474,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 12, 2026</p>
+      <p class="date">December 17, 2026</p>
     </div>
   </div>
   
@@ -497,10 +497,10 @@ a \cdot m^\kappa \le h^0(X, L^{\otimes m}) \le A \cdot m^\kappa
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>Replacing <span class="math inline">\(L\)</span> by <span class="math inline">\(L^{\otimes e(L)}\)</span>, we may assume without loss of generality that the exponent <span class="math inline">\(e(L) = 1\)</span>. Passing to the Iitaka fibration model <span class="math inline">\(X_\infty \to Y\)</span>, we may assume <span class="math inline">\(X = X_\infty\)</span> and <span class="math inline">\(L = L_\infty\)</span>. By Hironaka’s resolution of singularities, there exists a projective birational morphism <span class="math inline">\(f: \widetilde{X} \to X\)</span> with <span class="math inline">\(\widetilde{X}\)</span> smooth. Because <span class="math inline">\(f\)</span> is projective, birational, and surjective between normal varieties, <span class="math inline">\(f\)</span> is an algebraic fiber space (<strong>?@prp-afs-function-fields</strong>). Hence <span class="math inline">\(h^0(X, L^{\otimes m}) = h^0(\widetilde{X}, f^* L^{\otimes m})\)</span>. Thus, we may assume <span class="math inline">\(X\)</span> is smooth.</p>
-<p><strong>Lower Bound:</strong> By the construction of the Iitaka fibration (<strong>?@cor-iitaka-fibers</strong>), there exists an ample line bundle <span class="math inline">\(B\)</span> on <span class="math inline">\(Y\)</span> and an integer <span class="math inline">\(m_0 \gg 0\)</span> such that <span class="math inline">\(L^{\otimes m_0} \otimes \phi^* B^\vee\)</span> has a non-zero global section. For any <span class="math inline">\(\ell \ge 1\)</span>, multiplication by this section yields: <span class="math display">\[
+<p>Replacing <span class="math inline">\(L\)</span> by <span class="math inline">\(L^{\otimes e(L)}\)</span>, we may assume without loss of generality that the exponent <span class="math inline">\(e(L) = 1\)</span>. Passing to the Iitaka fibration model <span class="math inline">\(X_\infty \to Y\)</span>, we may assume <span class="math inline">\(X = X_\infty\)</span> and <span class="math inline">\(L = L_\infty\)</span>. By Hironaka’s resolution of singularities, there exists a projective birational morphism <span class="math inline">\(f: \widetilde{X} \to X\)</span> with <span class="math inline">\(\widetilde{X}\)</span> smooth. Because <span class="math inline">\(f\)</span> is projective, birational, and surjective between normal varieties, <span class="math inline">\(f\)</span> is an algebraic fiber space (<a href="22.3 Itaka Fibration.html#prp-afs-function-fields" class="theorem-ref">Proposition 22.3.5</a>). Hence <span class="math inline">\(h^0(X, L^{\otimes m}) = h^0(\widetilde{X}, f^* L^{\otimes m})\)</span>. Thus, we may assume <span class="math inline">\(X\)</span> is smooth.</p>
+<p><strong>Lower Bound:</strong> By the construction of the Iitaka fibration (<a href="22.3 Itaka Fibration.html#cor-iitaka-fibers" class="theorem-ref">Corollary 22.3.12</a>), there exists an ample line bundle <span class="math inline">\(B\)</span> on <span class="math inline">\(Y\)</span> and an integer <span class="math inline">\(m_0 \gg 0\)</span> such that <span class="math inline">\(L^{\otimes m_0} \otimes \phi^* B^\vee\)</span> has a non-zero global section. For any <span class="math inline">\(\ell \ge 1\)</span>, multiplication by this section yields: <span class="math display">\[
 H^0(Y, B^{\otimes \ell}) \cong H^0(X, \phi^* B^{\otimes \ell}) \hookrightarrow H^0(X, L^{\otimes \ell m_0}).
-\]</span> By Asymptotic Riemann-Roch I (<strong>?@thm-asymptotic-rr-1</strong>) on <span class="math inline">\(Y\)</span> (where <span class="math inline">\(\dim Y = \kappa\)</span>), <span class="math display">\[
+\]</span> By Asymptotic Riemann-Roch I (<a href="22.0 Preliminaries.html#thm-asymptotic-rr-1" class="theorem-ref">Theorem 22.0.14</a>) on <span class="math inline">\(Y\)</span> (where <span class="math inline">\(\dim Y = \kappa\)</span>), <span class="math display">\[
 h^0(X, L^{\otimes \ell m_0}) \ge h^0(Y, B^{\otimes \ell}) = \frac{(B^\kappa)}{\kappa!} \ell^\kappa + O(\ell^{\kappa-1}) \ge a' \cdot \ell^\kappa
 \]</span> for some <span class="math inline">\(a' &gt; 0\)</span> and all <span class="math inline">\(\ell \gg 0\)</span>. Choose a system of representatives <span class="math inline">\(k_1, \dots, k_{m_0} \in N(X, L)\)</span> for the congruence classes modulo <span class="math inline">\(m_0\)</span>. For any <span class="math inline">\(m \in N(X, L)\)</span> with <span class="math inline">\(m \gg 0\)</span>, write <span class="math inline">\(m = \ell m_0 + k_i\)</span>. Then: <span class="math display">\[
 h^0(X, L^{\otimes m}) \ge h^0(X, L^{\otimes \ell m_0}) \ge a' \left(\frac{m - k_i}{m_0}\right)^\kappa \ge a \cdot m^\kappa.
@@ -508,7 +508,7 @@ h^0(X, L^{\otimes m}) \ge h^0(X, L^{\otimes \ell m_0}) \ge a' \left(\frac{m - k_
 <p><strong>Upper Bound:</strong> Fix <span class="math inline">\(u \in N(X, L)\)</span> and choose an effective divisor <span class="math inline">\(D \in |L^{\otimes u}|\)</span>. Since <span class="math inline">\(X\)</span> is smooth, <span class="math inline">\(\operatorname{CaCl}(X) = \operatorname{WDiv}(X)\)</span>. Write <span class="math inline">\(D = \sum a_i W_i\)</span> and decompose <span class="math inline">\(D = D_v + D_h\)</span> into vertical and horizontal components: <span class="math display">\[
 D_v := \sum_{\phi(W_i) \subsetneq Y} a_i W_i, \qquad D_h := \sum_{\phi(W_i) = Y} a_i W_i.
 \]</span></p>
-<p><em>Claim:</em> <span class="math inline">\(H^0(X, \mathcal{O}_X(m D_v)) = H^0(X, \mathcal{O}_X(m D))\)</span> for all <span class="math inline">\(m \ge 0\)</span>. Suppose toward a contradiction that there exists a sequence <span class="math inline">\(m_n \to \infty\)</span> with sections <span class="math inline">\(s_n \in H^0(X, \mathcal{O}_X(m_n D)) \setminus H^0(X, \mathcal{O}_X(m_n D_v))\)</span>. Then <span class="math inline">\(C_n := \operatorname{div}(s_n) + m_n D \ge 0\)</span>, but <span class="math inline">\(C_n - m_n D_h \not\ge 0\)</span>. For a very general point <span class="math inline">\(y \in Y\)</span>, the fiber <span class="math inline">\(F = X_y\)</span> is smooth, <span class="math inline">\(\dim F = \dim X - \kappa\)</span>, and <span class="math inline">\(F \cap \operatorname{Supp}(D_v) = \emptyset\)</span>. Thus <span class="math inline">\(L^{\otimes m u}|_F \cong \mathcal{O}_F(m D_h|_F)\)</span>. Restriction gives non-trivial sections <span class="math inline">\(s_n|_F \in H^0(F, \mathcal{O}_F(m_n D_h|_F))\)</span> that are not constant multiples of the canonical section. This implies <span class="math inline">\(h^0(F, L^{\otimes m_n u}|_F) \ge 2\)</span>, contradicting <strong>?@cor-iitaka-fibers</strong> (<span class="math inline">\(\kappa(F, L|_F) = 0\)</span>).</p>
+<p><em>Claim:</em> <span class="math inline">\(H^0(X, \mathcal{O}_X(m D_v)) = H^0(X, \mathcal{O}_X(m D))\)</span> for all <span class="math inline">\(m \ge 0\)</span>. Suppose toward a contradiction that there exists a sequence <span class="math inline">\(m_n \to \infty\)</span> with sections <span class="math inline">\(s_n \in H^0(X, \mathcal{O}_X(m_n D)) \setminus H^0(X, \mathcal{O}_X(m_n D_v))\)</span>. Then <span class="math inline">\(C_n := \operatorname{div}(s_n) + m_n D \ge 0\)</span>, but <span class="math inline">\(C_n - m_n D_h \not\ge 0\)</span>. For a very general point <span class="math inline">\(y \in Y\)</span>, the fiber <span class="math inline">\(F = X_y\)</span> is smooth, <span class="math inline">\(\dim F = \dim X - \kappa\)</span>, and <span class="math inline">\(F \cap \operatorname{Supp}(D_v) = \emptyset\)</span>. Thus <span class="math inline">\(L^{\otimes m u}|_F \cong \mathcal{O}_F(m D_h|_F)\)</span>. Restriction gives non-trivial sections <span class="math inline">\(s_n|_F \in H^0(F, \mathcal{O}_F(m_n D_h|_F))\)</span> that are not constant multiples of the canonical section. This implies <span class="math inline">\(h^0(F, L^{\otimes m_n u}|_F) \ge 2\)</span>, contradicting <a href="22.3 Itaka Fibration.html#cor-iitaka-fibers" class="theorem-ref">Corollary 22.3.12</a> (<span class="math inline">\(\kappa(F, L|_F) = 0\)</span>).</p>
 <p>Using the Claim, write <span class="math inline">\(D_v = \sum a_i E_i\)</span> with <span class="math inline">\(\phi(E_i) \subsetneq Y\)</span>. Choose an ample effective divisor <span class="math inline">\(H\)</span> on <span class="math inline">\(Y\)</span> and <span class="math inline">\(b \gg 0\)</span> such that <span class="math inline">\(B := b H\)</span> satisfies <span class="math inline">\(\operatorname{Supp}(B) \supseteq \bigcup \phi(E_i)\)</span>. Then <span class="math inline">\(\phi^* B \ge D_v\)</span> after scaling. Thus: <span class="math display">\[
 h^0(X, \mathcal{O}_X(m D)) = h^0(X, \mathcal{O}_X(m D_v)) \le h^0(X, \mathcal{O}_X(m r \phi^* B)) = h^0(Y, \mathcal{O}_Y(m r B)) \le A' \cdot m^\kappa.
 \]</span> For general <span class="math inline">\(m \gg 0\)</span>, write <span class="math inline">\(m = u r - q\)</span> with <span class="math inline">\(q \in N(X, L)\)</span>, which yields <span class="math inline">\(h^0(X, L^{\otimes m}) \le h^0(X, L^{\otimes u r}) \le A \cdot m^\kappa\)</span>.</p>
@@ -525,7 +525,7 @@ h^0(X, \mathcal{O}_X(mD)) \ge C \cdot m^n \quad \text{for all } m \in N(X, D), \
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>If <span class="math inline">\(X\)</span> is normal, this is immediate from <strong>?@prp-bounds-h0</strong> by setting <span class="math inline">\(\kappa(X, D) = n\)</span>. In general, let <span class="math inline">\(\nu: X^\nu \to X\)</span> be the normalization and <span class="math inline">\(D^\nu = \nu^* D\)</span>. The exact sequence <span class="math inline">\(0 \to \mathcal{O}_X \to \nu_* \mathcal{O}_{X^\nu} \to \mathcal{C} \to 0\)</span> has <span class="math inline">\(\dim \operatorname{Supp}(\mathcal{C}) \le n - 1\)</span>. Tensoring with <span class="math inline">\(\mathcal{O}_X(mD)\)</span> yields: <span class="math display">\[
+<p>If <span class="math inline">\(X\)</span> is normal, this is immediate from <a href="#prp-bounds-h0" class="theorem-ref">Proposition 22.4.0</a> by setting <span class="math inline">\(\kappa(X, D) = n\)</span>. In general, let <span class="math inline">\(\nu: X^\nu \to X\)</span> be the normalization and <span class="math inline">\(D^\nu = \nu^* D\)</span>. The exact sequence <span class="math inline">\(0 \to \mathcal{O}_X \to \nu_* \mathcal{O}_{X^\nu} \to \mathcal{C} \to 0\)</span> has <span class="math inline">\(\dim \operatorname{Supp}(\mathcal{C}) \le n - 1\)</span>. Tensoring with <span class="math inline">\(\mathcal{O}_X(mD)\)</span> yields: <span class="math display">\[
 h^0(X, \mathcal{O}_X(mD)) \le h^0(X^\nu, \mathcal{O}_{X^\nu}(m D^\nu)) \le h^0(X, \mathcal{O}_X(mD)) + O(m^{n-1}).
 \]</span> Hence the maximal growth rate <span class="math inline">\(m^n\)</span> on <span class="math inline">\(X^\nu\)</span> is equivalent to that on <span class="math inline">\(X\)</span>.</p>
 </div>
@@ -543,7 +543,7 @@ H^0(X, \mathcal{O}_X(mD - F)) \neq 0 \quad \text{for all } m \in N(X, D) \text{ 
 <div class="proof-body">
 <p>Consider the standard restriction sequence: <span class="math display">\[
 0 \longrightarrow \mathcal{O}_X(mD - F) \longrightarrow \mathcal{O}_X(mD) \longrightarrow \mathcal{O}_F(mD) \longrightarrow 0.
-\]</span> By <strong>?@lem-bigness-growth</strong>, <span class="math inline">\(h^0(X, \mathcal{O}_X(mD)) \ge C \cdot m^n\)</span> for some <span class="math inline">\(C &gt; 0\)</span>. Because <span class="math inline">\(\dim F = n - 1\)</span>, the growth of global sections on <span class="math inline">\(F\)</span> is bounded by: <span class="math display">\[
+\]</span> By <a href="#lem-bigness-growth" class="theorem-ref">Lemma 22.4.1</a>, <span class="math inline">\(h^0(X, \mathcal{O}_X(mD)) \ge C \cdot m^n\)</span> for some <span class="math inline">\(C &gt; 0\)</span>. Because <span class="math inline">\(\dim F = n - 1\)</span>, the growth of global sections on <span class="math inline">\(F\)</span> is bounded by: <span class="math display">\[
 h^0(F, \mathcal{O}_F(mD)) \le C' \cdot m^{n-1}.
 \]</span> For <span class="math inline">\(m \gg 0\)</span>, <span class="math inline">\(C m^n &gt; C' m^{n-1}\)</span>, forcing the restriction map to have a non-trivial kernel. Thus <span class="math inline">\(H^0(X, \mathcal{O}_X(mD - F)) \neq 0\)</span>.</p>
 </div>
@@ -564,7 +564,7 @@ h^0(F, \mathcal{O}_F(mD)) \le C' \cdot m^{n-1}.
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
 <ul>
-<li><span class="math inline">\((1) \implies (2)\)</span>: Fix <span class="math inline">\(r \gg 0\)</span> such that <span class="math inline">\(r A \sim H_r\)</span> and <span class="math inline">\((r+1)A \sim H_{r+1}\)</span> are effective. By Kodaira’s Lemma (<strong>?@prp-kodaira-lemma</strong>), <span class="math inline">\(H^0(X, \mathcal{O}_X(mD - H_{r+1})) \neq 0\)</span> for <span class="math inline">\(m \gg 0\)</span>. Hence <span class="math inline">\(m D \sim H_{r+1} + N' \sim A + (H_r + N')\)</span>. Setting <span class="math inline">\(N = H_r + N'\)</span> gives the result.</li>
+<li><span class="math inline">\((1) \implies (2)\)</span>: Fix <span class="math inline">\(r \gg 0\)</span> such that <span class="math inline">\(r A \sim H_r\)</span> and <span class="math inline">\((r+1)A \sim H_{r+1}\)</span> are effective. By Kodaira’s Lemma (<a href="#prp-kodaira-lemma" class="theorem-ref">Proposition 22.4.2</a>), <span class="math inline">\(H^0(X, \mathcal{O}_X(mD - H_{r+1})) \neq 0\)</span> for <span class="math inline">\(m \gg 0\)</span>. Hence <span class="math inline">\(m D \sim H_{r+1} + N' \sim A + (H_r + N')\)</span>. Setting <span class="math inline">\(N = H_r + N'\)</span> gives the result.</li>
 <li><span class="math inline">\((2) \implies (3) \implies (4)\)</span>: Trivial.</li>
 <li><span class="math inline">\((4) \implies (1)\)</span>: If <span class="math inline">\(m D \equiv_{\mathrm{num}} A + N\)</span>, then <span class="math inline">\(m D - N\)</span> is ample. For <span class="math inline">\(k \gg 0\)</span>, <span class="math inline">\(k(m D - N)\)</span> is very ample. Since <span class="math inline">\(k N \ge 0\)</span>, we have <span class="math inline">\(\kappa(X, D) = \kappa(X, k m D) \ge \kappa(X, k(m D - N)) = \dim X\)</span>, so <span class="math inline">\(D\)</span> is big.</li>
 </ul>
@@ -590,7 +590,7 @@ H^0(X, \mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{O}_X(mD)) \otimes_k \mathcal
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p><strong><span class="math inline">\((\implies)\)</span>:</strong> Fix an ample divisor <span class="math inline">\(H\)</span>. By Serre generation, <span class="math inline">\(\mathcal{F}(m H)\)</span> is globally generated for all <span class="math inline">\(m \ge m_0\)</span>. By <strong>?@cor-characterization-bigness</strong>, there exists <span class="math inline">\(n &gt; 0\)</span> such that <span class="math inline">\(n D \sim H + N\)</span> with <span class="math inline">\(N \ge 0\)</span>. The canonical injection <span class="math inline">\(\mathcal{F}(m H) \hookrightarrow \mathcal{F}(m n D)\)</span> induces a commutative evaluation diagram. Since <span class="math inline">\(\mathcal{O}_X(m n D) \to \mathcal{O}_X(m H)\)</span> is an isomorphism away from <span class="math inline">\(\operatorname{Supp}(N)\)</span>, generic surjectivity follows.</p>
+<p><strong><span class="math inline">\((\implies)\)</span>:</strong> Fix an ample divisor <span class="math inline">\(H\)</span>. By Serre generation, <span class="math inline">\(\mathcal{F}(m H)\)</span> is globally generated for all <span class="math inline">\(m \ge m_0\)</span>. By <a href="#cor-characterization-bigness" class="theorem-ref">Corollary 22.4.3</a>, there exists <span class="math inline">\(n &gt; 0\)</span> such that <span class="math inline">\(n D \sim H + N\)</span> with <span class="math inline">\(N \ge 0\)</span>. The canonical injection <span class="math inline">\(\mathcal{F}(m H) \hookrightarrow \mathcal{F}(m n D)\)</span> induces a commutative evaluation diagram. Since <span class="math inline">\(\mathcal{O}_X(m n D) \to \mathcal{O}_X(m H)\)</span> is an isomorphism away from <span class="math inline">\(\operatorname{Supp}(N)\)</span>, generic surjectivity follows.</p>
 <p><strong><span class="math inline">\((\impliedby)\)</span>:</strong> Taking <span class="math inline">\(\mathcal{F} = \mathcal{O}_X(-H)\)</span> for an ample divisor <span class="math inline">\(H\)</span>, generic surjectivity implies <span class="math inline">\(H^0(X, \mathcal{O}_X(mD - H)) \neq 0\)</span> for <span class="math inline">\(m \gg 0\)</span>. Hence <span class="math inline">\(m D \sim H + N\)</span> for some <span class="math inline">\(N \ge 0\)</span>, which implies <span class="math inline">\(D\)</span> is big.</p>
 </div>
 </div>
@@ -603,7 +603,7 @@ H^0(X, \mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{O}_X(mD)) \otimes_k \mathcal
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>Write <span class="math inline">\(L \cong \mathcal{O}_X(D)\)</span>. By <strong>?@cor-characterization-bigness</strong>, <span class="math inline">\(m D \sim H + N\)</span> with <span class="math inline">\(H\)</span> very ample and <span class="math inline">\(N \ge 0\)</span>. Set <span class="math inline">\(V = \operatorname{Supp}(N)\)</span>. If <span class="math inline">\(Y \not\subseteq V\)</span>, then by Bertini’s Theorem we may choose <span class="math inline">\(H' \sim H\)</span> such that <span class="math inline">\(Y \not\subseteq \operatorname{Supp}(H')\)</span>. The restriction gives <span class="math inline">\(m D|_Y \sim H|_Y + N|_Y\)</span>. Because <span class="math inline">\(H|_Y\)</span> is ample and <span class="math inline">\(N|_Y \ge 0\)</span>, <span class="math inline">\(L|_Y\)</span> is big by <strong>?@cor-characterization-bigness</strong>(3).</p>
+<p>Write <span class="math inline">\(L \cong \mathcal{O}_X(D)\)</span>. By <a href="#cor-characterization-bigness" class="theorem-ref">Corollary 22.4.3</a>, <span class="math inline">\(m D \sim H + N\)</span> with <span class="math inline">\(H\)</span> very ample and <span class="math inline">\(N \ge 0\)</span>. Set <span class="math inline">\(V = \operatorname{Supp}(N)\)</span>. If <span class="math inline">\(Y \not\subseteq V\)</span>, then by Bertini’s Theorem we may choose <span class="math inline">\(H' \sim H\)</span> such that <span class="math inline">\(Y \not\subseteq \operatorname{Supp}(H')\)</span>. The restriction gives <span class="math inline">\(m D|_Y \sim H|_Y + N|_Y\)</span>. Because <span class="math inline">\(H|_Y\)</span> is ample and <span class="math inline">\(N|_Y \ge 0\)</span>, <span class="math inline">\(L|_Y\)</span> is big by <a href="#cor-characterization-bigness" class="theorem-ref">Corollary 22.4.3</a>(3).</p>
 </div>
 </div>
 <hr>
@@ -636,7 +636,7 @@ D \text{ is big} \iff (D^n) &gt; 0.
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>If <span class="math inline">\(D\)</span> is big, <span class="math inline">\(h^0(X, \mathcal{O}_X(mD)) \sim \Theta(m^n)\)</span>. By Asymptotic Riemann-Roch III (<strong>?@prp-asymptotic-rr-3</strong>), <span class="math inline">\((D^n) = n! \lim_{m \to \infty} \frac{h^0(X, \mathcal{O}_X(mD))}{m^n} &gt; 0\)</span>. The converse follows from <strong>?@thm-numerical-criterion-bigness</strong> by setting <span class="math inline">\(E = 0\)</span>.</p>
+<p>If <span class="math inline">\(D\)</span> is big, <span class="math inline">\(h^0(X, \mathcal{O}_X(mD)) \sim \Theta(m^n)\)</span>. By Asymptotic Riemann-Roch III (<a href="22.2 Cones.html#prp-asymptotic-rr-3" class="theorem-ref">Proposition 22.2.11</a>), <span class="math inline">\((D^n) = n! \lim_{m \to \infty} \frac{h^0(X, \mathcal{O}_X(mD))}{m^n} &gt; 0\)</span>. The converse follows from <a href="#thm-numerical-criterion-bigness" class="theorem-ref">Theorem 22.4.8</a> by setting <span class="math inline">\(E = 0\)</span>.</p>
 </div>
 </div>
 <div id="def-q-effective-divisors" class="theorem kind-definition">
@@ -688,7 +688,7 @@ D \text{ is big} \iff (D^n) &gt; 0.
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>By <strong>?@prp-properties-big-r-divisors</strong>, every big class has the form <span class="math inline">\([D] = [A] + [E]\)</span> with <span class="math inline">\([A]\)</span> ample and <span class="math inline">\([E]\)</span> effective. Because the ample cone is open, <span class="math inline">\(\operatorname{Big}(X)\)</span> is open, so <span class="math inline">\(\operatorname{Big}(X) \subseteq \operatorname{int}(\operatorname{Eff}(X)) \subseteq \operatorname{int}(\overline{\operatorname{Eff}}(X))\)</span>.</p>
+<p>By <a href="#prp-properties-big-r-divisors" class="theorem-ref">Proposition 22.4.12</a>, every big class has the form <span class="math inline">\([D] = [A] + [E]\)</span> with <span class="math inline">\([A]\)</span> ample and <span class="math inline">\([E]\)</span> effective. Because the ample cone is open, <span class="math inline">\(\operatorname{Big}(X)\)</span> is open, so <span class="math inline">\(\operatorname{Big}(X) \subseteq \operatorname{int}(\operatorname{Eff}(X)) \subseteq \operatorname{int}(\overline{\operatorname{Eff}}(X))\)</span>.</p>
 <p>Conversely, let <span class="math inline">\(\eta \in \overline{\operatorname{Eff}}(X)\)</span>. There exists a sequence of effective classes <span class="math inline">\(\eta_k \in \operatorname{Eff}(X)\)</span> converging to <span class="math inline">\(\eta\)</span>. Fixing an ample class <span class="math inline">\(\alpha \in \operatorname{Amp}(X)\)</span>, the perturbed classes <span class="math inline">\(\eta_k + \frac{1}{k} \alpha\)</span> are big for all <span class="math inline">\(k \ge 1\)</span>. Since <span class="math inline">\(\lim_{k \to \infty} (\eta_k + \frac{1}{k} \alpha) = \eta\)</span>, we see that <span class="math inline">\(\eta \in \overline{\operatorname{Big}(X)}\)</span>. Hence <span class="math inline">\(\overline{\operatorname{Big}(X)} = \overline{\operatorname{Eff}}(X)\)</span>, and taking interiors yields <span class="math inline">\(\operatorname{Big}(X) = \operatorname{int}(\overline{\operatorname{Eff}}(X))\)</span>.</p>
 </div>
 </div>
@@ -719,11 +719,11 @@ D \text{ is big} \iff (D^n) &gt; 0.
 <p>We reduce to the case where <span class="math inline">\(X\)</span> is an irreducible and reduced variety of dimension <span class="math inline">\(n\)</span>. If <span class="math inline">\(n = 1\)</span>, the condition <span class="math inline">\((\delta \cdot X) &gt; 0\)</span> implies amplitude immediately. We proceed by induction on <span class="math inline">\(n\)</span>:</p>
 <p>Assume the criterion holds in dimensions <span class="math inline">\(&lt; n\)</span>. For every proper subvariety <span class="math inline">\(Y \subsetneq X\)</span>, <span class="math inline">\(\delta|_Y\)</span> is ample, hence <span class="math inline">\(\delta\)</span> is nef. Choose small ample classes <span class="math inline">\(\alpha, \alpha' \in N^1(X)_{\mathbb{R}}\)</span> such that <span class="math inline">\(\delta + \alpha'\)</span> is ample and <span class="math inline">\(\delta - \alpha\)</span> is rational. For <span class="math inline">\(\alpha, \alpha'\)</span> sufficiently small, continuity of intersection products ensures: <span class="math display">\[
 ((\delta + \alpha')^n) &gt; n \big((\delta + \alpha')^{n-1} \cdot (\alpha + \alpha')\big).
-\]</span> By <strong>?@thm-numerical-criterion-bigness</strong>, the rational class <span class="math inline">\((\delta + \alpha') - (\alpha + \alpha') = \delta - \alpha\)</span> is big.</p>
+\]</span> By <a href="#thm-numerical-criterion-bigness" class="theorem-ref">Theorem 22.4.8</a>, the rational class <span class="math inline">\((\delta + \alpha') - (\alpha + \alpha') = \delta - \alpha\)</span> is big.</p>
 <p>Write <span class="math inline">\(\delta - \alpha \equiv_{\mathrm{num}} E\)</span> for an effective <span class="math inline">\(\mathbb{Q}\)</span>-divisor <span class="math inline">\(E = \sum q_i Y_i\)</span>. For <span class="math inline">\(0 &lt; \varepsilon \ll 1\)</span>, the restriction <span class="math inline">\((\delta - \varepsilon \alpha)|_{Y_i}\)</span> is nef by induction. For any curve <span class="math inline">\(C \subseteq X\)</span>: - If <span class="math inline">\(C \subseteq Y_i\)</span>, then <span class="math inline">\(((\delta - \varepsilon \alpha) \cdot C) \ge 0\)</span>; - If <span class="math inline">\(C \not\subseteq \operatorname{Supp}(E)\)</span>, then <span class="math inline">\((E \cdot C) \ge 0\)</span>, which implies <span class="math inline">\(((\delta - \varepsilon \alpha) \cdot C) \ge 0\)</span>.</p>
 <p>Thus <span class="math inline">\(\delta - \varepsilon \alpha\)</span> is nef. Finally, decomposing: <span class="math display">\[
 \delta = (\delta - \varepsilon \alpha) + \varepsilon \alpha
-\]</span> as the sum of a nef class and an ample class, Kleiman’s perturbation theorem (<strong>?@cor-kleiman-perturbation</strong>) guarantees that <span class="math inline">\(\delta\)</span> is ample.</p>
+\]</span> as the sum of a nef class and an ample class, Kleiman’s perturbation theorem (<a href="22.1 Nef Divisors.html#cor-kleiman-perturbation" class="theorem-ref">Corollary 22.1.13</a>) guarantees that <span class="math inline">\(\delta\)</span> is ample.</p>
 </div>
 </div>
 
@@ -1164,7 +1164,6 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   scroll-margin-top: 4.8rem !important;
 }
 </style>
-
 <script>
 (function () {
   "use strict";
@@ -1181,7 +1180,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   const MOBILE_MEDIA = '(max-width: 991.98px)';
 
   let tocTargets = [];
-  let spyBound = false;
+  let framePending = false;
   let mobileHost = null;
   let mobileMedia = null;
   let tocHome = null;         /* nav#TOC 在桌面端的父容器（右侧栏） */
@@ -1222,7 +1221,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
   }
 
-  /* 全站唯一选中态：桌面 nav 与窄屏副本里的同一锚点一起高亮 */
+  /* 全站唯一选中态：主目录与 Quarto 浮层副本里的同一锚点一起高亮 */
   function setTocActive(id) {
     document.querySelectorAll(TOC_SCOPE + ' ' + TOC_LINK).forEach(function (a) {
       const on = id !== '' && tocHrefId(a) === id;
@@ -1333,6 +1332,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   }
 
   function sortSidebarNumerically() {
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
     document.querySelectorAll('#quarto-sidebar ul').forEach(function (ul) {
       const items = Array.from(ul.children).filter(function (el) {
         return el.classList.contains('sidebar-item');
@@ -1340,11 +1340,10 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
       if (items.length <= 1) return;
 
       // numeric:true 让 "10" 排在 "2" 之后
-      items.sort(function (a, b) {
-        return textOf(a).localeCompare(textOf(b), undefined, { numeric: true, sensitivity: 'base' });
-      });
-
-      items.forEach(function (item) { ul.appendChild(item); });
+      const sorted = items.map(item => ({ item, label: textOf(item) }));
+      sorted.sort((a, b) => collator.compare(a.label, b.label));
+      if (sorted.every(({ item }, i) => item === items[i])) return;
+      sorted.forEach(({ item }) => ul.appendChild(item));
     });
   }
 
@@ -1383,56 +1382,46 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     setTocActive(current.id);
   }
 
-  function init() {
-    sortSidebarNumerically();
+  // Quarto 也会修改 .active，同一帧的滚动和章节变化只校正一次。
+  function scheduleHighlight() {
+    if (framePending || !tocTargets.length) return;
+    framePending = true;
+    requestAnimationFrame(function () {
+      framePending = false;
+      updateActiveTocLink();
+    });
+  }
+
+  function refreshLayout() {
     tagSidebarTitles();
     syncMobileToc();
-
-    // 监听只绑定一次；重复调用只刷新锚点缓存与高亮
-    if (!spyBound) {
-      spyBound = true;
-
-      let ticking = false;
-      window.addEventListener('scroll', function () {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          ticking = false;
-          updateActiveTocLink();
-        });
-      }, { passive: true });
-
-      document.addEventListener('click', onDocumentClick, true);
-
-      // Quarto 自带的 scrollspy 也会加 .active；等它更新后（rAF 晚一拍）再确认唯一高亮
-      window.addEventListener('quarto-sectionChanged', function () {
-        requestAnimationFrame(updateActiveTocLink);
-      });
-
-      // 跨过 992px 断点时，在「右侧栏」与「正文内折叠块」之间搬运目录
-      if (window.matchMedia) {
-        mobileMedia = window.matchMedia(MOBILE_MEDIA);
-        const handleBreakpoint = function () { syncMobileToc(); tagSidebarTitles(); };
-        if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', handleBreakpoint);
-        else if (mobileMedia.addListener) mobileMedia.addListener(handleBreakpoint);
-      }
-    }
-
     tocTargets = collectTargets();
     setTimeout(updateActiveTocLink, 150);
   }
 
+  function init() {
+    sortSidebarNumerically();
+    if (window.matchMedia) {
+      mobileMedia = window.matchMedia(MOBILE_MEDIA);
+      if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', refreshLayout);
+      else mobileMedia.addListener(refreshLayout);
+    }
+
+    document.addEventListener('click', onDocumentClick, true);
+    window.addEventListener('scroll', scheduleHighlight, { passive: true });
+    window.addEventListener('quarto-sectionChanged', scheduleHighlight);
+    window.addEventListener('load', refreshLayout, { once: true });
+    window.addEventListener('quarto-color-scheme-change', function () {
+      setTimeout(refreshLayout, 150);
+    });
+    refreshLayout();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }
-  window.addEventListener('load', init, { once: true });
-
-  // 深浅色切换后重新对齐
-  window.addEventListener('quarto-color-scheme-change', function () {
-    setTimeout(init, 150);
-  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

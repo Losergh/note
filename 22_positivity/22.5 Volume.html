@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-12">
+<meta name="dcterms.date" content="2026-12-17">
 
 <title>22.5 Volume – Math Notes</title>
 <style>
@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ece319cf83569c875f03cf0888487a42.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -472,7 +472,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 12, 2026</p>
+      <p class="date">December 17, 2026</p>
     </div>
   </div>
   
@@ -497,7 +497,7 @@ H^i\big(X, \mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{O}_X(m H + D)\big) = 0.
 <div class="theorem-body">
 <p>Let <span class="math inline">\(X\)</span> be an irreducible projective variety of dimension <span class="math inline">\(n\)</span>, and let <span class="math inline">\(L \in \operatorname{Pic}(X)\)</span>. The <strong>volume</strong> of <span class="math inline">\(L\)</span> is defined by: <span class="math display">\[
 \operatorname{vol}(L) = \operatorname{vol}_X(L) := \limsup_{m \to \infty} \frac{h^0(X, L^{\otimes m})}{m^n / n!}.
-\]</span> - <span class="math inline">\(\operatorname{vol}(L) = 0 \iff L\)</span> is not big. - <span class="math inline">\(\operatorname{vol}(L) &gt; 0 \iff L\)</span> is big. - If <span class="math inline">\(L\)</span> is nef, then by Asymptotic Riemann-Roch III (<strong>?@prp-asymptotic-rr-3</strong>), <span class="math inline">\(\operatorname{vol}(L) = (L^n)\)</span>.</p>
+\]</span> - <span class="math inline">\(\operatorname{vol}(L) = 0 \iff L\)</span> is not big. - <span class="math inline">\(\operatorname{vol}(L) &gt; 0 \iff L\)</span> is big. - If <span class="math inline">\(L\)</span> is nef, then by Asymptotic Riemann-Roch III (<a href="22.2 Cones.html#prp-asymptotic-rr-3" class="theorem-ref">Proposition 22.2.11</a>), <span class="math inline">\(\operatorname{vol}(L) = (L^n)\)</span>.</p>
 </div>
 </div>
 <div id="prp-volume-difference-nef" class="theorem kind-proposition">
@@ -535,7 +535,7 @@ H^i\big(X, \mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{O}_X(m H + D)\big) = 0.
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p><em>Lemma:</em> There exists a fixed Cartier divisor <span class="math inline">\(N\)</span> such that <span class="math inline">\(H^0(X, \mathcal{O}_X(N + P)) \neq 0\)</span> for every nef divisor <span class="math inline">\(P\)</span>. <em>Proof of Lemma:</em> Fix a very ample divisor <span class="math inline">\(B\)</span>. By Fujita’s Vanishing Theorem (<strong>?@thm-fujita-vanishing</strong>), there exists <span class="math inline">\(m \gg 0\)</span> such that <span class="math inline">\(H^i(X, \mathcal{O}_X(m B + A)) = 0\)</span> for all <span class="math inline">\(i &gt; 0\)</span> and any nef divisor <span class="math inline">\(A\)</span>. Setting <span class="math inline">\(A = P + (n - i) B\)</span> for <span class="math inline">\(0 \le i \le n\)</span>, the sheaf <span class="math inline">\(\mathcal{O}_X((m+n)B + P)\)</span> is 0-regular with respect to <span class="math inline">\(B\)</span>, hence globally generated. Choosing <span class="math inline">\(N = (m+n)B\)</span> yields <span class="math inline">\(H^0(X, \mathcal{O}_X(N + P)) \neq 0\)</span>.</p>
+<p><em>Lemma:</em> There exists a fixed Cartier divisor <span class="math inline">\(N\)</span> such that <span class="math inline">\(H^0(X, \mathcal{O}_X(N + P)) \neq 0\)</span> for every nef divisor <span class="math inline">\(P\)</span>. <em>Proof of Lemma:</em> Fix a very ample divisor <span class="math inline">\(B\)</span>. By Fujita’s Vanishing Theorem (<a href="#thm-fujita-vanishing" class="theorem-ref">Theorem 22.5.0</a>), there exists <span class="math inline">\(m \gg 0\)</span> such that <span class="math inline">\(H^i(X, \mathcal{O}_X(m B + A)) = 0\)</span> for all <span class="math inline">\(i &gt; 0\)</span> and any nef divisor <span class="math inline">\(A\)</span>. Setting <span class="math inline">\(A = P + (n - i) B\)</span> for <span class="math inline">\(0 \le i \le n\)</span>, the sheaf <span class="math inline">\(\mathcal{O}_X((m+n)B + P)\)</span> is 0-regular with respect to <span class="math inline">\(B\)</span>, hence globally generated. Choosing <span class="math inline">\(N = (m+n)B\)</span> yields <span class="math inline">\(H^0(X, \mathcal{O}_X(N + P)) \neq 0\)</span>.</p>
 <p>Now, if <span class="math inline">\(D\)</span> is not big, then <span class="math inline">\(D'\)</span> is not big, so <span class="math inline">\(\operatorname{vol}(D) = \operatorname{vol}(D') = 0\)</span>. Assume <span class="math inline">\(D\)</span> is big. It suffices to show <span class="math inline">\(\operatorname{vol}(D) = \operatorname{vol}(D + P)\)</span> for any <span class="math inline">\(P \equiv_{\mathrm{num}} 0\)</span>. Because <span class="math inline">\(-P\)</span> is nef, the Lemma provides a fixed divisor <span class="math inline">\(N\)</span> with <span class="math inline">\(H^0(X, \mathcal{O}_X(N - p P)) \neq 0\)</span>. Hence: <span class="math display">\[
 \mathcal{O}_X\big(m(p(D + P) - N)\big) \hookrightarrow \mathcal{O}_X(m p D) \implies \operatorname{vol}(p(D + P) - N) \le \operatorname{vol}(p D).
 \]</span> Dividing by <span class="math inline">\(p^n\)</span> gives <span class="math inline">\(\operatorname{vol}(D + P - \frac{1}{p} N) \le \operatorname{vol}(D)\)</span>. Taking <span class="math inline">\(p \to \infty\)</span>, ray continuity yields <span class="math inline">\(\operatorname{vol}(D + P) \le \operatorname{vol}(D)\)</span>. By symmetry, <span class="math inline">\(\operatorname{vol}(D) = \operatorname{vol}(D + P)\)</span>.</p>
@@ -626,7 +626,7 @@ H^0(X, \mathcal{O}_X(k)) \cong \bigoplus_{\sum a_i = k, \, a_i \ge 0} H^0\left(V
 <div class="theorem-header is-clickable"><span><strong>Example 22.5.10</strong> (Another Non-Finitely Generated Ring on a Projective Bundle)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>Let <span class="math inline">\(V\)</span> be a smooth projective curve of genus <span class="math inline">\(g \ge 1\)</span>. Choose a non-torsion degree 0 bundle <span class="math inline">\(P \in \operatorname{Pic}^0(V)\)</span> and an ample divisor <span class="math inline">\(A\)</span> with <span class="math inline">\(\deg A \gg 0\)</span>. Set <span class="math inline">\(X = \mathbb{P}(\mathcal{O}_V(P) \oplus \mathcal{O}_V(A))\)</span>.</p>
-<p>By <strong>?@lem-projective-bundle-sums</strong>, <span class="math inline">\(R(X, \mathcal{O}_X(1)) = \bigoplus_{i+j=k} H^0(V, \mathcal{O}_V(i P + j A))\)</span>. The subspace <span class="math inline">\(R_{k-1, 1} = H^0(V, \mathcal{O}_V((k-1)P + A))\)</span> is non-zero for all <span class="math inline">\(k \ge 1\)</span> by Riemann-Roch. However, for any <span class="math inline">\(2 \le p \le k\)</span>, <span class="math display">\[
+<p>By <a href="#lem-projective-bundle-sums" class="theorem-ref">Lemma 22.5.9</a>, <span class="math inline">\(R(X, \mathcal{O}_X(1)) = \bigoplus_{i+j=k} H^0(V, \mathcal{O}_V(i P + j A))\)</span>. The subspace <span class="math inline">\(R_{k-1, 1} = H^0(V, \mathcal{O}_V((k-1)P + A))\)</span> is non-zero for all <span class="math inline">\(k \ge 1\)</span> by Riemann-Roch. However, for any <span class="math inline">\(2 \le p \le k\)</span>, <span class="math display">\[
 R_{k-p, 1} \otimes R_{p-1, 0} = 0
 \]</span> because <span class="math inline">\(R_{p-1, 0} = H^0(V, \mathcal{O}_V((p-1)P)) = 0\)</span>. Hence the elements in <span class="math inline">\(R_{k-1, 1}\)</span> cannot be generated by elements of lower degrees. Therefore, <span class="math inline">\(R(X, \mathcal{O}_X(1))\)</span> is not finitely generated.</p>
 </div>
@@ -634,7 +634,7 @@ R_{k-p, 1} \otimes R_{p-1, 0} = 0
 <div id="rem-base-locus-non-fg" class="proof remark theorem kind-remark">
 <div class="theorem-header"><span><strong>Remark 22.5.11</strong> (Stable Base Locus of the Projective Bundle)</span></div>
 <div class="theorem-body">
-<p>In <strong>?@exm-non-fg-section-ring-2</strong>, the projection <span class="math inline">\(\mathcal{E} \twoheadrightarrow \mathcal{O}_V(P)\)</span> determines a section <span class="math inline">\(\sigma: V \hookrightarrow X\)</span> such that <span class="math inline">\(\mathcal{O}_X(1)|_{\sigma(V)} \cong \mathcal{O}_V(P)\)</span>. Since <span class="math inline">\(H^0(V, \mathcal{O}_V(k P)) = 0\)</span> for all <span class="math inline">\(k \ge 1\)</span>, we have <span class="math inline">\(\sigma(V) \subseteq \operatorname{Bs}(|\mathcal{O}_X(k)|)\)</span> for every <span class="math inline">\(k\)</span>.</p>
+<p>In <a href="#exm-non-fg-section-ring-2" class="theorem-ref">Example 22.5.10</a>, the projection <span class="math inline">\(\mathcal{E} \twoheadrightarrow \mathcal{O}_V(P)\)</span> determines a section <span class="math inline">\(\sigma: V \hookrightarrow X\)</span> such that <span class="math inline">\(\mathcal{O}_X(1)|_{\sigma(V)} \cong \mathcal{O}_V(P)\)</span>. Since <span class="math inline">\(H^0(V, \mathcal{O}_V(k P)) = 0\)</span> for all <span class="math inline">\(k \ge 1\)</span>, we have <span class="math inline">\(\sigma(V) \subseteq \operatorname{Bs}(|\mathcal{O}_X(k)|)\)</span> for every <span class="math inline">\(k\)</span>.</p>
 </div>
 </div>
 <div id="exm-arbitrary-small-volume" class="theorem kind-example">
@@ -666,7 +666,7 @@ h^0(X, \mathcal{O}_X(k)) = \sum_{i+j=k, \, j \le \sigma i} h^0(V, \mathcal{O}_V(
 <div id="rem-base-locus-irrational" class="proof remark theorem kind-remark">
 <div class="theorem-header"><span><strong>Remark 22.5.14</strong> (Base Locus and Non-Rational Multipliers)</span></div>
 <div class="theorem-body">
-<p>In <strong>?@exm-irrational-volume</strong>, the section <span class="math inline">\(E = \mathbb{P}(\mathcal{O}_V(-H)) \subseteq X\)</span> satisfies: <span class="math display">\[
+<p>In <a href="#exm-irrational-volume" class="theorem-ref">Example 22.5.13</a>, the section <span class="math inline">\(E = \mathbb{P}(\mathcal{O}_V(-H)) \subseteq X\)</span> satisfies: <span class="math display">\[
 \mathfrak{b}(|\mathcal{O}_X(k)|) = \mathcal{O}_X\left(-\left(\left\lfloor \frac{k}{1+\sigma} \right\rfloor + 1\right) E\right) = \mathcal{O}_X(-\lceil c k \rceil E),
 \]</span> where <span class="math inline">\(c = \frac{1}{1+\sigma} = \frac{6}{9 - \sqrt{5}} \notin \mathbb{Q}\)</span>. Thus the jumping coefficients of the base ideals are irrational multiples of <span class="math inline">\(k\)</span>.</p>
 </div>
@@ -1109,7 +1109,6 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   scroll-margin-top: 4.8rem !important;
 }
 </style>
-
 <script>
 (function () {
   "use strict";
@@ -1126,7 +1125,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   const MOBILE_MEDIA = '(max-width: 991.98px)';
 
   let tocTargets = [];
-  let spyBound = false;
+  let framePending = false;
   let mobileHost = null;
   let mobileMedia = null;
   let tocHome = null;         /* nav#TOC 在桌面端的父容器（右侧栏） */
@@ -1167,7 +1166,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
   }
 
-  /* 全站唯一选中态：桌面 nav 与窄屏副本里的同一锚点一起高亮 */
+  /* 全站唯一选中态：主目录与 Quarto 浮层副本里的同一锚点一起高亮 */
   function setTocActive(id) {
     document.querySelectorAll(TOC_SCOPE + ' ' + TOC_LINK).forEach(function (a) {
       const on = id !== '' && tocHrefId(a) === id;
@@ -1278,6 +1277,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   }
 
   function sortSidebarNumerically() {
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
     document.querySelectorAll('#quarto-sidebar ul').forEach(function (ul) {
       const items = Array.from(ul.children).filter(function (el) {
         return el.classList.contains('sidebar-item');
@@ -1285,11 +1285,10 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
       if (items.length <= 1) return;
 
       // numeric:true 让 "10" 排在 "2" 之后
-      items.sort(function (a, b) {
-        return textOf(a).localeCompare(textOf(b), undefined, { numeric: true, sensitivity: 'base' });
-      });
-
-      items.forEach(function (item) { ul.appendChild(item); });
+      const sorted = items.map(item => ({ item, label: textOf(item) }));
+      sorted.sort((a, b) => collator.compare(a.label, b.label));
+      if (sorted.every(({ item }, i) => item === items[i])) return;
+      sorted.forEach(({ item }) => ul.appendChild(item));
     });
   }
 
@@ -1328,56 +1327,46 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     setTocActive(current.id);
   }
 
-  function init() {
-    sortSidebarNumerically();
+  // Quarto 也会修改 .active，同一帧的滚动和章节变化只校正一次。
+  function scheduleHighlight() {
+    if (framePending || !tocTargets.length) return;
+    framePending = true;
+    requestAnimationFrame(function () {
+      framePending = false;
+      updateActiveTocLink();
+    });
+  }
+
+  function refreshLayout() {
     tagSidebarTitles();
     syncMobileToc();
-
-    // 监听只绑定一次；重复调用只刷新锚点缓存与高亮
-    if (!spyBound) {
-      spyBound = true;
-
-      let ticking = false;
-      window.addEventListener('scroll', function () {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          ticking = false;
-          updateActiveTocLink();
-        });
-      }, { passive: true });
-
-      document.addEventListener('click', onDocumentClick, true);
-
-      // Quarto 自带的 scrollspy 也会加 .active；等它更新后（rAF 晚一拍）再确认唯一高亮
-      window.addEventListener('quarto-sectionChanged', function () {
-        requestAnimationFrame(updateActiveTocLink);
-      });
-
-      // 跨过 992px 断点时，在「右侧栏」与「正文内折叠块」之间搬运目录
-      if (window.matchMedia) {
-        mobileMedia = window.matchMedia(MOBILE_MEDIA);
-        const handleBreakpoint = function () { syncMobileToc(); tagSidebarTitles(); };
-        if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', handleBreakpoint);
-        else if (mobileMedia.addListener) mobileMedia.addListener(handleBreakpoint);
-      }
-    }
-
     tocTargets = collectTargets();
     setTimeout(updateActiveTocLink, 150);
   }
 
+  function init() {
+    sortSidebarNumerically();
+    if (window.matchMedia) {
+      mobileMedia = window.matchMedia(MOBILE_MEDIA);
+      if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', refreshLayout);
+      else mobileMedia.addListener(refreshLayout);
+    }
+
+    document.addEventListener('click', onDocumentClick, true);
+    window.addEventListener('scroll', scheduleHighlight, { passive: true });
+    window.addEventListener('quarto-sectionChanged', scheduleHighlight);
+    window.addEventListener('load', refreshLayout, { once: true });
+    window.addEventListener('quarto-color-scheme-change', function () {
+      setTimeout(refreshLayout, 150);
+    });
+    refreshLayout();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }
-  window.addEventListener('load', init, { once: true });
-
-  // 深浅色切换后重新对齐
-  window.addEventListener('quarto-color-scheme-change', function () {
-    setTimeout(init, 150);
-  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

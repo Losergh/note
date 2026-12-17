@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-12">
+<meta name="dcterms.date" content="2026-12-17">
 
 <title>23.3 Jordan Decomposition – Math Notes</title>
 <style>
@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ece319cf83569c875f03cf0888487a42.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -440,7 +440,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 12, 2026</p>
+      <p class="date">December 17, 2026</p>
     </div>
   </div>
   
@@ -645,10 +645,10 @@ r_V(g) = r_V(g)_s r_V(g)_u = r_V(g)_u r_V(g)_s.
 \]</span> It suffices to show that the families <span class="math inline">\(\big(r_V(g)_s\big)\)</span> and <span class="math inline">\(\big(r_V(g)_u\big)\)</span> define elements of <span class="math inline">\(\underline{\operatorname{Aut}}^\otimes(\omega)(k)\)</span>:</p>
 <ol type="1">
 <li><p>On the trivial representation <span class="math inline">\(\mathbf{1} = (k, \text{triv})\)</span>, <span class="math inline">\(r_{\mathbf{1}}(g) = \mathrm{id}_k\)</span>, so <span class="math inline">\(r_{\mathbf{1}}(g)_s = r_{\mathbf{1}}(g)_u = \mathrm{id}_k\)</span>.</p></li>
-<li><p>Compatibility with tensor products: by <strong>?@prp-preparation-tannakian</strong>(3), for any <span class="math inline">\(V, W \in \mathbf{Rep}_k G\)</span>, <span class="math display">\[
+<li><p>Compatibility with tensor products: by <a href="#prp-preparation-tannakian" class="theorem-ref">Proposition 23.3.3</a>(3), for any <span class="math inline">\(V, W \in \mathbf{Rep}_k G\)</span>, <span class="math display">\[
 r_{V \otimes W}(g)_s = \big(r_V(g) \otimes r_W(g)\big)_s = r_V(g)_s \otimes r_W(g)_s,
 \]</span> and similarly for the unipotent parts.</p></li>
-<li><p>Functoriality: by <strong>?@prp-preparation-tannakian</strong>(2), for every morphism of representations <span class="math inline">\(\varphi: W \to V\)</span>, <span class="math inline">\(\varphi\)</span> commutes with <span class="math inline">\(r_W(g)\)</span> and <span class="math inline">\(r_V(g)\)</span>, hence commutes with their semisimple and unipotent parts.</p></li>
+<li><p>Functoriality: by <a href="#prp-preparation-tannakian" class="theorem-ref">Proposition 23.3.3</a>(2), for every morphism of representations <span class="math inline">\(\varphi: W \to V\)</span>, <span class="math inline">\(\varphi\)</span> commutes with <span class="math inline">\(r_W(g)\)</span> and <span class="math inline">\(r_V(g)\)</span>, hence commutes with their semisimple and unipotent parts.</p></li>
 </ol>
 <p>Thus, <span class="math inline">\(\big(r_V(g)_s\big), \big(r_V(g)_u\big) \in \underline{\operatorname{Aut}}^\otimes(\omega)(k)\)</span>. Tracing back via the Tannakian isomorphism yields unique elements <span class="math inline">\(g_s, g_u \in G(k)\)</span> such that: <span class="math display">\[
 r_V(g) = r_V(g)_s r_V(g)_u = r_V(g)_u r_V(g)_s \implies g = g_s g_u = g_u g_s.
@@ -666,7 +666,7 @@ r_V(g) = r_V(g)_s r_V(g)_u = r_V(g)_u r_V(g)_s \implies g = g_s g_u = g_u g_s.
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>Choose a faithful representation of <span class="math inline">\(H\)</span>, <span class="math inline">\(r_V: H \hookrightarrow \mathrm{GL}_V\)</span>. Then <span class="math inline">\(r_V \circ \phi\)</span> is a representation of <span class="math inline">\(G\)</span>. By <strong>?@thm-jordan-decomposition-2</strong>: <span class="math display">\[
+<p>Choose a faithful representation of <span class="math inline">\(H\)</span>, <span class="math inline">\(r_V: H \hookrightarrow \mathrm{GL}_V\)</span>. Then <span class="math inline">\(r_V \circ \phi\)</span> is a representation of <span class="math inline">\(G\)</span>. By <a href="#thm-jordan-decomposition-2" class="theorem-ref">Theorem 23.3.7</a>: <span class="math display">\[
 r_V\big(\phi(g)_s\big) = \big(r_V(\phi(g))\big)_s = \big((r_V \circ \phi)(g)\big)_s = (r_V \circ \phi)(g_s) = r_V\big(\phi(g_s)\big),
 \]</span> <span class="math display">\[
 r_V\big(\phi(g)_u\big) = \big(r_V(\phi(g))\big)_u = \big((r_V \circ \phi)(g)\big)_u = (r_V \circ \phi)(g_u) = r_V\big(\phi(g_u)\big).
@@ -678,11 +678,11 @@ r_V\big(\phi(g)_u\big) = \big(r_V(\phi(g))\big)_u = \big((r_V \circ \phi)(g)\big
 <div id="rem-alternative-proof" class="proof remark theorem kind-remark">
 <div class="theorem-header"><span><strong>Remark 23.3.9</strong></span></div>
 <div class="theorem-body">
-<p>An alternative proof of <strong>?@thm-jordan-decomposition-2</strong> can be given without Tannakian categories:</p>
+<p>An alternative proof of <a href="#thm-jordan-decomposition-2" class="theorem-ref">Theorem 23.3.7</a> can be given without Tannakian categories:</p>
 <ol type="1">
 <li><p>By Theorem 5.1.18, choose a faithful representation <span class="math inline">\(r_V: G \hookrightarrow \mathrm{GL}_V\)</span>. In <span class="math inline">\(\mathrm{GL}_V(k)\)</span>, <span class="math inline">\(r_V(g)\)</span> has a Jordan decomposition <span class="math inline">\(r_V(g) = r_V(g)_s r_V(g)_u\)</span>.</p></li>
 <li><p>By Chevalley’s theorem (Theorem 5.2.1), there exists a finite-dimensional representation <span class="math inline">\(W\)</span> constructed from <span class="math inline">\(V\)</span> (via tensor products, direct sums, duals, and subquotients) and a <span class="math inline">\(1\)</span>-dimensional subspace <span class="math inline">\(L \subseteq W\)</span> such that <span class="math inline">\(G = \operatorname{Stab}_{\mathrm{GL}_V}(L)\)</span>.</p></li>
-<li><p>Let <span class="math inline">\(\rho: \mathrm{GL}_V \to \mathrm{GL}_W\)</span> be the induced representation. Since <span class="math inline">\(W\)</span> is constructed from <span class="math inline">\(V\)</span>, by <strong>?@prp-preparation-tannakian</strong>: <span class="math display">\[
+<li><p>Let <span class="math inline">\(\rho: \mathrm{GL}_V \to \mathrm{GL}_W\)</span> be the induced representation. Since <span class="math inline">\(W\)</span> is constructed from <span class="math inline">\(V\)</span>, by <a href="#prp-preparation-tannakian" class="theorem-ref">Proposition 23.3.3</a>: <span class="math display">\[
 \rho\big(r_V(g)_s\big) = \rho\big(r_V(g)\big)_s \quad \text{and} \quad \rho\big(r_V(g)_u\big) = \rho\big(r_V(g)\big)_u.
 \]</span> Since <span class="math inline">\(r_V(g) \in G(k)\)</span>, <span class="math inline">\(\rho(r_V(g))\)</span> preserves <span class="math inline">\(L\)</span>. As <span class="math inline">\(L\)</span> is a <span class="math inline">\(1\)</span>-dimensional invariant subspace, its semisimple and unipotent parts must also preserve <span class="math inline">\(L\)</span>: <span class="math display">\[
 \rho\big(r_V(g)_s\big)(L) = L \quad \text{and} \quad \rho\big(r_V(g)_u\big)(L) = L.
@@ -723,7 +723,7 @@ r_V\big(\phi(g)_u\big) = \big(r_V(\phi(g))\big)_u = \big((r_V \circ \phi)(g)\big
 \]</span> Under the projection morphism <span class="math inline">\(\pi: X_{k^s} \to X\)</span>, the image of <span class="math inline">\(X_{k^s}(k^s)\)</span> is <span class="math inline">\(X(k^s)\)</span>. Hence: <span class="math display">\[
 \overline{X(k^s)} = \overline{\pi\big(X_{k^s}(k^s)\big)} = \pi\big(\overline{X_{k^s}(k^s)}\big) = \pi(|X_{k^s}|) = |X|.
 \]</span> Because <span class="math inline">\(X\)</span> is reduced and <span class="math inline">\(X(k^s)\)</span> is dense in <span class="math inline">\(|X|\)</span>, <span class="math inline">\(X(k^s)\)</span> is schematically dense in <span class="math inline">\(X\)</span>.</p>
-<p><span class="math inline">\((\impliedby)\)</span> If <span class="math inline">\(X(k^s)\)</span> is schematically dense in <span class="math inline">\(X\)</span>, then by stability under base change (<strong>?@def-schematically-dense</strong>(3)), <span class="math inline">\(X_{k^s}(k^s)\)</span> is dense in <span class="math inline">\(X_{k^s}\)</span>, which implies that <span class="math inline">\(X_{\bar{k}}(\bar{k})\)</span> is dense in <span class="math inline">\(X_{\bar{k}}\)</span>. A scheme containing a dense set of reduced points is reduced, hence <span class="math inline">\(X_{\bar{k}}\)</span> is reduced, which means <span class="math inline">\(X\)</span> is geometrically reduced.</p>
+<p><span class="math inline">\((\impliedby)\)</span> If <span class="math inline">\(X(k^s)\)</span> is schematically dense in <span class="math inline">\(X\)</span>, then by stability under base change (<a href="#def-schematically-dense" class="theorem-ref">Definition 23.3.10</a>(3)), <span class="math inline">\(X_{k^s}(k^s)\)</span> is dense in <span class="math inline">\(X_{k^s}\)</span>, which implies that <span class="math inline">\(X_{\bar{k}}(\bar{k})\)</span> is dense in <span class="math inline">\(X_{\bar{k}}\)</span>. A scheme containing a dense set of reduced points is reduced, hence <span class="math inline">\(X_{\bar{k}}\)</span> is reduced, which means <span class="math inline">\(X\)</span> is geometrically reduced.</p>
 </div>
 </div>
 <div id="def-frobenius" class="theorem kind-definition">
@@ -873,7 +873,7 @@ I_n @= I_n
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
 <p>By fppf descent of smoothness, we may assume without loss of generality that <span class="math inline">\(k = \bar{k}\)</span>.</p>
-<p>Write <span class="math inline">\(G = \operatorname{Spec} A\)</span>, where <span class="math inline">\(A = \mathcal{O}(G)\)</span> is the coordinate Hopf algebra of <span class="math inline">\(G\)</span>, and let <span class="math inline">\(\mathfrak{p} := \mathfrak{m}_e = \ker(\epsilon: A \to k)\)</span> be the augmentation ideal corresponding to the identity element <span class="math inline">\(e \in G\)</span>. By <strong>?@lem-smoothness-nilradical-criterion</strong>, it suffices to show that every nilpotent element <span class="math inline">\(a \in A\)</span> satisfies <span class="math inline">\(a \in \mathfrak{p}^2\)</span>.</p>
+<p>Write <span class="math inline">\(G = \operatorname{Spec} A\)</span>, where <span class="math inline">\(A = \mathcal{O}(G)\)</span> is the coordinate Hopf algebra of <span class="math inline">\(G\)</span>, and let <span class="math inline">\(\mathfrak{p} := \mathfrak{m}_e = \ker(\epsilon: A \to k)\)</span> be the augmentation ideal corresponding to the identity element <span class="math inline">\(e \in G\)</span>. By <a href="#lem-smoothness-nilradical-criterion" class="theorem-ref">Lemma 23.3.18</a>, it suffices to show that every nilpotent element <span class="math inline">\(a \in A\)</span> satisfies <span class="math inline">\(a \in \mathfrak{p}^2\)</span>.</p>
 <p>Since <span class="math inline">\(A/\mathfrak{p} \cong k\)</span> has no non-zero nilpotents, <span class="math inline">\(a \in \mathfrak{p}\)</span>. If the image of <span class="math inline">\(a\)</span> in the localization <span class="math inline">\(A_{\mathfrak{p}}\)</span> is zero, then its image in <span class="math inline">\(A_{\mathfrak{p}}/(\mathfrak{p}A_{\mathfrak{p}})^2 \cong A/\mathfrak{p}^2\)</span> is zero, which implies <span class="math inline">\(a \in \mathfrak{p}^2\)</span>, and there is nothing to prove.</p>
 <p>Thus, we may assume that the image of <span class="math inline">\(a\)</span> in <span class="math inline">\(A_{\mathfrak{p}}\)</span> is non-zero. Let <span class="math inline">\(n \ge 2\)</span> be an integer such that: <span class="math display">\[
 a^n = 0 \text{ in } A_{\mathfrak{p}}, \quad \text{but} \quad a^{n-1} \neq 0 \text{ in } A_{\mathfrak{p}}.
@@ -909,7 +909,7 @@ a^{n-1}(1 - x) = 0.
 \]</span> Because <span class="math inline">\(x \in \mathfrak{p} = \mathfrak{m}_e\)</span>, the element <span class="math inline">\(1 - x\)</span> is a unit in the local ring <span class="math inline">\(A_{\mathfrak{p}}\)</span>. Multiplying by its inverse in <span class="math inline">\(A_{\mathfrak{p}}\)</span> yields: <span class="math display">\[
 a^{n-1} = 0 \quad \text{in } A_{\mathfrak{p}},
 \]</span> which directly contradicts our choice of <span class="math inline">\(n\)</span> (that <span class="math inline">\(a^{n-1} \neq 0\)</span> in <span class="math inline">\(A_{\mathfrak{p}}\)</span>).</p>
-<p>Therefore, we must have <span class="math inline">\(\bar{a} = 0\)</span> in <span class="math inline">\(\mathfrak{p}/\mathfrak{p}^2\)</span>, which means <span class="math inline">\(a \in \mathfrak{p}^2\)</span>. By <strong>?@lem-smoothness-nilradical-criterion</strong>, <span class="math inline">\(G\)</span> is smooth.</p>
+<p>Therefore, we must have <span class="math inline">\(\bar{a} = 0\)</span> in <span class="math inline">\(\mathfrak{p}/\mathfrak{p}^2\)</span>, which means <span class="math inline">\(a \in \mathfrak{p}^2\)</span>. By <a href="#lem-smoothness-nilradical-criterion" class="theorem-ref">Lemma 23.3.18</a>, <span class="math inline">\(G\)</span> is smooth.</p>
 </div>
 </div>
 
@@ -1350,7 +1350,6 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   scroll-margin-top: 4.8rem !important;
 }
 </style>
-
 <script>
 (function () {
   "use strict";
@@ -1367,7 +1366,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   const MOBILE_MEDIA = '(max-width: 991.98px)';
 
   let tocTargets = [];
-  let spyBound = false;
+  let framePending = false;
   let mobileHost = null;
   let mobileMedia = null;
   let tocHome = null;         /* nav#TOC 在桌面端的父容器（右侧栏） */
@@ -1408,7 +1407,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
   }
 
-  /* 全站唯一选中态：桌面 nav 与窄屏副本里的同一锚点一起高亮 */
+  /* 全站唯一选中态：主目录与 Quarto 浮层副本里的同一锚点一起高亮 */
   function setTocActive(id) {
     document.querySelectorAll(TOC_SCOPE + ' ' + TOC_LINK).forEach(function (a) {
       const on = id !== '' && tocHrefId(a) === id;
@@ -1519,6 +1518,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   }
 
   function sortSidebarNumerically() {
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
     document.querySelectorAll('#quarto-sidebar ul').forEach(function (ul) {
       const items = Array.from(ul.children).filter(function (el) {
         return el.classList.contains('sidebar-item');
@@ -1526,11 +1526,10 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
       if (items.length <= 1) return;
 
       // numeric:true 让 "10" 排在 "2" 之后
-      items.sort(function (a, b) {
-        return textOf(a).localeCompare(textOf(b), undefined, { numeric: true, sensitivity: 'base' });
-      });
-
-      items.forEach(function (item) { ul.appendChild(item); });
+      const sorted = items.map(item => ({ item, label: textOf(item) }));
+      sorted.sort((a, b) => collator.compare(a.label, b.label));
+      if (sorted.every(({ item }, i) => item === items[i])) return;
+      sorted.forEach(({ item }) => ul.appendChild(item));
     });
   }
 
@@ -1569,56 +1568,46 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     setTocActive(current.id);
   }
 
-  function init() {
-    sortSidebarNumerically();
+  // Quarto 也会修改 .active，同一帧的滚动和章节变化只校正一次。
+  function scheduleHighlight() {
+    if (framePending || !tocTargets.length) return;
+    framePending = true;
+    requestAnimationFrame(function () {
+      framePending = false;
+      updateActiveTocLink();
+    });
+  }
+
+  function refreshLayout() {
     tagSidebarTitles();
     syncMobileToc();
-
-    // 监听只绑定一次；重复调用只刷新锚点缓存与高亮
-    if (!spyBound) {
-      spyBound = true;
-
-      let ticking = false;
-      window.addEventListener('scroll', function () {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          ticking = false;
-          updateActiveTocLink();
-        });
-      }, { passive: true });
-
-      document.addEventListener('click', onDocumentClick, true);
-
-      // Quarto 自带的 scrollspy 也会加 .active；等它更新后（rAF 晚一拍）再确认唯一高亮
-      window.addEventListener('quarto-sectionChanged', function () {
-        requestAnimationFrame(updateActiveTocLink);
-      });
-
-      // 跨过 992px 断点时，在「右侧栏」与「正文内折叠块」之间搬运目录
-      if (window.matchMedia) {
-        mobileMedia = window.matchMedia(MOBILE_MEDIA);
-        const handleBreakpoint = function () { syncMobileToc(); tagSidebarTitles(); };
-        if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', handleBreakpoint);
-        else if (mobileMedia.addListener) mobileMedia.addListener(handleBreakpoint);
-      }
-    }
-
     tocTargets = collectTargets();
     setTimeout(updateActiveTocLink, 150);
   }
 
+  function init() {
+    sortSidebarNumerically();
+    if (window.matchMedia) {
+      mobileMedia = window.matchMedia(MOBILE_MEDIA);
+      if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', refreshLayout);
+      else mobileMedia.addListener(refreshLayout);
+    }
+
+    document.addEventListener('click', onDocumentClick, true);
+    window.addEventListener('scroll', scheduleHighlight, { passive: true });
+    window.addEventListener('quarto-sectionChanged', scheduleHighlight);
+    window.addEventListener('load', refreshLayout, { once: true });
+    window.addEventListener('quarto-color-scheme-change', function () {
+      setTimeout(refreshLayout, 150);
+    });
+    refreshLayout();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }
-  window.addEventListener('load', init, { once: true });
-
-  // 深浅色切换后重新对齐
-  window.addEventListener('quarto-color-scheme-change', function () {
-    setTimeout(init, 150);
-  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

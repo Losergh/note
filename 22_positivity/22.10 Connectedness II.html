@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-12">
+<meta name="dcterms.date" content="2026-12-17">
 
 <title>22.10 Connectedness II – Math Notes</title>
 <style>
@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ece319cf83569c875f03cf0888487a42.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -477,7 +477,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 12, 2026</p>
+      <p class="date">December 17, 2026</p>
     </div>
   </div>
   
@@ -624,7 +624,7 @@ F^{-1}(\Delta_{\mathbb{P}^n}) = X \times_{\mathbb{P}^n} S = \big\{ (x, s) \in X 
 <li>If <span class="math inline">\(\Delta_S = F^{-1}(\Delta_{\mathbb{P}^n})\)</span>, then <span class="math inline">\(f(x) = f(s)\)</span> implies <span class="math inline">\(x = s\)</span>, meaning every point <span class="math inline">\(s \in S\)</span> has a unique preimage <span class="math inline">\(\# f^{-1}(f(s)) = 1\)</span>. Thus <span class="math inline">\(e_f(s) = d \ge n + 1\)</span>, which gives <span class="math inline">\(S \subseteq R_n(f)\)</span>, so <span class="math inline">\(R_n(f) \neq \varnothing\)</span>.</li>
 <li>If <span class="math inline">\(\Delta_S \subsetneq F^{-1}(\Delta_{\mathbb{P}^n})\)</span>, by connectedness of <span class="math inline">\(F^{-1}(\Delta_{\mathbb{P}^n})\)</span> there exists another irreducible component <span class="math inline">\(T \neq \Delta_S\)</span> meeting <span class="math inline">\(\Delta_S\)</span>: <span class="math display">\[
 T \cap \Delta_S \neq \varnothing.
-\]</span> Choose a point <span class="math inline">\((s^*, s^*) \in T \cap \Delta_S\)</span> and a sequence <span class="math inline">\((x_k, s_k) \in T \setminus \Delta_S\)</span> converging to <span class="math inline">\((s^*, s^*)\)</span> with <span class="math inline">\(x_k \neq s_k\)</span> and <span class="math inline">\(f(x_k) = f(s_k)\)</span>. Then <span class="math inline">\(\lim x_k = \lim s_k = s^*\)</span>. Because <span class="math inline">\(s_k \in S \subseteq R_{n-1}(f)\)</span>, we have <span class="math inline">\(e_f(s_k) \ge n\)</span>, and trivially <span class="math inline">\(e_f(x_k) \ge 1\)</span>. By <strong>?@lem-additivity-local-degree</strong>: <span class="math display">\[
+\]</span> Choose a point <span class="math inline">\((s^*, s^*) \in T \cap \Delta_S\)</span> and a sequence <span class="math inline">\((x_k, s_k) \in T \setminus \Delta_S\)</span> converging to <span class="math inline">\((s^*, s^*)\)</span> with <span class="math inline">\(x_k \neq s_k\)</span> and <span class="math inline">\(f(x_k) = f(s_k)\)</span>. Then <span class="math inline">\(\lim x_k = \lim s_k = s^*\)</span>. Because <span class="math inline">\(s_k \in S \subseteq R_{n-1}(f)\)</span>, we have <span class="math inline">\(e_f(s_k) \ge n\)</span>, and trivially <span class="math inline">\(e_f(x_k) \ge 1\)</span>. By <a href="#lem-additivity-local-degree" class="theorem-ref">Lemma 22.10.3</a>: <span class="math display">\[
 e_f(s^*) \ge \limsup_{k \to \infty}\big(e_f(s_k) + e_f(x_k)\big) \ge n + 1.
 \]</span> Therefore, <span class="math inline">\(s^* \in R_n(f)\)</span>, completing the proof.</li>
 </ul></li>
@@ -647,10 +647,10 @@ e_f(s^*) \ge \limsup_{k \to \infty}\big(e_f(s_k) + e_f(x_k)\big) \ge n + 1.
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
 <ol type="1">
-<li><p>For <span class="math inline">\(l = d - 1 \le n\)</span>, <strong>?@thm-ramification-projective-space</strong> implies that <span class="math inline">\(\operatorname{codim}_X R_{d-1}(f) \le d - 1\)</span>. For any <span class="math inline">\(x \in R_{d-1}(f)\)</span>, we have <span class="math inline">\(e_f(x) \ge d\)</span>, which forces <span class="math inline">\(f^{-1}(f(x)) = \{x\}\)</span> because <span class="math inline">\(\sum_{x' \in f^{-1}(f(x))} e_f(x') = d\)</span>. Hence <span class="math inline">\(f\)</span> is bijective over <span class="math inline">\(T := f(R_{d-1}(f))\)</span>, where <span class="math inline">\(\dim T \ge n - (d - 1) = n + 1 - d\)</span>.</p></li>
+<li><p>For <span class="math inline">\(l = d - 1 \le n\)</span>, <a href="#thm-ramification-projective-space" class="theorem-ref">Theorem 22.10.4</a> implies that <span class="math inline">\(\operatorname{codim}_X R_{d-1}(f) \le d - 1\)</span>. For any <span class="math inline">\(x \in R_{d-1}(f)\)</span>, we have <span class="math inline">\(e_f(x) \ge d\)</span>, which forces <span class="math inline">\(f^{-1}(f(x)) = \{x\}\)</span> because <span class="math inline">\(\sum_{x' \in f^{-1}(f(x))} e_f(x') = d\)</span>. Hence <span class="math inline">\(f\)</span> is bijective over <span class="math inline">\(T := f(R_{d-1}(f))\)</span>, where <span class="math inline">\(\dim T \ge n - (d - 1) = n + 1 - d\)</span>.</p></li>
 <li><p>Suppose <span class="math inline">\(p: Y \to X\)</span> is a connected finite étale cover of degree <span class="math inline">\(m \ge 2\)</span>. Because <span class="math inline">\(X\)</span> is normal and connected, <span class="math inline">\(Y\)</span> is an irreducible normal variety of dimension <span class="math inline">\(n\)</span>. Consider the composite morphism: <span class="math display">\[
 g := f \circ p: Y \longrightarrow \mathbb{P}^n, \quad \deg g = m \cdot d \ge 2d.
-\]</span> Because <span class="math inline">\(d \le n\)</span> and <span class="math inline">\(2d - 1 \ge d\)</span>, we have <span class="math inline">\(d \le \min\{\deg g - 1, \, n\}\)</span>. By <strong>?@thm-ramification-projective-space</strong> applied to <span class="math inline">\(g\)</span>, there exists a point <span class="math inline">\(y \in Y\)</span> such that: <span class="math display">\[
+\]</span> Because <span class="math inline">\(d \le n\)</span> and <span class="math inline">\(2d - 1 \ge d\)</span>, we have <span class="math inline">\(d \le \min\{\deg g - 1, \, n\}\)</span>. By <a href="#thm-ramification-projective-space" class="theorem-ref">Theorem 22.10.4</a> applied to <span class="math inline">\(g\)</span>, there exists a point <span class="math inline">\(y \in Y\)</span> such that: <span class="math display">\[
 e_g(y) \ge d + 1.
 \]</span> However, since <span class="math inline">\(p\)</span> is étale, <span class="math inline">\(e_g(y) = e_p(y) \cdot e_f(p(y)) = 1 \cdot e_f(p(y)) \le d\)</span>, a contradiction. Thus <span class="math inline">\(X\)</span> has no non-trivial connected finite étale covers, so <span class="math inline">\(\pi_1^{\text{ét}}(X) = \{e\}\)</span>.</p></li>
 </ol>
@@ -718,7 +718,7 @@ T \cap \Delta_V \neq \varnothing.
 v := \dim V \ge k + 1 - n.
 \]</span> Then by definition, for every <span class="math inline">\(x \in V\)</span>, the embedded tangent space <span class="math inline">\(\mathbb{T}_x \subseteq L\)</span>, which implies: <span class="math display">\[
 \operatorname{Tan}_V(X) = \bigcup_{x \in V} \mathbb{T}_x \subseteq L.
-\]</span> Thus <span class="math inline">\(\dim \operatorname{Tan}_V(X) \le \dim L = k \le v + n - 1\)</span>. By <strong>?@prp-relative-sec-tan-dimension</strong>, we must have: <span class="math display">\[
+\]</span> Thus <span class="math inline">\(\dim \operatorname{Tan}_V(X) \le \dim L = k \le v + n - 1\)</span>. By <a href="#prp-relative-sec-tan-dimension" class="theorem-ref">Proposition 22.10.8</a>, we must have: <span class="math display">\[
 \operatorname{Tan}_V(X) = \operatorname{Sec}_V(X).
 \]</span> However, <span class="math inline">\(X \subseteq \operatorname{Sec}_V(X) = \operatorname{Tan}_V(X) \subseteq L\)</span>, which forces <span class="math inline">\(X \subseteq L\)</span>. This contradicts the assumption that <span class="math inline">\(X\)</span> is non-degenerate in <span class="math inline">\(\mathbb{P}^r\)</span>.</p>
 </div>
@@ -746,7 +746,7 @@ v := \dim V \ge k + 1 - n.
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
 <ol type="1">
-<li><p>Setting <span class="math inline">\(k = n\)</span> in <strong>?@thm-zaks-tangencies</strong>, for any <span class="math inline">\(n\)</span>-plane <span class="math inline">\(L\)</span>, <span class="math inline">\(\dim \{ x \in X \mid \mathbb{T}_x = L \} \le n - n = 0\)</span>. Hence every fiber of the Gauss map is zero-dimensional; being projective, <span class="math inline">\(\gamma\)</span> is finite.</p></li>
+<li><p>Setting <span class="math inline">\(k = n\)</span> in <a href="#thm-zaks-tangencies" class="theorem-ref">Theorem 22.10.9</a>, for any <span class="math inline">\(n\)</span>-plane <span class="math inline">\(L\)</span>, <span class="math inline">\(\dim \{ x \in X \mid \mathbb{T}_x = L \} \le n - n = 0\)</span>. Hence every fiber of the Gauss map is zero-dimensional; being projective, <span class="math inline">\(\gamma\)</span> is finite.</p></li>
 <li><p>A point <span class="math inline">\(x \in X \cap H\)</span> is singular if and only if the differential <span class="math inline">\(d(s|_X)\)</span> vanishes at <span class="math inline">\(x\)</span>, which is equivalent to <span class="math inline">\(\mathbb{T}_x \subseteq H\)</span>. Thus: <span class="math display">\[
 \operatorname{Sing}(X \cap H) = \big\{ x \in X \;\big|\; \mathbb{T}_x \subseteq H \big\}.
 \]</span> Applying Zak’s Theorem with <span class="math inline">\(k = r - 1\)</span>, we obtain <span class="math inline">\(\dim \operatorname{Sing}(X \cap H) \le (r - 1) - n = r - 1 - n\)</span>.</p>
@@ -781,7 +781,7 @@ H^0(\mathbb{P}^r, \mathcal{O}_{\mathbb{P}^r}(1)) \longrightarrow H^0(X, \mathcal
 <div class="theorem-header is-clickable"><span><strong>Proposition 22.10.13</strong> (Geometric Characterization of Linear Normality)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>For a smooth projective variety <span class="math inline">\(X \subseteq \mathbb{P}^r\)</span>, the following are equivalent: 1. <span class="math inline">\(X\)</span> is not linearly normal. 2. <span class="math inline">\(X\)</span> is the projection of a non-degenerate embedding in <span class="math inline">\(\mathbb{P}^{r+1}\)</span> from an external point <span class="math inline">\(P \notin X\)</span>. 3. There exists a non-degenerate embedding <span class="math inline">\(X \hookrightarrow \mathbb{P}^{r+1}\)</span> such that <span class="math inline">\(\operatorname{Sec}(X) \subsetneq \mathbb{P}^{r+1}\)</span>.</p>
-<p>Consequently, <strong>?@thm-linear-normality-1</strong> is equivalent to:</p>
+<p>Consequently, <a href="#thm-linear-normality-1" class="theorem-ref">Theorem 22.10.12</a> is equivalent to:</p>
 <p><strong>Zak’s Theorem on Linear Normality (Form II):</strong> Let <span class="math inline">\(X \subseteq \mathbb{P}^m\)</span> be a smooth, non-degenerate projective variety of dimension <span class="math inline">\(n\)</span>. If: <span class="math display">\[
 3n &gt; 2(m - 2),
 \]</span> then: <span class="math display">\[
@@ -1322,7 +1322,6 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   scroll-margin-top: 4.8rem !important;
 }
 </style>
-
 <script>
 (function () {
   "use strict";
@@ -1339,7 +1338,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   const MOBILE_MEDIA = '(max-width: 991.98px)';
 
   let tocTargets = [];
-  let spyBound = false;
+  let framePending = false;
   let mobileHost = null;
   let mobileMedia = null;
   let tocHome = null;         /* nav#TOC 在桌面端的父容器（右侧栏） */
@@ -1380,7 +1379,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
   }
 
-  /* 全站唯一选中态：桌面 nav 与窄屏副本里的同一锚点一起高亮 */
+  /* 全站唯一选中态：主目录与 Quarto 浮层副本里的同一锚点一起高亮 */
   function setTocActive(id) {
     document.querySelectorAll(TOC_SCOPE + ' ' + TOC_LINK).forEach(function (a) {
       const on = id !== '' && tocHrefId(a) === id;
@@ -1491,6 +1490,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   }
 
   function sortSidebarNumerically() {
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
     document.querySelectorAll('#quarto-sidebar ul').forEach(function (ul) {
       const items = Array.from(ul.children).filter(function (el) {
         return el.classList.contains('sidebar-item');
@@ -1498,11 +1498,10 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
       if (items.length <= 1) return;
 
       // numeric:true 让 "10" 排在 "2" 之后
-      items.sort(function (a, b) {
-        return textOf(a).localeCompare(textOf(b), undefined, { numeric: true, sensitivity: 'base' });
-      });
-
-      items.forEach(function (item) { ul.appendChild(item); });
+      const sorted = items.map(item => ({ item, label: textOf(item) }));
+      sorted.sort((a, b) => collator.compare(a.label, b.label));
+      if (sorted.every(({ item }, i) => item === items[i])) return;
+      sorted.forEach(({ item }) => ul.appendChild(item));
     });
   }
 
@@ -1541,56 +1540,46 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     setTocActive(current.id);
   }
 
-  function init() {
-    sortSidebarNumerically();
+  // Quarto 也会修改 .active，同一帧的滚动和章节变化只校正一次。
+  function scheduleHighlight() {
+    if (framePending || !tocTargets.length) return;
+    framePending = true;
+    requestAnimationFrame(function () {
+      framePending = false;
+      updateActiveTocLink();
+    });
+  }
+
+  function refreshLayout() {
     tagSidebarTitles();
     syncMobileToc();
-
-    // 监听只绑定一次；重复调用只刷新锚点缓存与高亮
-    if (!spyBound) {
-      spyBound = true;
-
-      let ticking = false;
-      window.addEventListener('scroll', function () {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          ticking = false;
-          updateActiveTocLink();
-        });
-      }, { passive: true });
-
-      document.addEventListener('click', onDocumentClick, true);
-
-      // Quarto 自带的 scrollspy 也会加 .active；等它更新后（rAF 晚一拍）再确认唯一高亮
-      window.addEventListener('quarto-sectionChanged', function () {
-        requestAnimationFrame(updateActiveTocLink);
-      });
-
-      // 跨过 992px 断点时，在「右侧栏」与「正文内折叠块」之间搬运目录
-      if (window.matchMedia) {
-        mobileMedia = window.matchMedia(MOBILE_MEDIA);
-        const handleBreakpoint = function () { syncMobileToc(); tagSidebarTitles(); };
-        if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', handleBreakpoint);
-        else if (mobileMedia.addListener) mobileMedia.addListener(handleBreakpoint);
-      }
-    }
-
     tocTargets = collectTargets();
     setTimeout(updateActiveTocLink, 150);
   }
 
+  function init() {
+    sortSidebarNumerically();
+    if (window.matchMedia) {
+      mobileMedia = window.matchMedia(MOBILE_MEDIA);
+      if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', refreshLayout);
+      else mobileMedia.addListener(refreshLayout);
+    }
+
+    document.addEventListener('click', onDocumentClick, true);
+    window.addEventListener('scroll', scheduleHighlight, { passive: true });
+    window.addEventListener('quarto-sectionChanged', scheduleHighlight);
+    window.addEventListener('load', refreshLayout, { once: true });
+    window.addEventListener('quarto-color-scheme-change', function () {
+      setTimeout(refreshLayout, 150);
+    });
+    refreshLayout();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }
-  window.addEventListener('load', init, { once: true });
-
-  // 深浅色切换后重新对齐
-  window.addEventListener('quarto-color-scheme-change', function () {
-    setTimeout(init, 150);
-  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

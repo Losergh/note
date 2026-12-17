@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-12">
+<meta name="dcterms.date" content="2026-12-17">
 
 <title>22.9 Connectedness I – Math Notes</title>
 <style>
@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ece319cf83569c875f03cf0888487a42.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -475,7 +475,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 12, 2026</p>
+      <p class="date">December 17, 2026</p>
     </div>
   </div>
   
@@ -524,7 +524,7 @@ f \circ (\tilde{p} \circ s) = \operatorname{id}_T,
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p><em>(Proof of <strong>?@thm-bertini-irreducibility</strong>)</em> Let <span class="math inline">\(n := \dim \overline{f(X)}\)</span>. It suffices to prove the theorem for <span class="math inline">\(d = n - 1\)</span>.</p>
+<p><em>(Proof of <a href="#thm-bertini-irreducibility" class="theorem-ref">Theorem 22.9.0</a>)</em> Let <span class="math inline">\(n := \dim \overline{f(X)}\)</span>. It suffices to prove the theorem for <span class="math inline">\(d = n - 1\)</span>.</p>
 <p>Indeed, suppose the result holds for <span class="math inline">\(d = n - 1\)</span>. For any other <span class="math inline">\(d &lt; n - 1\)</span>, let <span class="math inline">\(L \subseteq \mathbb{P}^r\)</span> be an <span class="math inline">\((r - d)\)</span>-plane. If <span class="math inline">\(f^{-1}(L)\)</span> were reducible for general <span class="math inline">\(L\)</span>, we could choose an <span class="math inline">\((r - n + 1)\)</span>-plane <span class="math inline">\(L' \subseteq L\)</span> such that <span class="math inline">\(L'\)</span> is “general” (i.e., <span class="math inline">\(f^{-1}(L')\)</span> is irreducible).</p>
 <p>Writing <span class="math inline">\(f^{-1}(L) = Y_1 \cup Y_2\)</span> with <span class="math inline">\(Y_1, Y_2\)</span> irreducible, each component has dimension <span class="math inline">\(\dim Y_i \ge n - d\)</span>. Setting <span class="math inline">\(k := n - 1 - d \ge 1\)</span>, we have <span class="math inline">\(\dim Y_i \ge k + 1\)</span>. Then: <span class="math display">\[
 f^{-1}(L') = \big(f^{-1}(L') \cap Y_1\big) \cup \big(f^{-1}(L') \cap Y_2\big).
@@ -548,7 +548,7 @@ V \setminus \big(f^{-1}(\Lambda) \times T\big) \xrightarrow{\;\sim\;} X \setminu
 x_0 \in f^{-1}(\Lambda) \cap X^{\mathrm{reg}} \cap f^{-1}(W)^{\mathrm{reg}}.
 \]</span> Then the map: <span class="math display">\[
 s: T \longrightarrow V, \quad t \longmapsto (x_0, t)
-\]</span> defines a section of <span class="math inline">\(p: V \to T\)</span> with <span class="math inline">\(s(T) \subseteq V^{\mathrm{reg}}\)</span>. By <strong>?@lem-irreducibility-fibers-section</strong>, the general fiber of <span class="math inline">\(p\)</span> is irreducible.</p>
+\]</span> defines a section of <span class="math inline">\(p: V \to T\)</span> with <span class="math inline">\(s(T) \subseteq V^{\mathrm{reg}}\)</span>. By <a href="#lem-irreducibility-fibers-section" class="theorem-ref">Lemma 22.9.1</a>, the general fiber of <span class="math inline">\(p\)</span> is irreducible.</p>
 </div>
 </div>
 <hr>
@@ -568,7 +568,7 @@ Z := \big\{ (x, L) \in X \times G \;\big|\; x \in f^{-1}(L) \big\} \subseteq X \
 \]</span> The projection <span class="math inline">\(Z \to X\)</span> realizes <span class="math inline">\(Z\)</span> as a Grassmannian bundle over <span class="math inline">\(X\)</span>. Since <span class="math inline">\(Z \to X\)</span> is an irreducible smooth bundle with irreducible fibers and <span class="math inline">\(X\)</span> is irreducible, <span class="math inline">\(Z\)</span> is irreducible.</p>
 <p>Let <span class="math inline">\(p: Z \to G\)</span> be the projection onto the second factor. Because <span class="math inline">\(X\)</span> is proper, <span class="math inline">\(p\)</span> is proper. Consider its Stein factorization: <span class="math display">\[
 Z \xrightarrow{\;\tilde{p}\;} W \xrightarrow{\;r\;} G.
-\]</span> The general fiber of <span class="math inline">\(p\)</span> is irreducible by <strong>?@thm-bertini-irreducibility</strong>, so <span class="math inline">\(r: W \to G\)</span> is generically bijective. Since <span class="math inline">\(G\)</span> is smooth, it is normal. By Zariski’s Main Theorem, <span class="math inline">\([K(W) : K(G)] = 1\)</span> implies <span class="math inline">\(W \cong G\)</span>. Therefore, every fiber of <span class="math inline">\(p\)</span> is connected, which shows that <span class="math inline">\(f^{-1}(L)\)</span> is connected for all <span class="math inline">\(L\)</span>.</p>
+\]</span> The general fiber of <span class="math inline">\(p\)</span> is irreducible by <a href="#thm-bertini-irreducibility" class="theorem-ref">Theorem 22.9.0</a>, so <span class="math inline">\(r: W \to G\)</span> is generically bijective. Since <span class="math inline">\(G\)</span> is smooth, it is normal. By Zariski’s Main Theorem, <span class="math inline">\([K(W) : K(G)] = 1\)</span> implies <span class="math inline">\(W \cong G\)</span>. Therefore, every fiber of <span class="math inline">\(p\)</span> is connected, which shows that <span class="math inline">\(f^{-1}(L)\)</span> is connected for all <span class="math inline">\(L\)</span>.</p>
 </div>
 </div>
 <div id="cor-curve-connecting-points" class="theorem kind-corollary">
@@ -581,7 +581,7 @@ Z \xrightarrow{\;\tilde{p}\;} W \xrightarrow{\;r\;} G.
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
 <p>Let <span class="math inline">\(X' := \mathrm{Bl}_{\{x_1, x_2\}} X\)</span>, and let <span class="math inline">\(E_1, E_2 \subseteq X'\)</span> be the exceptional divisors. Choose a quasi-finite morphism <span class="math inline">\(f: X' \to \mathbb{P}^r\)</span>. Let <span class="math inline">\(L \subseteq \mathbb{P}^r\)</span> be a linear subspace of codimension <span class="math inline">\(\dim X - 1\)</span> such that <span class="math inline">\(f(E_i) \cap L \neq \varnothing\)</span>. For a general choice of <span class="math inline">\(L\)</span>, the restriction <span class="math inline">\(f|_{E_i}\)</span> is finite.</p>
-<p>By <strong>?@thm-bertini-irreducibility</strong>, <span class="math inline">\(f^{-1}(L)\)</span> is irreducible of dimension <span class="math inline">\(1\)</span>. Setting <span class="math inline">\(\widetilde{C} := f^{-1}(L)\)</span> and taking its image <span class="math inline">\(C := \pi\big(f^{-1}(L)\big) \subseteq X\)</span> under the blow-down morphism <span class="math inline">\(\pi: X' \to X\)</span>, we obtain an irreducible curve <span class="math inline">\(C\)</span> joining <span class="math inline">\(x_1\)</span> and <span class="math inline">\(x_2\)</span>.</p>
+<p>By <a href="#thm-bertini-irreducibility" class="theorem-ref">Theorem 22.9.0</a>, <span class="math inline">\(f^{-1}(L)\)</span> is irreducible of dimension <span class="math inline">\(1\)</span>. Setting <span class="math inline">\(\widetilde{C} := f^{-1}(L)\)</span> and taking its image <span class="math inline">\(C := \pi\big(f^{-1}(L)\big) \subseteq X\)</span> under the blow-down morphism <span class="math inline">\(\pi: X' \to X\)</span>, we obtain an irreducible curve <span class="math inline">\(C\)</span> joining <span class="math inline">\(x_1\)</span> and <span class="math inline">\(x_2\)</span>.</p>
 </div>
 </div>
 <hr>
@@ -625,7 +625,7 @@ X @&gt;&gt;&gt; f(X) @&gt;&gt;&gt; \mathbb{P}^r \times \mathbb{P}^r
 \end{CD}
 \]</span> where <span class="math inline">\(V_{f(X)} := \operatorname{Im}(f_V)\)</span> is a <span class="math inline">\(\mathbb{G}_m\)</span>-bundle over <span class="math inline">\(f(X)\)</span>. By flatness, <span class="math inline">\(\dim V_{f(X)} = \dim \overline{f(X)} + 1\)</span>. Thus: <span class="math display">\[
 \dim \overline{f_V(V_X)} = \dim \overline{f(X)} + 1 &gt; r + 1 = \operatorname{codim}_{\mathbb{P}^{2r+1}}(\mathcal{L}).
-\]</span> By <strong>?@thm-bertini-connectedness-proper</strong>, <span class="math inline">\(f_V^{-1}(\mathcal{L})\)</span> is connected.</p>
+\]</span> By <a href="#thm-bertini-connectedness-proper" class="theorem-ref">Theorem 22.9.2</a>, <span class="math inline">\(f_V^{-1}(\mathcal{L})\)</span> is connected.</p>
 <p>Set-theoretically, we have <span class="math inline">\(p\big(f_V^{-1}(\mathcal{L})\big) = f^{-1}(\Delta)\)</span>: - First, <span class="math inline">\(p\big(f_V^{-1}(\mathcal{L})\big) \subseteq f^{-1}(\Delta)\)</span> is clear because <span class="math inline">\(p(\mathcal{L}) = \Delta\)</span>. - Conversely, for any <span class="math inline">\(x \in f^{-1}(\Delta)\)</span>, lift <span class="math inline">\(f(x)\)</span> to the unique point <span class="math inline">\(y \in \mathcal{L}\)</span>. Then there exists a unique <span class="math inline">\((x, y) \in V_X\)</span> such that <span class="math inline">\(f_V(x, y) = y \in \mathcal{L}\)</span> and <span class="math inline">\(p(x, y) = x\)</span>. Thus <span class="math inline">\((x, y) \in f_V^{-1}(\mathcal{L})\)</span>, which gives <span class="math inline">\(x \in p\big(f_V^{-1}(\mathcal{L})\big)\)</span>.</p>
 <p>Since <span class="math inline">\(p\)</span> is continuous, <span class="math inline">\(f^{-1}(\Delta) = p\big(f_V^{-1}(\mathcal{L})\big)\)</span> is connected.</p>
 </div>
@@ -636,7 +636,7 @@ X @&gt;&gt;&gt; f(X) @&gt;&gt;&gt; \mathbb{P}^r \times \mathbb{P}^r
 <p>Let <span class="math inline">\(X, Y \subseteq \mathbb{P}^r\)</span> be irreducible subvarieties over an algebraically closed field. If <span class="math inline">\(\dim X + \dim Y &gt; r\)</span>, then: <span class="math display">\[
 X \cap Y
 \]</span> is connected.</p>
-<p><em>Proof:</em> Notice that <span class="math inline">\(X \cap Y\)</span> is the preimage of <span class="math inline">\(\Delta\)</span> under the inclusion <span class="math inline">\(X \times Y \hookrightarrow \mathbb{P}^r \times \mathbb{P}^r\)</span>. Since <span class="math inline">\(\dim(X \times Y) = \dim X + \dim Y &gt; r\)</span>, the connectedness follows directly from <strong>?@thm-fulton-hansen</strong>.</p>
+<p><em>Proof:</em> Notice that <span class="math inline">\(X \cap Y\)</span> is the preimage of <span class="math inline">\(\Delta\)</span> under the inclusion <span class="math inline">\(X \times Y \hookrightarrow \mathbb{P}^r \times \mathbb{P}^r\)</span>. Since <span class="math inline">\(\dim(X \times Y) = \dim X + \dim Y &gt; r\)</span>, the connectedness follows directly from <a href="#thm-fulton-hansen" class="theorem-ref">Theorem 22.9.4</a>.</p>
 </div>
 </div>
 <div id="exm-multiprojective-connectedness" class="theorem kind-example">
@@ -720,7 +720,7 @@ X = V(x_1, x_2, x_3) \cup V(x_4, x_5, x_6) = V\big(\{x_i x_j \mid 1 \le i \le 3,
 \]</span></p>
 <p><strong>Question:</strong> Is <span class="math inline">\(X\)</span> a set-theoretic local complete intersection (LCI) defined by <span class="math inline">\(3\)</span> functions at the origin? (Check on stalk/completion).</p>
 <p><strong>Analysis:</strong> Since <span class="math inline">\(V(x_1, x_2, x_3) \cap V(x_4, x_5, x_6) = \{0\}\)</span>, the scheme <span class="math inline">\(X\)</span> is <span class="math inline">\(0\)</span>-connected, but <strong>not</strong> <span class="math inline">\(1\)</span>-connected.</p>
-<p>For any affine open neighborhood <span class="math inline">\(U = \operatorname{Spec} A \ni 0\)</span> with <span class="math inline">\(A\)</span> regular of dimension <span class="math inline">\(6\)</span>, if <span class="math inline">\(U \cap X = \operatorname{Spec}\big(A / (f_1, f_2, f_3)\big)\)</span>, then by <strong>?@cor-complete-local-domain</strong>: <span class="math display">\[
+<p>For any affine open neighborhood <span class="math inline">\(U = \operatorname{Spec} A \ni 0\)</span> with <span class="math inline">\(A\)</span> regular of dimension <span class="math inline">\(6\)</span>, if <span class="math inline">\(U \cap X = \operatorname{Spec}\big(A / (f_1, f_2, f_3)\big)\)</span>, then by <a href="#cor-complete-local-domain" class="theorem-ref">Corollary 22.9.12</a>: <span class="math display">\[
 U \cap X \quad \text{would be } (6 - 1 - 3 = 2)\text{-connected},
 \]</span> which is a contradiction. The claim is even false for <span class="math inline">\(4\)</span> functions (which would force <span class="math inline">\(U \cap X\)</span> to be <span class="math inline">\(1\)</span>-connected). What about <span class="math inline">\(5\)</span> functions?</p>
 <p><strong>Answer:</strong> <span class="math inline">\(X\)</span> <strong>is</strong> a set-theoretic complete intersection of <span class="math inline">\(5\)</span> functions. Consider the polynomials in the indeterminate <span class="math inline">\(T\)</span>: <span class="math display">\[
@@ -746,7 +746,7 @@ f_1 f_2 = x_1 x_4 + (x_1 x_5 + x_2 x_4) T + (x_1 x_6 + x_2 x_5 + x_3 x_4) T^2 + 
 <p>Consider the product morphism <span class="math inline">\(F = f \times f: X \times X \to \mathbb{P}^r \times \mathbb{P}^r\)</span>. Then: <span class="math display">\[
 F^{-1}(\Delta_{\mathbb{P}^r}) = X \times_{\mathbb{P}^r} X = \big\{ (x, y) \in X \times X \;\big|\; f(x) = f(y) \big\}.
 \]</span> The morphism <span class="math inline">\(f\)</span> is injective on closed points if and only if <span class="math inline">\(F^{-1}(\Delta_{\mathbb{P}^r}) = \Delta_X\)</span>.</p>
-<p>Because <span class="math inline">\(\dim \overline{\operatorname{Im} F} = \dim(X \times X) = 2n &gt; r\)</span>, <strong>?@thm-fulton-hansen</strong> implies that: <span class="math display">\[
+<p>Because <span class="math inline">\(\dim \overline{\operatorname{Im} F} = \dim(X \times X) = 2n &gt; r\)</span>, <a href="#thm-fulton-hansen" class="theorem-ref">Theorem 22.9.4</a> implies that: <span class="math display">\[
 X \times_{\mathbb{P}^r} X
 \]</span> is connected.</p>
 <p>Since <span class="math inline">\(f: X \to \mathbb{P}^r\)</span> is separated and unramified, the diagonal morphism: <span class="math display">\[
@@ -793,7 +793,7 @@ T_x X^\vee \twoheadrightarrow T_{y_i} \widetilde{X}^\vee, \quad \sum_{j=1}^r a_j
 \widetilde{X} \xrightarrow{\;\nu\;} X \xhookrightarrow{\phantom{\to}} \mathbb{P}^r.
 \]</span> Then <span class="math inline">\(\widetilde{X} \to \mathbb{P}^r\)</span> is an unramified morphism from a complete variety of dimension <span class="math inline">\(\dim \widetilde{X} = r - 1\)</span>. Since <span class="math inline">\(r \ge 3\)</span>: <span class="math display">\[
 2(r - 1) = 2r - 2 &gt; r.
-\]</span> By <strong>?@thm-ramification-closed-embedding</strong>, <span class="math inline">\(\widetilde{X} \hookrightarrow \mathbb{P}^r\)</span> must be a closed embedding. But this implies that <span class="math inline">\(X \cong \widetilde{X}\)</span> is smooth, contradicting the assumption that <span class="math inline">\(X\)</span> is singular.</p>
+\]</span> By <a href="#thm-ramification-closed-embedding" class="theorem-ref">Theorem 22.9.15</a>, <span class="math inline">\(\widetilde{X} \hookrightarrow \mathbb{P}^r\)</span> must be a closed embedding. But this implies that <span class="math inline">\(X \cong \widetilde{X}\)</span> is smooth, contradicting the assumption that <span class="math inline">\(X\)</span> is singular.</p>
 </div>
 </div>
 <div id="exm-simple-connectedness" class="theorem kind-example">
@@ -811,7 +811,7 @@ T_x X^\vee \twoheadrightarrow T_{y_i} \widetilde{X}^\vee, \quad \sum_{j=1}^r a_j
 <div class="proof-body">
 <p>Suppose <span class="math inline">\(p: Y \to X\)</span> is a connected finite étale cover. Let <span class="math inline">\(Y' \subseteq Y\)</span> be an irreducible component of <span class="math inline">\(Y\)</span>. The composite morphism: <span class="math display">\[
 Y' \xhookrightarrow{\phantom{\to}} Y \xrightarrow{\;p\;} X \xhookrightarrow{\phantom{\to}} \mathbb{P}^r
-\]</span> is unramified. Since <span class="math inline">\(\dim Y' = n\)</span> and <span class="math inline">\(2n &gt; r\)</span>, <strong>?@thm-ramification-closed-embedding</strong> implies that <span class="math inline">\(Y' \hookrightarrow \mathbb{P}^r\)</span> is a closed embedding.</p>
+\]</span> is unramified. Since <span class="math inline">\(\dim Y' = n\)</span> and <span class="math inline">\(2n &gt; r\)</span>, <a href="#thm-ramification-closed-embedding" class="theorem-ref">Theorem 22.9.15</a> implies that <span class="math inline">\(Y' \hookrightarrow \mathbb{P}^r\)</span> is a closed embedding.</p>
 <p>Therefore, <span class="math inline">\(p|_{Y'}: Y' \xrightarrow{\sim} X\)</span> is an isomorphism. Because <span class="math inline">\(Y\)</span> is connected and étale over <span class="math inline">\(X\)</span>, it follows that <span class="math inline">\(Y = Y' \cong X\)</span>, so <span class="math inline">\(X\)</span> admits no nontrivial connected finite étale covers. Hence <span class="math inline">\(\pi_1^{\text{ét}}(X) = \{e\}\)</span>.</p>
 </div>
 </div>
@@ -1253,7 +1253,6 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   scroll-margin-top: 4.8rem !important;
 }
 </style>
-
 <script>
 (function () {
   "use strict";
@@ -1270,7 +1269,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   const MOBILE_MEDIA = '(max-width: 991.98px)';
 
   let tocTargets = [];
-  let spyBound = false;
+  let framePending = false;
   let mobileHost = null;
   let mobileMedia = null;
   let tocHome = null;         /* nav#TOC 在桌面端的父容器（右侧栏） */
@@ -1311,7 +1310,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
   }
 
-  /* 全站唯一选中态：桌面 nav 与窄屏副本里的同一锚点一起高亮 */
+  /* 全站唯一选中态：主目录与 Quarto 浮层副本里的同一锚点一起高亮 */
   function setTocActive(id) {
     document.querySelectorAll(TOC_SCOPE + ' ' + TOC_LINK).forEach(function (a) {
       const on = id !== '' && tocHrefId(a) === id;
@@ -1422,6 +1421,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   }
 
   function sortSidebarNumerically() {
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
     document.querySelectorAll('#quarto-sidebar ul').forEach(function (ul) {
       const items = Array.from(ul.children).filter(function (el) {
         return el.classList.contains('sidebar-item');
@@ -1429,11 +1429,10 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
       if (items.length <= 1) return;
 
       // numeric:true 让 "10" 排在 "2" 之后
-      items.sort(function (a, b) {
-        return textOf(a).localeCompare(textOf(b), undefined, { numeric: true, sensitivity: 'base' });
-      });
-
-      items.forEach(function (item) { ul.appendChild(item); });
+      const sorted = items.map(item => ({ item, label: textOf(item) }));
+      sorted.sort((a, b) => collator.compare(a.label, b.label));
+      if (sorted.every(({ item }, i) => item === items[i])) return;
+      sorted.forEach(({ item }) => ul.appendChild(item));
     });
   }
 
@@ -1472,56 +1471,46 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     setTocActive(current.id);
   }
 
-  function init() {
-    sortSidebarNumerically();
+  // Quarto 也会修改 .active，同一帧的滚动和章节变化只校正一次。
+  function scheduleHighlight() {
+    if (framePending || !tocTargets.length) return;
+    framePending = true;
+    requestAnimationFrame(function () {
+      framePending = false;
+      updateActiveTocLink();
+    });
+  }
+
+  function refreshLayout() {
     tagSidebarTitles();
     syncMobileToc();
-
-    // 监听只绑定一次；重复调用只刷新锚点缓存与高亮
-    if (!spyBound) {
-      spyBound = true;
-
-      let ticking = false;
-      window.addEventListener('scroll', function () {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          ticking = false;
-          updateActiveTocLink();
-        });
-      }, { passive: true });
-
-      document.addEventListener('click', onDocumentClick, true);
-
-      // Quarto 自带的 scrollspy 也会加 .active；等它更新后（rAF 晚一拍）再确认唯一高亮
-      window.addEventListener('quarto-sectionChanged', function () {
-        requestAnimationFrame(updateActiveTocLink);
-      });
-
-      // 跨过 992px 断点时，在「右侧栏」与「正文内折叠块」之间搬运目录
-      if (window.matchMedia) {
-        mobileMedia = window.matchMedia(MOBILE_MEDIA);
-        const handleBreakpoint = function () { syncMobileToc(); tagSidebarTitles(); };
-        if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', handleBreakpoint);
-        else if (mobileMedia.addListener) mobileMedia.addListener(handleBreakpoint);
-      }
-    }
-
     tocTargets = collectTargets();
     setTimeout(updateActiveTocLink, 150);
   }
 
+  function init() {
+    sortSidebarNumerically();
+    if (window.matchMedia) {
+      mobileMedia = window.matchMedia(MOBILE_MEDIA);
+      if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', refreshLayout);
+      else mobileMedia.addListener(refreshLayout);
+    }
+
+    document.addEventListener('click', onDocumentClick, true);
+    window.addEventListener('scroll', scheduleHighlight, { passive: true });
+    window.addEventListener('quarto-sectionChanged', scheduleHighlight);
+    window.addEventListener('load', refreshLayout, { once: true });
+    window.addEventListener('quarto-color-scheme-change', function () {
+      setTimeout(refreshLayout, 150);
+    });
+    refreshLayout();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }
-  window.addEventListener('load', init, { once: true });
-
-  // 深浅色切换后重新对齐
-  window.addEventListener('quarto-color-scheme-change', function () {
-    setTimeout(init, 150);
-  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

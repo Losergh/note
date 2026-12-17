@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-12">
+<meta name="dcterms.date" content="2026-12-17">
 
 <title>23.4 Quotients – Math Notes</title>
 <style>
@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ece319cf83569c875f03cf0888487a42.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -434,7 +434,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 12, 2026</p>
+      <p class="date">December 17, 2026</p>
     </div>
   </div>
   
@@ -490,7 +490,7 @@ B \otimes_A B @&lt;&lt;&lt; A @&lt;&lt;{\exists!\,\bar{\varphi}^\sharp}&lt; \mat
 <div id="def-quotient-group" class="theorem kind-definition">
 <div class="theorem-header is-clickable"><span><strong>Definition 23.4.1</strong></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\(G\)</span> be a linear algebraic group and <span class="math inline">\(N \unlhd G\)</span> a normal closed subgroup. If there exists a quotient map <span class="math inline">\(q: G \to Q\)</span> such that <span class="math inline">\(\ker q = N\)</span>, then <span class="math inline">\(Q\)</span> is called the <strong>quotient group</strong> of <span class="math inline">\(G\)</span> by <span class="math inline">\(N\)</span>, denoted <span class="math inline">\(G/N\)</span>. By <strong>?@thm-quotient-universal-property</strong>, <span class="math inline">\(Q\)</span> is unique up to unique isomorphism.</p>
+<p>Let <span class="math inline">\(G\)</span> be a linear algebraic group and <span class="math inline">\(N \unlhd G\)</span> a normal closed subgroup. If there exists a quotient map <span class="math inline">\(q: G \to Q\)</span> such that <span class="math inline">\(\ker q = N\)</span>, then <span class="math inline">\(Q\)</span> is called the <strong>quotient group</strong> of <span class="math inline">\(G\)</span> by <span class="math inline">\(N\)</span>, denoted <span class="math inline">\(G/N\)</span>. By <a href="#thm-quotient-universal-property" class="theorem-ref">Theorem 23.4.0</a>, <span class="math inline">\(Q\)</span> is unique up to unique isomorphism.</p>
 </div>
 </div>
 <div id="def-fixed-points" class="theorem kind-definition">
@@ -534,7 +534,7 @@ g \cdot (v_i)_S = (v_i)_S \quad \text{in } V \otimes_k S.
 <div class="proof-body">
 <p>Let <span class="math inline">\(R \in \mathbf{Alg}_{/k}\)</span> and <span class="math inline">\(v \in V^N \otimes_k R\)</span>. For any <span class="math inline">\(R\)</span>-algebra <span class="math inline">\(R'\)</span> and any <span class="math inline">\(g \in G(R')\)</span>, we must show that: <span class="math display">\[
 (g \cdot v_R)_{R'} \in V^N \otimes_k R'.
-\]</span> By <strong>?@lem-fixed-points-base-change</strong>, it suffices to show that for any <span class="math inline">\(n' \in N(R')\)</span>: <span class="math display">\[
+\]</span> By <a href="#lem-fixed-points-base-change" class="theorem-ref">Lemma 23.4.3</a>, it suffices to show that for any <span class="math inline">\(n' \in N(R')\)</span>: <span class="math display">\[
 n' \cdot (g \cdot v_R)_{R'} = (g \cdot v_R)_{R'}.
 \]</span> Writing <span class="math inline">\(g'\)</span> for the image of <span class="math inline">\(g\)</span> in <span class="math inline">\(G(R')\)</span>, since <span class="math inline">\(N \unlhd G\)</span> is normal, <span class="math inline">\(g'^{-1} n' g' \in N(R')\)</span>. Since <span class="math inline">\(v \in V^N \otimes_k R\)</span>, <span class="math inline">\((g'^{-1} n' g') \cdot v_{R'} = v_{R'}\)</span>. Therefore: <span class="math display">\[
 n' \cdot (g' \cdot v_{R'}) = g' \cdot \big( (g'^{-1} n' g') \cdot v_{R'} \big) = g' \cdot v_{R'} = (g \cdot v_R)_{R'}.
@@ -549,7 +549,7 @@ H = \operatorname{Stab}_G(L) \quad \text{and } H \text{ acts trivially on } L.
 \]</span></p>
 </div>
 </div>
-<p>To prove <strong>?@prp-chevalley-normal</strong>, we establish two preliminary lemmas.</p>
+<p>To prove <a href="#prp-chevalley-normal" class="theorem-ref">Proposition 23.4.5</a>, we establish two preliminary lemmas.</p>
 <div id="lem-semisimple-summand" class="theorem kind-lemma">
 <div class="theorem-header is-clickable"><span><strong>Lemma 23.4.6</strong> (Lemma B)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
@@ -575,16 +575,16 @@ V = W \oplus \bigoplus_{j \in J} S_j.
 <p>If such a <span class="math inline">\(W\)</span> exists, then in the dual representation <span class="math inline">\(W^\vee \in \mathbf{Rep}_k(G)\)</span>, the dual line <span class="math inline">\(L_1^\vee\)</span> is an <span class="math inline">\(H\)</span>-subrepresentation on which <span class="math inline">\(H\)</span> acts via <span class="math inline">\(-m\chi\)</span>.</p>
 <p><strong>Step 2: Case 1 — <span class="math inline">\(G(k)\)</span> is Zariski dense in <span class="math inline">\(G\)</span>.</strong> This occurs, for example, when <span class="math inline">\(G\)</span> is smooth or reduced over an algebraically closed field. Let <span class="math inline">\(W \subseteq V\)</span> be the sum of all <span class="math inline">\(1\)</span>-dimensional <span class="math inline">\(H\)</span>-stable subspaces of <span class="math inline">\(V\)</span>. We claim that <span class="math inline">\(W\)</span> is <span class="math inline">\(G\)</span>-stable: Since <span class="math inline">\(H \unlhd G\)</span>, for any <span class="math inline">\(g \in G(k)\)</span> and <span class="math inline">\(h \in H(k)\)</span>, <span class="math inline">\(g^{-1} h g \in H(k)\)</span>. For any <span class="math inline">\(v \in L_\chi \subseteq W\)</span>, <span class="math display">\[
 h \cdot (g \cdot v) = g \cdot (g^{-1} h g \cdot v) = g \cdot \big(\chi(g^{-1} h g) v\big) = \chi(g^{-1} h g) (g \cdot v).
-\]</span> Hence <span class="math inline">\(g \cdot v\)</span> is an eigenvector for <span class="math inline">\(H\)</span>, so <span class="math inline">\(g \cdot W \subseteq W\)</span>. Since <span class="math inline">\(G(k)\)</span> is Zariski dense in <span class="math inline">\(G\)</span>, <span class="math inline">\(\operatorname{Stab}_G(W) = G\)</span>, so <span class="math inline">\((W, r|_W) \in \mathbf{Rep}_k(G)\)</span>. By definition, <span class="math inline">\(W\)</span> is a sum of <span class="math inline">\(1\)</span>-dimensional (hence simple) <span class="math inline">\(H\)</span>-representations. By <strong>?@lem-semisimple-summand</strong> (Lemma B), <span class="math inline">\(L\)</span> is a direct summand of <span class="math inline">\(W\)</span> as an <span class="math inline">\(H\)</span>-representation. Thus <span class="math inline">\(L^\vee \subseteq W^\vee\)</span> is a subrepresentation with character <span class="math inline">\(-\chi\)</span> (here <span class="math inline">\(m = 1\)</span>).</p>
+\]</span> Hence <span class="math inline">\(g \cdot v\)</span> is an eigenvector for <span class="math inline">\(H\)</span>, so <span class="math inline">\(g \cdot W \subseteq W\)</span>. Since <span class="math inline">\(G(k)\)</span> is Zariski dense in <span class="math inline">\(G\)</span>, <span class="math inline">\(\operatorname{Stab}_G(W) = G\)</span>, so <span class="math inline">\((W, r|_W) \in \mathbf{Rep}_k(G)\)</span>. By definition, <span class="math inline">\(W\)</span> is a sum of <span class="math inline">\(1\)</span>-dimensional (hence simple) <span class="math inline">\(H\)</span>-representations. By <a href="#lem-semisimple-summand" class="theorem-ref">Lemma 23.4.6</a> (Lemma B), <span class="math inline">\(L\)</span> is a direct summand of <span class="math inline">\(W\)</span> as an <span class="math inline">\(H\)</span>-representation. Thus <span class="math inline">\(L^\vee \subseteq W^\vee\)</span> is a subrepresentation with character <span class="math inline">\(-\chi\)</span> (here <span class="math inline">\(m = 1\)</span>).</p>
 <p><strong>Step 3: Case 2 — General case (characteristic <span class="math inline">\(p &gt; 0\)</span>).</strong> If <span class="math inline">\(\operatorname{char} k = 0\)</span>, <span class="math inline">\(G\)</span> is always smooth, so Case 1 applies. Assume <span class="math inline">\(\operatorname{char} k = p &gt; 0\)</span>. For a sufficiently large integer <span class="math inline">\(r \ge 1\)</span>, let <span class="math inline">\(F_G^r: G \to G^{(p^r)}\)</span> be the <span class="math inline">\(r\)</span>-th Frobenius morphism, and let <span class="math inline">\(N = \ker F_G^r\)</span> be the Frobenius kernel. Consider the representation <span class="math inline">\(S^{p^r}(V) \in \mathbf{Rep}_k(G)\)</span> and the line <span class="math inline">\(L^{\otimes p^r} \subseteq S^{p^r}(V)\)</span>. Choose a basis <span class="math inline">\(\{e_1, \dots, e_n\}\)</span> of <span class="math inline">\(V\)</span> such that <span class="math inline">\(L = k e_1\)</span>. Under <span class="math inline">\(r: G \to \mathrm{GL}_n\)</span>, the elements <span class="math inline">\(n \in N(R)\)</span> satisfy <span class="math inline">\(r(n) = (a_{ij})\)</span> with <span class="math inline">\(a_{ij}^{p^r} = \delta_{ij}\)</span>. In the symmetric power <span class="math inline">\(S^{p^r}(V)\)</span>, <span class="math display">\[
 n \cdot e_1^{\otimes p^r} = \left(\sum_{i=1}^n a_{i1} e_i\right)^{\!\![p^r]} = \sum_{i=1}^n a_{i1}^{p^r} e_i^{[p^r]} = e_1^{[p^r]}.
-\]</span> Therefore, <span class="math inline">\(L^{\otimes p^r} \subseteq \big(S^{p^r}(V)\big)^N\)</span>. By <strong>?@lem-normal-fixed-stable</strong>, <span class="math inline">\(V_1 := \big(S^{p^r}(V)\big)^N\)</span> is a subrepresentation of <span class="math inline">\(G\)</span>. Since <span class="math inline">\(N\)</span> acts trivially on <span class="math inline">\(V_1\)</span>, the action of <span class="math inline">\(G\)</span> on <span class="math inline">\(V_1\)</span> factors through the quotient <span class="math inline">\(Z := G/N \cong \operatorname{Im}(F_G^r)\)</span>. For <span class="math inline">\(r \gg 0\)</span>, <span class="math inline">\(Z\)</span> is reduced, and since <span class="math inline">\(k = \bar{k}\)</span>, <span class="math inline">\(Z(k)\)</span> is Zariski dense in <span class="math inline">\(Z\)</span>. Applying Case 1 to <span class="math inline">\(Z\)</span>, there exists a subrepresentation <span class="math inline">\(W \subseteq V_1\)</span> containing a line <span class="math inline">\(L_1\)</span> on which <span class="math inline">\(H\)</span> acts via <span class="math inline">\(\chi^{p^r}\)</span>, and <span class="math inline">\(L_1\)</span> is a direct summand of <span class="math inline">\(W\)</span>. Thus the dual representation yields the character <span class="math inline">\(-p^r \chi\)</span> (with <span class="math inline">\(m = p^r\)</span>).</p>
+\]</span> Therefore, <span class="math inline">\(L^{\otimes p^r} \subseteq \big(S^{p^r}(V)\big)^N\)</span>. By <a href="#lem-normal-fixed-stable" class="theorem-ref">Lemma 23.4.4</a>, <span class="math inline">\(V_1 := \big(S^{p^r}(V)\big)^N\)</span> is a subrepresentation of <span class="math inline">\(G\)</span>. Since <span class="math inline">\(N\)</span> acts trivially on <span class="math inline">\(V_1\)</span>, the action of <span class="math inline">\(G\)</span> on <span class="math inline">\(V_1\)</span> factors through the quotient <span class="math inline">\(Z := G/N \cong \operatorname{Im}(F_G^r)\)</span>. For <span class="math inline">\(r \gg 0\)</span>, <span class="math inline">\(Z\)</span> is reduced, and since <span class="math inline">\(k = \bar{k}\)</span>, <span class="math inline">\(Z(k)\)</span> is Zariski dense in <span class="math inline">\(Z\)</span>. Applying Case 1 to <span class="math inline">\(Z\)</span>, there exists a subrepresentation <span class="math inline">\(W \subseteq V_1\)</span> containing a line <span class="math inline">\(L_1\)</span> on which <span class="math inline">\(H\)</span> acts via <span class="math inline">\(\chi^{p^r}\)</span>, and <span class="math inline">\(L_1\)</span> is a direct summand of <span class="math inline">\(W\)</span>. Thus the dual representation yields the character <span class="math inline">\(-p^r \chi\)</span> (with <span class="math inline">\(m = p^r\)</span>).</p>
 </div>
 </div>
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p><em>(Proof of <strong>?@prp-chevalley-normal</strong>)</em> By Chevalley’s theorem (Theorem 5.2.1), there exists a representation <span class="math inline">\((V, r_V) \in \mathbf{Rep}_k(G)\)</span> and a <span class="math inline">\(1\)</span>-dimensional subspace <span class="math inline">\(L \subseteq V\)</span> such that <span class="math inline">\(H = \operatorname{Stab}_G(L)\)</span>. The subgroup <span class="math inline">\(H\)</span> acts on <span class="math inline">\(L\)</span> via a character <span class="math inline">\(\chi: H \to \mathrm{GL}(L) \cong \mathbb{G}_m\)</span>. If <span class="math inline">\(\chi = 1\)</span> is trivial, the statement is already satisfied. If <span class="math inline">\(\chi \ne 1\)</span>, by <strong>?@lem-character-dual</strong> (Lemma A), there exists a representation <span class="math inline">\((W, r_W) \in \mathbf{Rep}_k(G)\)</span> and a line <span class="math inline">\(L' \subseteq W\)</span> such that <span class="math inline">\(H \le \operatorname{Stab}_G(L')\)</span> and <span class="math inline">\(H\)</span> acts on <span class="math inline">\(L'\)</span> via <span class="math inline">\(-m\chi\)</span> for some <span class="math inline">\(m \ge 1\)</span>. Consider the representation <span class="math display">\[
+<p><em>(Proof of <a href="#prp-chevalley-normal" class="theorem-ref">Proposition 23.4.5</a>)</em> By Chevalley’s theorem (Theorem 5.2.1), there exists a representation <span class="math inline">\((V, r_V) \in \mathbf{Rep}_k(G)\)</span> and a <span class="math inline">\(1\)</span>-dimensional subspace <span class="math inline">\(L \subseteq V\)</span> such that <span class="math inline">\(H = \operatorname{Stab}_G(L)\)</span>. The subgroup <span class="math inline">\(H\)</span> acts on <span class="math inline">\(L\)</span> via a character <span class="math inline">\(\chi: H \to \mathrm{GL}(L) \cong \mathbb{G}_m\)</span>. If <span class="math inline">\(\chi = 1\)</span> is trivial, the statement is already satisfied. If <span class="math inline">\(\chi \ne 1\)</span>, by <a href="#lem-character-dual" class="theorem-ref">Lemma 23.4.7</a> (Lemma A), there exists a representation <span class="math inline">\((W, r_W) \in \mathbf{Rep}_k(G)\)</span> and a line <span class="math inline">\(L' \subseteq W\)</span> such that <span class="math inline">\(H \le \operatorname{Stab}_G(L')\)</span> and <span class="math inline">\(H\)</span> acts on <span class="math inline">\(L'\)</span> via <span class="math inline">\(-m\chi\)</span> for some <span class="math inline">\(m \ge 1\)</span>. Consider the representation <span class="math display">\[
 \widetilde{V} := V^{\otimes m} \otimes_k W \in \mathbf{Rep}_k(G),
 \]</span> and the <span class="math inline">\(1\)</span>-dimensional subspace <span class="math inline">\(\widetilde{L} := L^{\otimes m} \otimes_k L' \subseteq \widetilde{V}\)</span>. The character by which <span class="math inline">\(H\)</span> acts on <span class="math inline">\(\widetilde{L}\)</span> is: <span class="math display">\[
 \chi^m \cdot (-m\chi) = 1 \quad (\text{trivial}).
@@ -635,7 +635,7 @@ i_G(R): G(R) \longrightarrow G_A(A \otimes_k R) = G(A \otimes_k R),
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p><strong>Case 1: <span class="math inline">\(k = \bar{k}\)</span>.</strong> By <strong>?@prp-chevalley-normal</strong>, there exists a representation <span class="math inline">\((V, r_V) \in \mathbf{Rep}_k(G)\)</span> and a line <span class="math inline">\(L \subseteq V\)</span> such that <span class="math inline">\(\operatorname{Stab}_G(L) = H\)</span> and <span class="math inline">\(H\)</span> acts trivially on <span class="math inline">\(L\)</span>. Since <span class="math inline">\(H\)</span> acts trivially on <span class="math inline">\(L\)</span>, we have <span class="math inline">\(L \subseteq V^H\)</span>. By <strong>?@lem-normal-fixed-stable</strong>, <span class="math inline">\(V^H\)</span> is a <span class="math inline">\(G\)</span>-subrepresentation of <span class="math inline">\(V\)</span>. Let <span class="math inline">\(\alpha: G \to \mathrm{GL}(V^H)\)</span> be the restriction of <span class="math inline">\(r_V\)</span> to <span class="math inline">\(V^H\)</span>. Since <span class="math inline">\(H\)</span> acts trivially on <span class="math inline">\(V^H\)</span>, we have <span class="math inline">\(H \le \ker \alpha\)</span>. On the other hand, since <span class="math inline">\(L \subseteq V^H\)</span>, any <span class="math inline">\(g \in \ker \alpha\)</span> fixes <span class="math inline">\(L\)</span> pointwise, which means: <span class="math display">\[
+<p><strong>Case 1: <span class="math inline">\(k = \bar{k}\)</span>.</strong> By <a href="#prp-chevalley-normal" class="theorem-ref">Proposition 23.4.5</a>, there exists a representation <span class="math inline">\((V, r_V) \in \mathbf{Rep}_k(G)\)</span> and a line <span class="math inline">\(L \subseteq V\)</span> such that <span class="math inline">\(\operatorname{Stab}_G(L) = H\)</span> and <span class="math inline">\(H\)</span> acts trivially on <span class="math inline">\(L\)</span>. Since <span class="math inline">\(H\)</span> acts trivially on <span class="math inline">\(L\)</span>, we have <span class="math inline">\(L \subseteq V^H\)</span>. By <a href="#lem-normal-fixed-stable" class="theorem-ref">Lemma 23.4.4</a>, <span class="math inline">\(V^H\)</span> is a <span class="math inline">\(G\)</span>-subrepresentation of <span class="math inline">\(V\)</span>. Let <span class="math inline">\(\alpha: G \to \mathrm{GL}(V^H)\)</span> be the restriction of <span class="math inline">\(r_V\)</span> to <span class="math inline">\(V^H\)</span>. Since <span class="math inline">\(H\)</span> acts trivially on <span class="math inline">\(V^H\)</span>, we have <span class="math inline">\(H \le \ker \alpha\)</span>. On the other hand, since <span class="math inline">\(L \subseteq V^H\)</span>, any <span class="math inline">\(g \in \ker \alpha\)</span> fixes <span class="math inline">\(L\)</span> pointwise, which means: <span class="math display">\[
 \ker \alpha \le \operatorname{Stab}_G(L) = H.
 \]</span> Thus <span class="math inline">\(\ker \alpha = H\)</span>. Setting <span class="math inline">\(Q := \operatorname{Im}(\alpha) \subseteq \mathrm{GL}(V^H)\)</span> (the scheme-theoretic image), the map <span class="math inline">\(p: G \to Q\)</span> is faithfully flat (fppf), and <span class="math inline">\(\ker p = H\)</span>. Thus <span class="math inline">\(Q \cong G/H\)</span> is a linear algebraic group.</p>
 <p><strong>Case 2: Arbitrary ground field <span class="math inline">\(k\)</span>.</strong> Over <span class="math inline">\(\bar{k}\)</span>, by Case 1 there exists a quotient <span class="math inline">\(G_{\bar{k}} \to Q_{\bar{k}}\)</span> with kernel <span class="math inline">\(H_{\bar{k}}\)</span>, and choosing a faithful representation of <span class="math inline">\(Q_{\bar{k}}\)</span> yields a representation <span class="math inline">\(r: G_{\bar{k}} \to \mathrm{GL}_{n,\bar{k}}\)</span> such that <span class="math inline">\(\ker r = H_{\bar{k}}\)</span>. Since <span class="math inline">\(G\)</span> and <span class="math inline">\(H\)</span> are defined over <span class="math inline">\(k\)</span>, the representation <span class="math inline">\(r\)</span> is defined over some finite field extension <span class="math inline">\(k'/k\)</span>: <span class="math display">\[
@@ -646,7 +646,7 @@ r': G_{k'} \longrightarrow \mathrm{GL}(V') \quad \text{such that} \quad \ker r' 
 \alpha(R): G(R) \longrightarrow G(R \otimes_k k') \xrightarrow{\;r'(R \otimes_k k')\;} \mathrm{GL}_{V'}(R \otimes_k k').
 \]</span> Its kernel is: <span class="math display">\[
 \ker \alpha(R) = G(R) \cap \ker\big(r'(R \otimes_k k')\big) = G(R) \cap H(R \otimes_k k') = H(R).
-\]</span> Hence <span class="math inline">\(\ker \alpha = H\)</span>. Defining <span class="math inline">\(Q := \operatorname{Im} \alpha\)</span> as the scheme-theoretic image of <span class="math inline">\(\alpha\)</span> inside <span class="math inline">\(\operatorname{Res}_{k'/k}(\mathrm{GL}(V'))\)</span>, we obtain a quotient map <span class="math inline">\(p: G \to Q\)</span> with <span class="math inline">\(\ker p = H\)</span>. By <strong>?@prp-weil-restriction</strong>, <span class="math inline">\(\operatorname{Res}_{k'/k}(\mathrm{GL}(V'))\)</span> is a linear algebraic group, so its closed subgroup <span class="math inline">\(Q\)</span> is also a linear algebraic group.</p>
+\]</span> Hence <span class="math inline">\(\ker \alpha = H\)</span>. Defining <span class="math inline">\(Q := \operatorname{Im} \alpha\)</span> as the scheme-theoretic image of <span class="math inline">\(\alpha\)</span> inside <span class="math inline">\(\operatorname{Res}_{k'/k}(\mathrm{GL}(V'))\)</span>, we obtain a quotient map <span class="math inline">\(p: G \to Q\)</span> with <span class="math inline">\(\ker p = H\)</span>. By <a href="#prp-weil-restriction" class="theorem-ref">Proposition 23.4.9</a>, <span class="math inline">\(\operatorname{Res}_{k'/k}(\mathrm{GL}(V'))\)</span> is a linear algebraic group, so its closed subgroup <span class="math inline">\(Q\)</span> is also a linear algebraic group.</p>
 </div>
 </div>
 <div id="cor-quotient-properties" class="theorem kind-corollary">
@@ -667,7 +667,7 @@ r': G_{k'} \longrightarrow \mathrm{GL}(V') \quad \text{such that} \quad \ker r' 
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
 <ol type="1">
-<li><p>By <strong>?@thm-quotient-existence</strong>, <span class="math inline">\(Q = G/H\)</span> is a linear algebraic group. Choosing a faithful representation <span class="math inline">\(\rho: Q \hookrightarrow \mathrm{GL}_V\)</span>, the composite <span class="math inline">\(r = \rho \circ \pi: G \to \mathrm{GL}_V\)</span> satisfies <span class="math inline">\(\ker r = \ker \pi = H\)</span>.</p></li>
+<li><p>By <a href="#thm-quotient-existence" class="theorem-ref">Theorem 23.4.11</a>, <span class="math inline">\(Q = G/H\)</span> is a linear algebraic group. Choosing a faithful representation <span class="math inline">\(\rho: Q \hookrightarrow \mathrm{GL}_V\)</span>, the composite <span class="math inline">\(r = \rho \circ \pi: G \to \mathrm{GL}_V\)</span> satisfies <span class="math inline">\(\ker r = \ker \pi = H\)</span>.</p></li>
 <li><p>The equivalence (b) <span class="math inline">\(\iff\)</span> (c) is the definition of a quotient map.</p></li>
 </ol>
 <ol type="a">
@@ -704,7 +704,7 @@ G \xrightarrow{\;\text{fppf}\;} G \cdot x \hookrightarrow X.
 H = \operatorname{Stab}_G(L).
 \]</span> Consider the projective space <span class="math inline">\(\mathbb{P}(V)\)</span> and the point <span class="math inline">\(x := [L] \in \mathbb{P}(V)(k)\)</span>. The representation <span class="math inline">\(r\)</span> induces a regular algebraic action <span class="math inline">\(G \times \mathbb{P}(V) \to \mathbb{P}(V)\)</span>. The stabilizer scheme of the point <span class="math inline">\(x\)</span> is: <span class="math display">\[
 G_x = \operatorname{Stab}_G(L) = H.
-\]</span> By <strong>?@prp-orbit-map</strong>, the orbit <span class="math inline">\(G \cdot x \subseteq \mathbb{P}(V)\)</span> is a locally closed subscheme of <span class="math inline">\(\mathbb{P}(V)\)</span> (hence a quasi-projective variety), and the orbit map <span class="math display">\[
+\]</span> By <a href="#prp-orbit-map" class="theorem-ref">Proposition 23.4.13</a>, the orbit <span class="math inline">\(G \cdot x \subseteq \mathbb{P}(V)\)</span> is a locally closed subscheme of <span class="math inline">\(\mathbb{P}(V)\)</span> (hence a quasi-projective variety), and the orbit map <span class="math display">\[
 G \longrightarrow G \cdot x
 \]</span> is faithfully flat (fppf). Consequently, the sequence of fppf sheaves <span class="math display">\[
 0 \longrightarrow H \longrightarrow G \longrightarrow G \cdot x \longrightarrow 0
@@ -1149,7 +1149,6 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   scroll-margin-top: 4.8rem !important;
 }
 </style>
-
 <script>
 (function () {
   "use strict";
@@ -1166,7 +1165,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   const MOBILE_MEDIA = '(max-width: 991.98px)';
 
   let tocTargets = [];
-  let spyBound = false;
+  let framePending = false;
   let mobileHost = null;
   let mobileMedia = null;
   let tocHome = null;         /* nav#TOC 在桌面端的父容器（右侧栏） */
@@ -1207,7 +1206,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
   }
 
-  /* 全站唯一选中态：桌面 nav 与窄屏副本里的同一锚点一起高亮 */
+  /* 全站唯一选中态：主目录与 Quarto 浮层副本里的同一锚点一起高亮 */
   function setTocActive(id) {
     document.querySelectorAll(TOC_SCOPE + ' ' + TOC_LINK).forEach(function (a) {
       const on = id !== '' && tocHrefId(a) === id;
@@ -1318,6 +1317,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   }
 
   function sortSidebarNumerically() {
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
     document.querySelectorAll('#quarto-sidebar ul').forEach(function (ul) {
       const items = Array.from(ul.children).filter(function (el) {
         return el.classList.contains('sidebar-item');
@@ -1325,11 +1325,10 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
       if (items.length <= 1) return;
 
       // numeric:true 让 "10" 排在 "2" 之后
-      items.sort(function (a, b) {
-        return textOf(a).localeCompare(textOf(b), undefined, { numeric: true, sensitivity: 'base' });
-      });
-
-      items.forEach(function (item) { ul.appendChild(item); });
+      const sorted = items.map(item => ({ item, label: textOf(item) }));
+      sorted.sort((a, b) => collator.compare(a.label, b.label));
+      if (sorted.every(({ item }, i) => item === items[i])) return;
+      sorted.forEach(({ item }) => ul.appendChild(item));
     });
   }
 
@@ -1368,56 +1367,46 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     setTocActive(current.id);
   }
 
-  function init() {
-    sortSidebarNumerically();
+  // Quarto 也会修改 .active，同一帧的滚动和章节变化只校正一次。
+  function scheduleHighlight() {
+    if (framePending || !tocTargets.length) return;
+    framePending = true;
+    requestAnimationFrame(function () {
+      framePending = false;
+      updateActiveTocLink();
+    });
+  }
+
+  function refreshLayout() {
     tagSidebarTitles();
     syncMobileToc();
-
-    // 监听只绑定一次；重复调用只刷新锚点缓存与高亮
-    if (!spyBound) {
-      spyBound = true;
-
-      let ticking = false;
-      window.addEventListener('scroll', function () {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          ticking = false;
-          updateActiveTocLink();
-        });
-      }, { passive: true });
-
-      document.addEventListener('click', onDocumentClick, true);
-
-      // Quarto 自带的 scrollspy 也会加 .active；等它更新后（rAF 晚一拍）再确认唯一高亮
-      window.addEventListener('quarto-sectionChanged', function () {
-        requestAnimationFrame(updateActiveTocLink);
-      });
-
-      // 跨过 992px 断点时，在「右侧栏」与「正文内折叠块」之间搬运目录
-      if (window.matchMedia) {
-        mobileMedia = window.matchMedia(MOBILE_MEDIA);
-        const handleBreakpoint = function () { syncMobileToc(); tagSidebarTitles(); };
-        if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', handleBreakpoint);
-        else if (mobileMedia.addListener) mobileMedia.addListener(handleBreakpoint);
-      }
-    }
-
     tocTargets = collectTargets();
     setTimeout(updateActiveTocLink, 150);
   }
 
+  function init() {
+    sortSidebarNumerically();
+    if (window.matchMedia) {
+      mobileMedia = window.matchMedia(MOBILE_MEDIA);
+      if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', refreshLayout);
+      else mobileMedia.addListener(refreshLayout);
+    }
+
+    document.addEventListener('click', onDocumentClick, true);
+    window.addEventListener('scroll', scheduleHighlight, { passive: true });
+    window.addEventListener('quarto-sectionChanged', scheduleHighlight);
+    window.addEventListener('load', refreshLayout, { once: true });
+    window.addEventListener('quarto-color-scheme-change', function () {
+      setTimeout(refreshLayout, 150);
+    });
+    refreshLayout();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }
-  window.addEventListener('load', init, { once: true });
-
-  // 深浅色切换后重新对齐
-  window.addEventListener('quarto-color-scheme-change', function () {
-    setTimeout(init, 150);
-  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

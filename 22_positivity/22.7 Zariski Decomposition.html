@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-12">
+<meta name="dcterms.date" content="2026-12-17">
 
 <title>22.7 Zariski Decomposition – Math Notes</title>
 <style>
@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ece319cf83569c875f03cf0888487a42.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -472,7 +472,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 12, 2026</p>
+      <p class="date">December 17, 2026</p>
     </div>
   </div>
   
@@ -522,7 +522,7 @@ H^0\big(X, \mathcal{O}_X(mD - \lceil m N \rceil)\big) \xrightarrow{\;\sim\;} H^0
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>By <strong>?@thm-zariski-decomposition</strong>, <span class="math inline">\(R(X, D) \cong R(X, P)\)</span>. Since <span class="math inline">\(\operatorname{vol}(P) = \operatorname{vol}(D) &gt; 0\)</span> and <span class="math inline">\(P\)</span> is nef, <span class="math inline">\(P\)</span> is big and nef. The result follows immediately from <strong>?@thm-criterion-fg-nef-big</strong>.</p>
+<p>By <a href="#thm-zariski-decomposition" class="theorem-ref">Theorem 22.7.0</a>, <span class="math inline">\(R(X, D) \cong R(X, P)\)</span>. Since <span class="math inline">\(\operatorname{vol}(P) = \operatorname{vol}(D) &gt; 0\)</span> and <span class="math inline">\(P\)</span> is nef, <span class="math inline">\(P\)</span> is big and nef. The result follows immediately from <a href="22.6 Graded Linear Series.html#thm-criterion-fg-nef-big" class="theorem-ref">Theorem 22.6.18</a>.</p>
 </div>
 </div>
 <hr>
@@ -604,7 +604,7 @@ q_V: N^1(X)_{\mathbb{R}} \longrightarrow \mathbb{R}, \quad q_V(\xi) := (\xi^d \c
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>By definition of the nef cone, <span class="math inline">\(q_V(\xi) \ge 0\)</span> for all subvarieties <span class="math inline">\(V \subseteq X\)</span>. If <span class="math inline">\(q_V(\xi) &gt; 0\)</span> for all <span class="math inline">\(V\)</span>, the Nakai-Moishezon criterion (<strong>?@thm-nakai-r-divisors</strong>) implies that <span class="math inline">\(\xi\)</span> is ample, which means <span class="math inline">\(\xi \in \operatorname{int}(\operatorname{Nef}(X))\)</span>, contradicting <span class="math inline">\(\xi \in \mathcal{B}_X\)</span>.</p>
+<p>By definition of the nef cone, <span class="math inline">\(q_V(\xi) \ge 0\)</span> for all subvarieties <span class="math inline">\(V \subseteq X\)</span>. If <span class="math inline">\(q_V(\xi) &gt; 0\)</span> for all <span class="math inline">\(V\)</span>, the Nakai-Moishezon criterion (<a href="22.4 Big Line Bundle.html#thm-nakai-r-divisors" class="theorem-ref">Theorem 22.4.16</a>) implies that <span class="math inline">\(\xi\)</span> is ample, which means <span class="math inline">\(\xi \in \operatorname{int}(\operatorname{Nef}(X))\)</span>, contradicting <span class="math inline">\(\xi \in \mathcal{B}_X\)</span>.</p>
 </div>
 </div>
 <div id="thm-campana-peternell" class="theorem kind-theorem">
@@ -623,7 +623,7 @@ q_V: N^1(X)_{\mathbb{R}} \longrightarrow \mathbb{R}, \quad q_V(\xi) := (\xi^d \c
 \]</span></p>
 <p><em>Claim:</em> <span class="math inline">\(\mathcal{O}\)</span> is dense in <span class="math inline">\(\mathcal{B}_X\)</span>. Suppose it is not. Then there exists an open set <span class="math inline">\(U \subseteq N^1(X)_{\mathbb{R}}\)</span> intersecting <span class="math inline">\(\mathcal{B}_X\)</span> such that <span class="math inline">\(U \cap \mathcal{O} = \emptyset\)</span>, so <span class="math inline">\(U \cap \mathcal{O}_V = \emptyset\)</span> for all <span class="math inline">\(V\)</span>. Thus <span class="math inline">\(\overline{U} \setminus \mathcal{N}_V\)</span> is dense in <span class="math inline">\(\overline{U}\)</span> for each <span class="math inline">\(V\)</span>. Since the topological cycle class <span class="math inline">\([V] \in H_{2d}(X, \mathbb{Z})\)</span> belongs to a finitely generated abelian group, there are at most countably many distinct null cones <span class="math inline">\(\mathcal{N}_V\)</span>. By the Baire Category Theorem, the countable intersection: <span class="math display">\[
 \bigcap_V (\overline{U} \setminus \mathcal{N}_V) = \overline{U} \setminus \bigcup_V \mathcal{N}_V
-\]</span> is dense in <span class="math inline">\(\overline{U}\)</span>. But this contradicts <strong>?@prp-boundary-in-null-cones</strong>, which states that <span class="math inline">\(\mathcal{B}_X \subseteq \bigcup_V \mathcal{N}_V\)</span>.</p>
+\]</span> is dense in <span class="math inline">\(\overline{U}\)</span>. But this contradicts <a href="#prp-boundary-in-null-cones" class="theorem-ref">Proposition 22.7.7</a>, which states that <span class="math inline">\(\mathcal{B}_X \subseteq \bigcup_V \mathcal{N}_V\)</span>.</p>
 <p>Now, let <span class="math inline">\(\mathcal{P} \subseteq \mathcal{B}_X\)</span> be the set of points satisfying the local equality of the theorem. Fix <span class="math inline">\(\xi_1 \in \mathcal{O}_V\)</span> with <span class="math inline">\(\dim V\)</span> minimal. Choose a general very ample divisor <span class="math inline">\(H\)</span> such that <span class="math inline">\(H \cap V\)</span> is proper. By the minimality of <span class="math inline">\(\dim V\)</span>, <span class="math inline">\(\xi_1 \notin \mathcal{O}_{H \cap V}\)</span>. Hence there exists a sequence <span class="math inline">\(\eta_n \to \xi_1\)</span> with <span class="math inline">\(q_{H \cap V}(\eta_n) &gt; 0\)</span>. The directional derivative satisfies: <span class="math display">\[
 \lim_{t \to 0} \frac{q_V(\eta_n + t [H]) - q_V(\eta_n)}{t} = \dim V \cdot (\eta_n^{\dim V - 1} \cdot H \cdot V) = \dim V \cdot q_{H \cap V}(\eta_n) &gt; 0.
 \]</span> Thus the differential <span class="math inline">\(D q_V(\eta_n) \neq 0\)</span>, so <span class="math inline">\(\mathcal{N}_V\)</span> is a smooth manifold near <span class="math inline">\(\eta_n\)</span>. Projecting locally onto the tangent space <span class="math inline">\(T_{\eta_n} \mathcal{N}_V\)</span>, topological invariance of domain implies that <span class="math inline">\(\mathcal{B}_X\)</span> and <span class="math inline">\(\mathcal{N}_V\)</span> must coincide in a small neighborhood of <span class="math inline">\(\eta_n\)</span>.</p>
@@ -669,9 +669,9 @@ q_V: N^1(X)_{\mathbb{R}} \longrightarrow \mathbb{R}, \quad q_V(\xi) := (\xi^d \c
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>By the Cone Theorem (<strong>?@thm-cone-theorem</strong>), any class <span class="math inline">\(\gamma \in \overline{\operatorname{NE}}(X)\)</span> decomposes as <span class="math inline">\(\gamma = \gamma_0 + \sum a_i [C_i]\)</span> with <span class="math inline">\(K_X \cdot \gamma_0 \ge 0\)</span> and <span class="math inline">\(-(K_X \cdot C_i) \le n+1\)</span>. For (1): <span class="math display">\[
+<p>By the Cone Theorem (<a href="#thm-cone-theorem" class="theorem-ref">Theorem 22.7.10</a>), any class <span class="math inline">\(\gamma \in \overline{\operatorname{NE}}(X)\)</span> decomposes as <span class="math inline">\(\gamma = \gamma_0 + \sum a_i [C_i]\)</span> with <span class="math inline">\(K_X \cdot \gamma_0 \ge 0\)</span> and <span class="math inline">\(-(K_X \cdot C_i) \le n+1\)</span>. For (1): <span class="math display">\[
 (K_X + D) \cdot C_i = (K_X \cdot C_i) + (D \cdot C_i) \ge -(n+1) + (n+2) = 1 &gt; 0,
-\]</span> and <span class="math inline">\((K_X + D) \cdot \gamma_0 \ge D \cdot \gamma_0 &gt; 0\)</span>. By Kleiman’s criterion (<strong>?@thm-kleiman-cone-criterion</strong>), <span class="math inline">\(K_X + D\)</span> is ample. Statement (2) follows similarly.</p>
+\]</span> and <span class="math inline">\((K_X + D) \cdot \gamma_0 \ge D \cdot \gamma_0 &gt; 0\)</span>. By Kleiman’s criterion (<a href="22.2 Cones.html#thm-kleiman-cone-criterion" class="theorem-ref">Theorem 22.2.3</a>), <span class="math inline">\(K_X + D\)</span> is ample. Statement (2) follows similarly.</p>
 </div>
 </div>
 <div id="exm-blowups-p2" class="theorem kind-example">
@@ -1135,7 +1135,6 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   scroll-margin-top: 4.8rem !important;
 }
 </style>
-
 <script>
 (function () {
   "use strict";
@@ -1152,7 +1151,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   const MOBILE_MEDIA = '(max-width: 991.98px)';
 
   let tocTargets = [];
-  let spyBound = false;
+  let framePending = false;
   let mobileHost = null;
   let mobileMedia = null;
   let tocHome = null;         /* nav#TOC 在桌面端的父容器（右侧栏） */
@@ -1193,7 +1192,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
   }
 
-  /* 全站唯一选中态：桌面 nav 与窄屏副本里的同一锚点一起高亮 */
+  /* 全站唯一选中态：主目录与 Quarto 浮层副本里的同一锚点一起高亮 */
   function setTocActive(id) {
     document.querySelectorAll(TOC_SCOPE + ' ' + TOC_LINK).forEach(function (a) {
       const on = id !== '' && tocHrefId(a) === id;
@@ -1304,6 +1303,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   }
 
   function sortSidebarNumerically() {
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
     document.querySelectorAll('#quarto-sidebar ul').forEach(function (ul) {
       const items = Array.from(ul.children).filter(function (el) {
         return el.classList.contains('sidebar-item');
@@ -1311,11 +1311,10 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
       if (items.length <= 1) return;
 
       // numeric:true 让 "10" 排在 "2" 之后
-      items.sort(function (a, b) {
-        return textOf(a).localeCompare(textOf(b), undefined, { numeric: true, sensitivity: 'base' });
-      });
-
-      items.forEach(function (item) { ul.appendChild(item); });
+      const sorted = items.map(item => ({ item, label: textOf(item) }));
+      sorted.sort((a, b) => collator.compare(a.label, b.label));
+      if (sorted.every(({ item }, i) => item === items[i])) return;
+      sorted.forEach(({ item }) => ul.appendChild(item));
     });
   }
 
@@ -1354,56 +1353,46 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     setTocActive(current.id);
   }
 
-  function init() {
-    sortSidebarNumerically();
+  // Quarto 也会修改 .active，同一帧的滚动和章节变化只校正一次。
+  function scheduleHighlight() {
+    if (framePending || !tocTargets.length) return;
+    framePending = true;
+    requestAnimationFrame(function () {
+      framePending = false;
+      updateActiveTocLink();
+    });
+  }
+
+  function refreshLayout() {
     tagSidebarTitles();
     syncMobileToc();
-
-    // 监听只绑定一次；重复调用只刷新锚点缓存与高亮
-    if (!spyBound) {
-      spyBound = true;
-
-      let ticking = false;
-      window.addEventListener('scroll', function () {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          ticking = false;
-          updateActiveTocLink();
-        });
-      }, { passive: true });
-
-      document.addEventListener('click', onDocumentClick, true);
-
-      // Quarto 自带的 scrollspy 也会加 .active；等它更新后（rAF 晚一拍）再确认唯一高亮
-      window.addEventListener('quarto-sectionChanged', function () {
-        requestAnimationFrame(updateActiveTocLink);
-      });
-
-      // 跨过 992px 断点时，在「右侧栏」与「正文内折叠块」之间搬运目录
-      if (window.matchMedia) {
-        mobileMedia = window.matchMedia(MOBILE_MEDIA);
-        const handleBreakpoint = function () { syncMobileToc(); tagSidebarTitles(); };
-        if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', handleBreakpoint);
-        else if (mobileMedia.addListener) mobileMedia.addListener(handleBreakpoint);
-      }
-    }
-
     tocTargets = collectTargets();
     setTimeout(updateActiveTocLink, 150);
   }
 
+  function init() {
+    sortSidebarNumerically();
+    if (window.matchMedia) {
+      mobileMedia = window.matchMedia(MOBILE_MEDIA);
+      if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', refreshLayout);
+      else mobileMedia.addListener(refreshLayout);
+    }
+
+    document.addEventListener('click', onDocumentClick, true);
+    window.addEventListener('scroll', scheduleHighlight, { passive: true });
+    window.addEventListener('quarto-sectionChanged', scheduleHighlight);
+    window.addEventListener('load', refreshLayout, { once: true });
+    window.addEventListener('quarto-color-scheme-change', function () {
+      setTimeout(refreshLayout, 150);
+    });
+    refreshLayout();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }
-  window.addEventListener('load', init, { once: true });
-
-  // 深浅色切换后重新对齐
-  window.addEventListener('quarto-color-scheme-change', function () {
-    setTimeout(init, 150);
-  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

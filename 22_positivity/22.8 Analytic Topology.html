@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-12">
+<meta name="dcterms.date" content="2026-12-17">
 
 <title>22.8 Analytic Topology – Math Notes</title>
 <style>
@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ece319cf83569c875f03cf0888487a42.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -470,7 +470,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 12, 2026</p>
+      <p class="date">December 17, 2026</p>
     </div>
   </div>
   
@@ -495,7 +495,7 @@ V \simeq \mathbb{C} \setminus \mathbb{Z} \simeq \bigvee_{n \in \mathbb{Z}} S^1.
 H^1_{\mathrm{sing}}(V, \mathbb{Z}) \cong \bigoplus_{n \in \mathbb{Z}} \mathbb{Z}, \qquad H^i_{\mathrm{sing}}(V, \mathbb{Z}) = 0 \quad \text{for all } i \ge 2.
 \]</span></p>
 <p><strong>Question:</strong> Is every Stein manifold (in particular, any closed complex submanifold of <span class="math inline">\(\mathbb{C}^N\)</span>) of complex dimension <span class="math inline">\(n\)</span> homotopy equivalent to a CW complex of real dimension at most <span class="math inline">\(n\)</span>?</p>
-<p><strong>Answer:</strong> Yes! This is the celebrated <strong>Andreotti-Frankel Theorem</strong> (<strong>?@thm-andreotti-frankel</strong>).</p>
+<p><strong>Answer:</strong> Yes! This is the celebrated <strong>Andreotti-Frankel Theorem</strong> (<a href="#thm-andreotti-frankel" class="theorem-ref">Theorem 22.8.4</a>).</p>
 </div>
 </div>
 <hr>
@@ -548,8 +548,8 @@ H^i_{\mathrm{sing}}(V, \mathbb{Z}) = 0 \quad \text{for all } i &gt; n.
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>By <strong>?@thm-existence-morse</strong>, we can choose a point <span class="math inline">\(c \in \mathbb{R}^{2r} \cong \mathbb{C}^r\)</span> such that <span class="math inline">\(\phi_c: V \to \mathbb{R}\)</span>, <span class="math inline">\(x \mapsto \|x - c\|^2\)</span>, is an exhaustion Morse function on <span class="math inline">\(V\)</span>.</p>
-<p>By <strong>?@thm-morse-cw-complex</strong>, to show that <span class="math inline">\(\dim_{\mathbb{R}} K \le n\)</span>, it suffices to show that: <span class="math display">\[
+<p>By <a href="#thm-existence-morse" class="theorem-ref">Theorem 22.8.2</a>, we can choose a point <span class="math inline">\(c \in \mathbb{R}^{2r} \cong \mathbb{C}^r\)</span> such that <span class="math inline">\(\phi_c: V \to \mathbb{R}\)</span>, <span class="math inline">\(x \mapsto \|x - c\|^2\)</span>, is an exhaustion Morse function on <span class="math inline">\(V\)</span>.</p>
+<p>By <a href="#thm-morse-cw-complex" class="theorem-ref">Theorem 22.8.3</a>, to show that <span class="math inline">\(\dim_{\mathbb{R}} K \le n\)</span>, it suffices to show that: <span class="math display">\[
 \operatorname{Index}_p(\phi_c) \le n \quad \text{for every critical point } p \in \operatorname{Crit}(\phi_c).
 \]</span></p>
 <p>Fix <span class="math inline">\(p \in \operatorname{Crit}(\phi_c)\)</span>. Because the question is purely local around <span class="math inline">\(p\)</span>, after a unitary transformation and translation on <span class="math inline">\(\mathbb{C}^r\)</span>, we may assume without loss of generality that: <span class="math display">\[
@@ -616,7 +616,7 @@ V = V(g_1, \dots, g_p) \subseteq \mathbb{R}^{2r}.
 \operatorname{rank}\big(\nabla g_1(q), \dots, \nabla g_p(q) \;\big|\; q - c\big) \le 2r - 2n.
 \]</span> This condition is algebraic: it is cut out by the vanishing of all <span class="math inline">\((2r - 2n + 1) \times (2r - 2n + 1)\)</span> minors of the augmented matrix. Hence <span class="math inline">\(\operatorname{Crit}(\phi_c)\)</span> is a real algebraic subvariety of <span class="math inline">\(V\)</span>.</p>
 <p>On the other hand, since <span class="math inline">\(\phi_c\)</span> is a Morse function, all its critical points are nondegenerate, meaning the differential <span class="math inline">\(D(\nabla \phi_c|_V) = \operatorname{Hess}(\phi_c)\)</span> is invertible at each critical point. By the inverse function theorem, <span class="math inline">\(\operatorname{Crit}(\phi_c)\)</span> consists of isolated points, so <span class="math inline">\(\dim_{\mathbb{R}} \operatorname{Crit}(\phi_c) = 0\)</span>.</p>
-<p>A <span class="math inline">\(0\)</span>-dimensional real algebraic variety in <span class="math inline">\(\mathbb{R}^{2r}\)</span> must be a <strong>finite set</strong>. Therefore, <span class="math inline">\(\operatorname{Crit}(\phi_c)\)</span> is finite, and by <strong>?@thm-morse-cw-complex</strong>, <span class="math inline">\(V^{\mathrm{an}}\)</span> is homotopy equivalent to a finite CW complex of dimension <span class="math inline">\(\le n\)</span>.</p>
+<p>A <span class="math inline">\(0\)</span>-dimensional real algebraic variety in <span class="math inline">\(\mathbb{R}^{2r}\)</span> must be a <strong>finite set</strong>. Therefore, <span class="math inline">\(\operatorname{Crit}(\phi_c)\)</span> is finite, and by <a href="#thm-morse-cw-complex" class="theorem-ref">Theorem 22.8.3</a>, <span class="math inline">\(V^{\mathrm{an}}\)</span> is homotopy equivalent to a finite CW complex of dimension <span class="math inline">\(\le n\)</span>.</p>
 </div>
 </div>
 <div id="thm-artin-grothendieck" class="theorem kind-theorem">
@@ -645,7 +645,7 @@ H^i(X, D; \mathbb{Z}) = 0 \quad \text{for all } i \le n - 1.
 <div class="theorem-body">
 <p>Because <span class="math inline">\(\operatorname{Supp}(D) = \operatorname{Supp}(mD)\)</span>, we may replace <span class="math inline">\(D\)</span> by a large multiple <span class="math inline">\(m D\)</span> and assume without loss of generality that <span class="math inline">\(D\)</span> is very ample, cut out by a hyperplane section <span class="math inline">\(H\)</span>. The complement: <span class="math display">\[
 X \setminus D = X \setminus (X \cap H)
-\]</span> is an affine variety of complex dimension <span class="math inline">\(n\)</span>. By the Andreotti-Frankel Theorem (<strong>?@thm-andreotti-frankel</strong>) or Artin-Grothendieck vanishing (<strong>?@thm-artin-grothendieck</strong>): <span class="math display">\[
+\]</span> is an affine variety of complex dimension <span class="math inline">\(n\)</span>. By the Andreotti-Frankel Theorem (<a href="#thm-andreotti-frankel" class="theorem-ref">Theorem 22.8.4</a>) or Artin-Grothendieck vanishing (<a href="#thm-artin-grothendieck" class="theorem-ref">Theorem 22.8.6</a>): <span class="math display">\[
 H_i(X \setminus D, \mathbb{Z}) = 0 \quad \text{for all } i &gt; n.
 \]</span></p>
 <div id="lem-lefschetz-duality" class="theorem lemma">
@@ -682,7 +682,7 @@ H^{i-1}(D, \mathbb{Z}) \longrightarrow H^i(X, D; \mathbb{Z}) \longrightarrow H^i
 <div id="cor-connectedness-picard-ample" class="theorem kind-corollary">
 <div class="theorem-header is-clickable"><span><strong>Corollary 22.8.9</strong> (Connectedness and Picard Group of Ample Divisors)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p><em>Proof of (1):</em> Since <span class="math inline">\(n = \dim X \ge 2\)</span>, we have <span class="math inline">\(n - 2 \ge 0\)</span>. By <strong>?@thm-lefschetz-hyperplane</strong>: <span class="math display">\[
+<p><em>Proof of (1):</em> Since <span class="math inline">\(n = \dim X \ge 2\)</span>, we have <span class="math inline">\(n - 2 \ge 0\)</span>. By <a href="#thm-lefschetz-hyperplane" class="theorem-ref">Theorem 22.8.7</a>: <span class="math display">\[
 H^0(X, \mathbb{Z}) \xrightarrow{\;\sim\;} H^0(D, \mathbb{Z}) \cong \mathbb{Z}.
 \]</span> Therefore, <span class="math inline">\(D\)</span> is connected in the classical analytic topology. By Serre’s GAGA, <span class="math inline">\(H^0(D, \mathcal{O}_D) \cong H^0(D^{\mathrm{an}}, \mathcal{O}_{D^{\mathrm{an}}})\)</span> has no nontrivial idempotents, which proves <span class="math inline">\(D\)</span> is also connected in the Zariski topology.</p>
 <p><em>Proof of (2):</em> Since <span class="math inline">\(D\)</span> is reduced, we have the exponential sheaf sequence <span class="math inline">\(0 \to \mathbb{Z} \to \mathcal{O}_D \to \mathcal{O}_D^* \to 0\)</span> on <span class="math inline">\(D\)</span>, and similarly on <span class="math inline">\(X\)</span>. Consider the commutative diagram of long exact sequences: <span class="math display">\[
@@ -695,7 +695,7 @@ H^1(D, \mathbb{Z}) @&gt;&gt;&gt; H^1(D, \mathcal{O}_D) @&gt;&gt;&gt; H^1(D, \mat
 H^i(X, \mathcal{O}_X(-D)) \longrightarrow H^i(X, \mathcal{O}_X) \longrightarrow H^i(D, \mathcal{O}_D) \longrightarrow H^{i+1}(X, \mathcal{O}_X(-D)).
 \]</span> By Kodaira vanishing and Serre duality, <span class="math inline">\(H^j(X, \mathcal{O}_X(-D)) \cong H^{n-j}(X, K_X + D)^\vee = 0\)</span> for all <span class="math inline">\(j &lt; n\)</span>. Since <span class="math inline">\(n \ge 3\)</span>, this vanishing holds for <span class="math inline">\(j = 1, 2\)</span>, which implies: <span class="math display">\[
 H^i(X, \mathcal{O}_X) \xrightarrow{\;\sim\;} H^i(D, \mathcal{O}_D) \quad \text{for } i \le n - 2.
-\]</span> Since <span class="math inline">\(n \ge 3\)</span>, this is an isomorphism for <span class="math inline">\(i = 1\)</span> (and for <span class="math inline">\(i = 2\)</span> when <span class="math inline">\(n \ge 4\)</span>; when <span class="math inline">\(n = 3\)</span>, it is injective). Furthermore, by <strong>?@thm-lefschetz-hyperplane</strong>: - <span class="math inline">\(H^1(X, \mathbb{Z}) \xrightarrow{\sim} H^1(D, \mathbb{Z})\)</span> is an isomorphism (as <span class="math inline">\(1 \le n - 2\)</span>); - <span class="math inline">\(H^2(X, \mathbb{Z}) \to H^2(D, \mathbb{Z})\)</span> is an isomorphism for <span class="math inline">\(n \ge 4\)</span>, and injective for <span class="math inline">\(n = 3\)</span>.</p>
+\]</span> Since <span class="math inline">\(n \ge 3\)</span>, this is an isomorphism for <span class="math inline">\(i = 1\)</span> (and for <span class="math inline">\(i = 2\)</span> when <span class="math inline">\(n \ge 4\)</span>; when <span class="math inline">\(n = 3\)</span>, it is injective). Furthermore, by <a href="#thm-lefschetz-hyperplane" class="theorem-ref">Theorem 22.8.7</a>: - <span class="math inline">\(H^1(X, \mathbb{Z}) \xrightarrow{\sim} H^1(D, \mathbb{Z})\)</span> is an isomorphism (as <span class="math inline">\(1 \le n - 2\)</span>); - <span class="math inline">\(H^2(X, \mathbb{Z}) \to H^2(D, \mathbb{Z})\)</span> is an isomorphism for <span class="math inline">\(n \ge 4\)</span>, and injective for <span class="math inline">\(n = 3\)</span>.</p>
 <p>By the Five Lemma, the restriction map on Picard groups: <span class="math display">\[
 \operatorname{Pic}(X) \cong H^1(X, \mathcal{O}_X^*) \xrightarrow{\;\sim\;} H^1(D, \mathcal{O}_D^*) \cong \operatorname{Pic}(D)
 \]</span> is an isomorphism.</p>
@@ -731,7 +731,7 @@ R = \mathbb{C}[x_0, \dots, x_n] / (F)
 \end{CD}
 \]</span> From the vector bundle homotopy invariance, <span class="math inline">\(\operatorname{Pic}(\mathcal{O}_D(-1)) \cong \operatorname{Pic}(D)\)</span>, and removing the zero section yields the exact sequence: <span class="math display">\[
 0 \longrightarrow \mathbb{Z} \cdot [\mathcal{O}_D(-1)] \longrightarrow \operatorname{Pic}(D) \longrightarrow \operatorname{Pic}(\operatorname{Spec} R \setminus \{0\}) \longrightarrow 0.
-\]</span> Since <span class="math inline">\(n \ge 4 \ge 3\)</span>, by <strong>?@cor-connectedness-picard-ample</strong>: <span class="math display">\[
+\]</span> Since <span class="math inline">\(n \ge 4 \ge 3\)</span>, by <a href="#cor-connectedness-picard-ample" class="theorem-ref">Corollary 22.8.9</a>: <span class="math display">\[
 \operatorname{Pic}(D) \cong \operatorname{Pic}(\mathbb{P}^n) \cong \mathbb{Z} \cdot [\mathcal{O}_D(1)].
 \]</span> Because <span class="math inline">\([\mathcal{O}_D(-1)]\)</span> generates <span class="math inline">\(\operatorname{Pic}(D)\)</span>, the quotient is trivial: <span class="math display">\[
 \operatorname{Cl}(R) \cong \operatorname{Pic}(\operatorname{Spec} R \setminus \{0\}) = 0.
@@ -1240,7 +1240,6 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   scroll-margin-top: 4.8rem !important;
 }
 </style>
-
 <script>
 (function () {
   "use strict";
@@ -1257,7 +1256,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   const MOBILE_MEDIA = '(max-width: 991.98px)';
 
   let tocTargets = [];
-  let spyBound = false;
+  let framePending = false;
   let mobileHost = null;
   let mobileMedia = null;
   let tocHome = null;         /* nav#TOC 在桌面端的父容器（右侧栏） */
@@ -1298,7 +1297,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
   }
 
-  /* 全站唯一选中态：桌面 nav 与窄屏副本里的同一锚点一起高亮 */
+  /* 全站唯一选中态：主目录与 Quarto 浮层副本里的同一锚点一起高亮 */
   function setTocActive(id) {
     document.querySelectorAll(TOC_SCOPE + ' ' + TOC_LINK).forEach(function (a) {
       const on = id !== '' && tocHrefId(a) === id;
@@ -1409,6 +1408,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   }
 
   function sortSidebarNumerically() {
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
     document.querySelectorAll('#quarto-sidebar ul').forEach(function (ul) {
       const items = Array.from(ul.children).filter(function (el) {
         return el.classList.contains('sidebar-item');
@@ -1416,11 +1416,10 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
       if (items.length <= 1) return;
 
       // numeric:true 让 "10" 排在 "2" 之后
-      items.sort(function (a, b) {
-        return textOf(a).localeCompare(textOf(b), undefined, { numeric: true, sensitivity: 'base' });
-      });
-
-      items.forEach(function (item) { ul.appendChild(item); });
+      const sorted = items.map(item => ({ item, label: textOf(item) }));
+      sorted.sort((a, b) => collator.compare(a.label, b.label));
+      if (sorted.every(({ item }, i) => item === items[i])) return;
+      sorted.forEach(({ item }) => ul.appendChild(item));
     });
   }
 
@@ -1459,56 +1458,46 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     setTocActive(current.id);
   }
 
-  function init() {
-    sortSidebarNumerically();
+  // Quarto 也会修改 .active，同一帧的滚动和章节变化只校正一次。
+  function scheduleHighlight() {
+    if (framePending || !tocTargets.length) return;
+    framePending = true;
+    requestAnimationFrame(function () {
+      framePending = false;
+      updateActiveTocLink();
+    });
+  }
+
+  function refreshLayout() {
     tagSidebarTitles();
     syncMobileToc();
-
-    // 监听只绑定一次；重复调用只刷新锚点缓存与高亮
-    if (!spyBound) {
-      spyBound = true;
-
-      let ticking = false;
-      window.addEventListener('scroll', function () {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          ticking = false;
-          updateActiveTocLink();
-        });
-      }, { passive: true });
-
-      document.addEventListener('click', onDocumentClick, true);
-
-      // Quarto 自带的 scrollspy 也会加 .active；等它更新后（rAF 晚一拍）再确认唯一高亮
-      window.addEventListener('quarto-sectionChanged', function () {
-        requestAnimationFrame(updateActiveTocLink);
-      });
-
-      // 跨过 992px 断点时，在「右侧栏」与「正文内折叠块」之间搬运目录
-      if (window.matchMedia) {
-        mobileMedia = window.matchMedia(MOBILE_MEDIA);
-        const handleBreakpoint = function () { syncMobileToc(); tagSidebarTitles(); };
-        if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', handleBreakpoint);
-        else if (mobileMedia.addListener) mobileMedia.addListener(handleBreakpoint);
-      }
-    }
-
     tocTargets = collectTargets();
     setTimeout(updateActiveTocLink, 150);
   }
 
+  function init() {
+    sortSidebarNumerically();
+    if (window.matchMedia) {
+      mobileMedia = window.matchMedia(MOBILE_MEDIA);
+      if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', refreshLayout);
+      else mobileMedia.addListener(refreshLayout);
+    }
+
+    document.addEventListener('click', onDocumentClick, true);
+    window.addEventListener('scroll', scheduleHighlight, { passive: true });
+    window.addEventListener('quarto-sectionChanged', scheduleHighlight);
+    window.addEventListener('load', refreshLayout, { once: true });
+    window.addEventListener('quarto-color-scheme-change', function () {
+      setTimeout(refreshLayout, 150);
+    });
+    refreshLayout();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }
-  window.addEventListener('load', init, { once: true });
-
-  // 深浅色切换后重新对齐
-  window.addEventListener('quarto-color-scheme-change', function () {
-    setTimeout(init, 150);
-  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">

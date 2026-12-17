@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="dcterms.date" content="2026-11-12">
+<meta name="dcterms.date" content="2026-12-17">
 
 <title>23.0 Basics – Math Notes</title>
 <style>
@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ece319cf83569c875f03cf0888487a42.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-846072d1559ace59f0b8d9643937f3ed.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -439,7 +439,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 12, 2026</p>
+      <p class="date">December 17, 2026</p>
     </div>
   </div>
   
@@ -525,7 +525,7 @@ f(X \times \{y\}) = \{f(x_0, y)\} = \{g(y)\}.
 <div class="proof-body">
 <p>Consider the commutator morphism: <span class="math display">\[
 f: G \times_k G \to G, \quad (x, y) \mapsto x y x^{-1} y^{-1}.
-\]</span> Observe that <span class="math inline">\(f(G \times \{e\}) = \{e\}\)</span>. Since <span class="math inline">\(G\)</span> is proper and connected, <strong>?@lem-rigidity</strong> implies that <span class="math inline">\(f\)</span> factors through the projection to the second factor: <span class="math display">\[
+\]</span> Observe that <span class="math inline">\(f(G \times \{e\}) = \{e\}\)</span>. Since <span class="math inline">\(G\)</span> is proper and connected, <a href="#lem-rigidity" class="theorem-ref">Lemma 23.0.2</a> implies that <span class="math inline">\(f\)</span> factors through the projection to the second factor: <span class="math display">\[
 f(x, y) = f(e, y) = e y e^{-1} y^{-1} = e.
 \]</span> Hence <span class="math inline">\(xyx^{-1}y^{-1} = e\)</span> for all <span class="math inline">\(x, y \in G\)</span>, meaning <span class="math inline">\(xy = yx\)</span>. Thus <span class="math inline">\(G\)</span> is abelian.</p>
 </div>
@@ -577,7 +577,7 @@ G @&gt;{\Delta}&gt;&gt; G \times_k G \\
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
 <p>Without loss of generality, assume <span class="math inline">\(G\)</span> and <span class="math inline">\(G'\)</span> are reduced. Let <span class="math inline">\(\overline{G'}\)</span> denote the scheme-theoretic closure of <span class="math inline">\(i(G')\)</span> in <span class="math inline">\(G\)</span> equipped with the reduced structure. Since multiplication <span class="math inline">\(m: G \times_k G \to G\)</span> is continuous and maps <span class="math inline">\(G' \times_k G'\)</span> into <span class="math inline">\(G'\)</span>, it maps the closure <span class="math inline">\(\overline{G'} \times_k \overline{G'}\)</span> into <span class="math inline">\(\overline{G'}\)</span>. Thus <span class="math inline">\(\overline{G'}\)</span> is a closed subgroup scheme of <span class="math inline">\(G\)</span>.</p>
-<p>Since <span class="math inline">\(i\)</span> is an immersion, <span class="math inline">\(i(G')\)</span> is an open subscheme of <span class="math inline">\(\overline{G'}\)</span>. By <strong>?@lem-open-subgroups-closed</strong>, an open subgroup scheme of <span class="math inline">\(\overline{G'}\)</span> is closed in <span class="math inline">\(\overline{G'}\)</span>. Hence <span class="math inline">\(i(G') = \overline{G'}\)</span>, so <span class="math inline">\(i(G')\)</span> is closed in <span class="math inline">\(G\)</span>.</p>
+<p>Since <span class="math inline">\(i\)</span> is an immersion, <span class="math inline">\(i(G')\)</span> is an open subscheme of <span class="math inline">\(\overline{G'}\)</span>. By <a href="#lem-open-subgroups-closed" class="theorem-ref">Lemma 23.0.5</a>, an open subgroup scheme of <span class="math inline">\(\overline{G'}\)</span> is closed in <span class="math inline">\(\overline{G'}\)</span>. Hence <span class="math inline">\(i(G') = \overline{G'}\)</span>, so <span class="math inline">\(i(G')\)</span> is closed in <span class="math inline">\(G\)</span>.</p>
 </div>
 </div>
 <div id="lem-connected-implies-irreducible" class="theorem kind-lemma">
@@ -619,7 +619,7 @@ G @&gt;{\Delta}&gt;&gt; G \times_k G \\
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p><em>Idea of Proof.</em> By Chevalley’s Theorem on constructible sets, <span class="math inline">\(\varphi(G)\)</span> contains a dense open subset of its closure. Group translations then show that <span class="math inline">\(\varphi(G)\)</span> is open in its closure <span class="math inline">\(\overline{\varphi(G)}\)</span>. By <strong>?@lem-open-subgroups-closed</strong>, an open subgroup of <span class="math inline">\(\overline{\varphi(G)}\)</span> is closed, whence <span class="math inline">\(\varphi(G) = \overline{\varphi(G)}\)</span>.</p>
+<p><em>Idea of Proof.</em> By Chevalley’s Theorem on constructible sets, <span class="math inline">\(\varphi(G)\)</span> contains a dense open subset of its closure. Group translations then show that <span class="math inline">\(\varphi(G)\)</span> is open in its closure <span class="math inline">\(\overline{\varphi(G)}\)</span>. By <a href="#lem-open-subgroups-closed" class="theorem-ref">Lemma 23.0.5</a>, an open subgroup of <span class="math inline">\(\overline{\varphi(G)}\)</span> is closed, whence <span class="math inline">\(\varphi(G) = \overline{\varphi(G)}\)</span>.</p>
 </div>
 </div>
 <div id="prp-image-factorization-flatness" class="theorem kind-proposition">
@@ -782,7 +782,7 @@ the Connected Component)</span><svg class="fold-chevron" width="13" height="13" 
 <div class="proof-body">
 <ul>
 <li><p>Since <span class="math inline">\(\pi_0\)</span> commutes with finite products, the group morphisms <span class="math inline">\(m, i, e\)</span> on <span class="math inline">\(G\)</span> induce group structure morphisms on <span class="math inline">\(\pi_0(G)\)</span> by functoriality.</p></li>
-<li><p>For (3), since <span class="math inline">\(e \in G^\circ(k)\)</span>, <span class="math inline">\(G^\circ\)</span> has a <span class="math inline">\(k\)</span>-rational point. <strong>?@prp-geom-connectedness-criteria</strong>(1) implies that <span class="math inline">\(G^\circ\)</span> is geometrically connected.</p></li>
+<li><p>For (3), since <span class="math inline">\(e \in G^\circ(k)\)</span>, <span class="math inline">\(G^\circ\)</span> has a <span class="math inline">\(k\)</span>-rational point. <a href="#prp-geom-connectedness-criteria" class="theorem-ref">Proposition 23.0.15</a>(1) implies that <span class="math inline">\(G^\circ\)</span> is geometrically connected.</p></li>
 <li><p>For (5), since <span class="math inline">\(H\)</span> is connected, <span class="math inline">\(\pi_0(H) \cong \operatorname{Spec} k\)</span>. Functoriality yields a commutative diagram: <span class="math display">\[
 \begin{CD}
 H @&gt;{\psi}&gt;&gt; G \\
@@ -1244,7 +1244,6 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   scroll-margin-top: 4.8rem !important;
 }
 </style>
-
 <script>
 (function () {
   "use strict";
@@ -1261,7 +1260,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   const MOBILE_MEDIA = '(max-width: 991.98px)';
 
   let tocTargets = [];
-  let spyBound = false;
+  let framePending = false;
   let mobileHost = null;
   let mobileMedia = null;
   let tocHome = null;         /* nav#TOC 在桌面端的父容器（右侧栏） */
@@ -1302,7 +1301,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     window.scrollTo({ top: top, behavior: reduceMotion ? 'auto' : 'smooth' });
   }
 
-  /* 全站唯一选中态：桌面 nav 与窄屏副本里的同一锚点一起高亮 */
+  /* 全站唯一选中态：主目录与 Quarto 浮层副本里的同一锚点一起高亮 */
   function setTocActive(id) {
     document.querySelectorAll(TOC_SCOPE + ' ' + TOC_LINK).forEach(function (a) {
       const on = id !== '' && tocHrefId(a) === id;
@@ -1413,6 +1412,7 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
   }
 
   function sortSidebarNumerically() {
+    const collator = new Intl.Collator(undefined, { numeric: true, sensitivity: 'base' });
     document.querySelectorAll('#quarto-sidebar ul').forEach(function (ul) {
       const items = Array.from(ul.children).filter(function (el) {
         return el.classList.contains('sidebar-item');
@@ -1420,11 +1420,10 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
       if (items.length <= 1) return;
 
       // numeric:true 让 "10" 排在 "2" 之后
-      items.sort(function (a, b) {
-        return textOf(a).localeCompare(textOf(b), undefined, { numeric: true, sensitivity: 'base' });
-      });
-
-      items.forEach(function (item) { ul.appendChild(item); });
+      const sorted = items.map(item => ({ item, label: textOf(item) }));
+      sorted.sort((a, b) => collator.compare(a.label, b.label));
+      if (sorted.every(({ item }, i) => item === items[i])) return;
+      sorted.forEach(({ item }) => ul.appendChild(item));
     });
   }
 
@@ -1463,56 +1462,46 @@ body.quarto-dark .callout-toc-item a.nav-link:focus-visible {
     setTocActive(current.id);
   }
 
-  function init() {
-    sortSidebarNumerically();
+  // Quarto 也会修改 .active，同一帧的滚动和章节变化只校正一次。
+  function scheduleHighlight() {
+    if (framePending || !tocTargets.length) return;
+    framePending = true;
+    requestAnimationFrame(function () {
+      framePending = false;
+      updateActiveTocLink();
+    });
+  }
+
+  function refreshLayout() {
     tagSidebarTitles();
     syncMobileToc();
-
-    // 监听只绑定一次；重复调用只刷新锚点缓存与高亮
-    if (!spyBound) {
-      spyBound = true;
-
-      let ticking = false;
-      window.addEventListener('scroll', function () {
-        if (ticking) return;
-        ticking = true;
-        requestAnimationFrame(function () {
-          ticking = false;
-          updateActiveTocLink();
-        });
-      }, { passive: true });
-
-      document.addEventListener('click', onDocumentClick, true);
-
-      // Quarto 自带的 scrollspy 也会加 .active；等它更新后（rAF 晚一拍）再确认唯一高亮
-      window.addEventListener('quarto-sectionChanged', function () {
-        requestAnimationFrame(updateActiveTocLink);
-      });
-
-      // 跨过 992px 断点时，在「右侧栏」与「正文内折叠块」之间搬运目录
-      if (window.matchMedia) {
-        mobileMedia = window.matchMedia(MOBILE_MEDIA);
-        const handleBreakpoint = function () { syncMobileToc(); tagSidebarTitles(); };
-        if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', handleBreakpoint);
-        else if (mobileMedia.addListener) mobileMedia.addListener(handleBreakpoint);
-      }
-    }
-
     tocTargets = collectTargets();
     setTimeout(updateActiveTocLink, 150);
   }
 
+  function init() {
+    sortSidebarNumerically();
+    if (window.matchMedia) {
+      mobileMedia = window.matchMedia(MOBILE_MEDIA);
+      if (mobileMedia.addEventListener) mobileMedia.addEventListener('change', refreshLayout);
+      else mobileMedia.addListener(refreshLayout);
+    }
+
+    document.addEventListener('click', onDocumentClick, true);
+    window.addEventListener('scroll', scheduleHighlight, { passive: true });
+    window.addEventListener('quarto-sectionChanged', scheduleHighlight);
+    window.addEventListener('load', refreshLayout, { once: true });
+    window.addEventListener('quarto-color-scheme-change', function () {
+      setTimeout(refreshLayout, 150);
+    });
+    refreshLayout();
+  }
+
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', init, { once: true });
   } else {
     init();
   }
-  window.addEventListener('load', init, { once: true });
-
-  // 深浅色切换后重新对齐
-  window.addEventListener('quarto-color-scheme-change', function () {
-    setTimeout(init, 150);
-  });
 })();
 </script>
 <script id="quarto-html-after-body" type="application/javascript">
