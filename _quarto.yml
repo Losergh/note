@@ -13,7 +13,7 @@ website:
   description: "Personal study notes on mathematics, currently focusing on Algebraic Geometry, Positivity, and Algebraic Groups."
   page-navigation: true
   reader-mode: false
-  
+
 
   # Search Configuration
   search:
@@ -23,7 +23,7 @@ website:
 
   # Top Navigation Bar
   navbar:
-    pinned: true   
+    pinned: true
     background: primary
     right:
       - icon: github
@@ -46,7 +46,7 @@ website:
       collapse-level: 2
       contents:
         auto: 22_positivity
-    
+
     - id: alg-groups-sidebar
       title: "Algebraic Groups"
       style: docked
@@ -59,7 +59,7 @@ website:
       style: docked
       collapse-level: 2
       contents:
-        auto: 26_mmp 
+        auto: 26_mmp
 
     # Future topic sidebars can be added here, e.g.:
     # - id: cft-sidebar
@@ -124,8 +124,8 @@ format:
           }
         };
         </script>
-    include-after-body: thm-toc.html
+    include-after-body:
+      - _partials/layout.html
+      - _partials/navigation.html
 execute:
   freeze: auto
-
-

@@ -1,8 +1,8 @@
 /* ==========================================================================
    Math Notes · 基础主题样式
-   加载顺序：styles.css（head）→ thm-toc.html（after-body，晚到的覆盖层）
+   加载顺序：styles.css（head）→ _partials/layout.html（after-body，晚到的覆盖层）
    因此本文件只负责「主题变量 + 排版基线」；定理折叠壳、目录挂载等
-   需要压过 Bootstrap/主题默认值的规则仍留在 thm-toc.html。
+   需要压过 Bootstrap/主题默认值的规则仍留在 _partials/layout.html。
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
@@ -46,58 +46,78 @@
   --font-serif: "Charter", "Bitstream Charter", "STIX Two Text", "Cambria", serif;
 }
 
-/* 暗色有两套触发方式：Quarto 手动切换（body.quarto-dark / data-bs-theme）
-   与系统偏好。CSS 没有 mixin，两处取值需人工保持一致，故集中在此相邻维护。 */
+/* 手动切换与系统偏好共用同一套暗色色值。 */
+:root {
+  --dark-note-bg: #181d24;
+  --dark-note-text: #d3dce6;
+  --dark-note-heading: #f1f5f9;
+  --dark-note-muted: #8c9ba8;
+  --dark-note-accent: #60a5fa;
+  --dark-note-paper: #202630;
+  --dark-note-border: #323f4f;
+  --dark-sidebar-bg: #14181f;
+  --dark-secondary-nav-bg: #181d24;
+  --dark-sidebar-text: #94a3b8;
+  --dark-sidebar-hover: #f1f5f9;
+  --dark-link-color: #93c5fd;
+  --dark-link-underline: #475569;
+  --dark-navbar-bg: #13171e;
+  --dark-navbar-text: #e2e8f0;
+  --dark-navbar-hover: #212e3e;
+  --dark-callout-bg: #1e252f;
+  --dark-callout-border: #334454;
+}
+
 body.quarto-dark,
 html[data-bs-theme="dark"] body {
-  --note-bg: #181d24 !important;              /* 舒适护眼的暗夜蓝灰底色 */
-  --note-text: #d3dce6 !important;            /* 高可读性冷浅灰 */
-  --note-heading: #f1f5f9 !important;
-  --note-muted: #8c9ba8 !important;
-  --note-accent: #60a5fa !important;          /* 深色模式下的明亮冰蓝 */
-  --note-paper: #202630 !important;
-  --note-border: #323f4f !important;
+  --note-bg: var(--dark-note-bg) !important;              /* 舒适护眼的暗夜蓝灰底色 */
+  --note-text: var(--dark-note-text) !important;            /* 高可读性冷浅灰 */
+  --note-heading: var(--dark-note-heading) !important;
+  --note-muted: var(--dark-note-muted) !important;
+  --note-accent: var(--dark-note-accent) !important;          /* 深色模式下的明亮冰蓝 */
+  --note-paper: var(--dark-note-paper) !important;
+  --note-border: var(--dark-note-border) !important;
 
-  --sidebar-bg: #14181f !important;
-  --secondary-nav-bg: #181d24 !important;
-  --sidebar-text: #94a3b8 !important;
-  --sidebar-hover: #f1f5f9 !important;
+  --sidebar-bg: var(--dark-sidebar-bg) !important;
+  --secondary-nav-bg: var(--dark-secondary-nav-bg) !important;
+  --sidebar-text: var(--dark-sidebar-text) !important;
+  --sidebar-hover: var(--dark-sidebar-hover) !important;
 
-  --link-color: #93c5fd !important;
-  --link-underline: #475569 !important;
+  --link-color: var(--dark-link-color) !important;
+  --link-underline: var(--dark-link-underline) !important;
 
-  --navbar-bg: #13171e !important;
-  --navbar-text: #e2e8f0 !important;
-  --navbar-hover: #212e3e !important;
+  --navbar-bg: var(--dark-navbar-bg) !important;
+  --navbar-text: var(--dark-navbar-text) !important;
+  --navbar-hover: var(--dark-navbar-hover) !important;
 
-  --callout-bg: #1e252f !important;
-  --callout-border: #334454 !important;
+  --callout-bg: var(--dark-callout-bg) !important;
+  --callout-border: var(--dark-callout-border) !important;
 }
 
 @media (prefers-color-scheme: dark) {
   body:not(.quarto-light) {
-    --note-bg: #181d24 !important;
-    --note-text: #d3dce6 !important;
-    --note-heading: #f1f5f9 !important;
-    --note-muted: #8c9ba8 !important;
-    --note-accent: #60a5fa !important;
-    --note-paper: #202630 !important;
-    --note-border: #323f4f !important;
+    --note-bg: var(--dark-note-bg) !important;
+    --note-text: var(--dark-note-text) !important;
+    --note-heading: var(--dark-note-heading) !important;
+    --note-muted: var(--dark-note-muted) !important;
+    --note-accent: var(--dark-note-accent) !important;
+    --note-paper: var(--dark-note-paper) !important;
+    --note-border: var(--dark-note-border) !important;
 
-    --sidebar-bg: #14181f !important;
-    --secondary-nav-bg: #181d24 !important;
-    --sidebar-text: #94a3b8 !important;
-    --sidebar-hover: #f1f5f9 !important;
+    --sidebar-bg: var(--dark-sidebar-bg) !important;
+    --secondary-nav-bg: var(--dark-secondary-nav-bg) !important;
+    --sidebar-text: var(--dark-sidebar-text) !important;
+    --sidebar-hover: var(--dark-sidebar-hover) !important;
 
-    --link-color: #93c5fd !important;
-    --link-underline: #475569 !important;
+    --link-color: var(--dark-link-color) !important;
+    --link-underline: var(--dark-link-underline) !important;
 
-    --navbar-bg: #13171e !important;
-    --navbar-text: #e2e8f0 !important;
-    --navbar-hover: #212e3e !important;
+    --navbar-bg: var(--dark-navbar-bg) !important;
+    --navbar-text: var(--dark-navbar-text) !important;
+    --navbar-hover: var(--dark-navbar-hover) !important;
 
-    --callout-bg: #1e252f !important;
-    --callout-border: #334454 !important;
+    --callout-bg: var(--dark-callout-bg) !important;
+    --callout-border: var(--dark-callout-border) !important;
   }
 }
 
@@ -312,7 +332,7 @@ h1.title,
   margin-bottom: 0.75rem !important;
 }
 
-/* 副标题的最终外观由 thm-toc.html 的晚到规则决定（含颜色与 1.08rem 字号） */
+/* 副标题的最终外观由 _partials/layout.html 的晚到规则决定（含颜色与 1.08rem 字号） */
 
 /* --------------------------------------------------------------------------
    6. 右侧目录（TOC）

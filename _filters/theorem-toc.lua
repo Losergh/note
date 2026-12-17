@@ -7,7 +7,7 @@
   * 目录条目与正文锚点来自同一次扫描，编号与 id 必然一致；
   * 运行时脚本只保留「点击展开/收起、平滑滚动定位、滚动高亮」这类交互。
 
-  输出约定（与 thm-toc.html / styles.css 的样式钩子对应）：
+  输出约定（与 _partials/layout.html / styles.css 的样式钩子对应）：
     <div id="thm-xxx" class="theorem kind-theorem">
       <div class="theorem-header is-clickable"><span><strong>Theorem 22.5.0</strong> (…)</span><svg …/></div>
       <div class="theorem-body">…</div>
@@ -94,7 +94,8 @@ local function read_sec_prefix(meta)
   end
 
   local title = meta.title and pandoc.utils.stringify(meta.title) or ""
-  local number = title:match("^(%d+(?:%.%d+)*)")
+  local number = title:match("^(%d[%d%.]*)")
+  if number then number = number:gsub("%.+$", "") end
   return number and (number .. ".") or "22.0."
 end
 
@@ -264,6 +265,76 @@ local function process_blocks(blocks, cursor)
   return result
 end
 
+-- 本页直接复用扫描结果。跨页引用按需解析同一专题的源文件，
+-- 不依赖 _site 缓存或渲染顺序。用 Pandoc 识别 Div，跳过代码示例。
+local function sibling_references(pending)
+  local refs = {}
+  local dir = pandoc.path.directory(quarto.doc.input_file)
+  if dir == "" then dir = "." end
+  for _, file in ipairs(pandoc.system.list_directory(dir)) do
+    if file:match("%.qmd$") and file ~= pandoc.path.filename(quarto.doc.input_file) then
+      local handle = assert(io.open(pandoc.path.join({dir, file}), "r"))
+      local source = handle:read("*a")
+      handle:close()
+      for id in pairs(pending) do
+        if source:find("#" .. id, 1, true) then
+          local page = pandoc.read(source, "markdown+fenced_divs")
+          local prefix = read_sec_prefix(page.meta)
+          local index = 0
+          page:walk({
+            traverse = "topdown",
+            Div = function(div)
+              local key = div.identifier
+              if not kind_of(key) then return end
+              if pending[key] then
+                if refs[key] then error("Duplicate theorem id: " .. key) end
+                refs[key] = { number = prefix .. index, path = file:gsub("%.qmd$", ".html"):gsub(" ", "%%20") }
+              end
+              index = index + 1
+            end,
+          })
+          break
+        end
+      end
+    end
+  end
+  return refs
+end
+
+local function resolve_references(blocks)
+  local refs, pending = {}, {}
+  for _, entry in ipairs(state.seq) do
+    if entry.number then refs[entry.id] = entry end
+  end
+  blocks:walk({
+    Cite = function(el)
+      for _, citation in ipairs(el.citations) do
+        local id = citation.id
+        if kind_of(id) and not refs[id] then pending[id] = true end
+      end
+    end,
+  })
+  if next(pending) then
+    for id, entry in pairs(sibling_references(pending)) do refs[id] = entry end
+  end
+
+  return blocks:walk({
+    Cite = function(el)
+      if #el.citations ~= 1 then return end
+      local citation = el.citations[1]
+      if #citation.prefix > 0 or #citation.suffix > 0 then return end
+      local id = citation.id
+      local ref = refs[id]
+      if not ref then return end  -- 未找到的引用交给 Quarto 正常报告
+      local label = KIND_LABEL[kind_of(id)].full .. " " .. ref.number
+      if citation.mode == "SuppressAuthor" then label = ref.number end
+      return pandoc.Link(label, (ref.path or "") .. "#" .. id, "",
+        pandoc.Attr("", { "theorem-ref" }))
+    end,
+  })
+end
+
+
 local pass_build = {
   Pandoc = function(doc)
     if not state.enabled or doc.meta.toc == false then
@@ -271,7 +342,7 @@ local pass_build = {
     end
 
     local cursor = { n = 0 }
-    doc.blocks = pandoc.Blocks(process_blocks(doc.blocks, cursor))
+    doc.blocks = resolve_references(pandoc.Blocks(process_blocks(doc.blocks, cursor)))
 
     local html = toc_html(state.items)
     if html ~= "" then
