@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -590,15 +590,21 @@ f(v_1) a(\chi_1) + \dots + f(v_s) a(\chi_s) = 0 \quad \text{in } \mathcal{O}(G).
 <div id="def-rep-category" class="theorem kind-definition">
 <div class="theorem-header is-clickable"><span><strong>Definition 23.2.6</strong> (Category of Representations)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\(\mathbf{Rep}_k G\)</span> denote the category of linear representations of <span class="math inline">\(G\)</span> on finite-dimensional <span class="math inline">\(k\)</span>-vector spaces. - It is a <strong>tensor category</strong> equipped with: <span class="math display">\[
-  \otimes: \mathbf{Rep}_k G \times \mathbf{Rep}_k G \longrightarrow \mathbf{Rep}_k G, \quad (V, W) \longmapsto V \otimes W,
-  \]</span> and identity object <span class="math inline">\(\mathbf{1} := (G \to \mathrm{GL}_1(k))\)</span> (the trivial <span class="math inline">\(1\)</span>-dimensional representation). - <span class="math inline">\(\mathbf{Rep}_k G\)</span> is a <strong>neutral Tannakian category</strong> equipped with the natural forgetful functor: <span class="math display">\[
-  \omega: \mathbf{Rep}_k G \longrightarrow \mathbf{Vect}_k, \quad (G \to \mathrm{GL}_V) \longmapsto V.
-  \]</span> - A <strong>tensor functor</strong> between tensor categories is a functor <span class="math inline">\(F\)</span> satisfying: <span class="math display">\[
-  F(V \otimes W) = F(V) \otimes F(W), \quad F(f \otimes g) = F(f) \otimes F(g), \quad F(\mathbf{1}) = \mathbf{1}.
-  \]</span> - A <strong>natural transformation of tensor functors</strong> is a natural transformation <span class="math inline">\(\eta: F \to F'\)</span> such that: <span class="math display">\[
-  \eta_{\mathbf{1}} = \mathrm{id}_{\mathbf{1}}, \quad \eta_{X \otimes Y} = \eta_X \otimes \eta_Y \quad \text{with respect to } F(X \otimes Y) \xrightarrow{\sim} F(X) \otimes F(Y).
-  \]</span></p>
+<p>Let <span class="math inline">\(\mathbf{Rep}_k G\)</span> denote the category of linear representations of <span class="math inline">\(G\)</span> on finite-dimensional <span class="math inline">\(k\)</span>-vector spaces.</p>
+<ul>
+<li>It is a <strong>tensor category</strong> equipped with: <span class="math display">\[
+\otimes: \mathbf{Rep}_k G \times \mathbf{Rep}_k G \longrightarrow \mathbf{Rep}_k G, \quad (V, W) \longmapsto V \otimes W,
+\]</span> and identity object <span class="math inline">\(\mathbf{1} := (G \to \mathrm{GL}_1(k))\)</span> (the trivial <span class="math inline">\(1\)</span>-dimensional representation).</li>
+<li><span class="math inline">\(\mathbf{Rep}_k G\)</span> is a <strong>neutral Tannakian category</strong> equipped with the natural forgetful functor: <span class="math display">\[
+\omega: \mathbf{Rep}_k G \longrightarrow \mathbf{Vect}_k, \quad (G \to \mathrm{GL}_V) \longmapsto V.
+\]</span></li>
+<li>A <strong>tensor functor</strong> between tensor categories is a functor <span class="math inline">\(F\)</span> satisfying: <span class="math display">\[
+F(V \otimes W) = F(V) \otimes F(W), \quad F(f \otimes g) = F(f) \otimes F(g), \quad F(\mathbf{1}) = \mathbf{1}.
+\]</span></li>
+<li>A <strong>natural transformation of tensor functors</strong> is a natural transformation <span class="math inline">\(\eta: F \to F'\)</span> such that: <span class="math display">\[
+\eta_{\mathbf{1}} = \mathrm{id}_{\mathbf{1}}, \quad \eta_{X \otimes Y} = \eta_X \otimes \eta_Y \quad \text{with respect to } F(X \otimes Y) \xrightarrow{\sim} F(X) \otimes F(Y).
+\]</span></li>
+</ul>
 </div>
 </div>
 <div id="def-aut-functor" class="theorem kind-definition">
@@ -608,23 +614,32 @@ f(v_1) a(\chi_1) + \dots + f(v_s) a(\chi_s) = 0 \quad \text{in } \mathcal{O}(G).
 \underline{\operatorname{Aut}}^\otimes(\omega): k\text{-}\mathbf{Alg} \longrightarrow \mathbf{Grp}
 \]</span> <span class="math display">\[
 R \longmapsto \underline{\operatorname{Aut}}^\otimes(\omega)(R) := \operatorname{Aut}^\otimes(\omega_R) = \operatorname{Aut}^\otimes(\mathbf{Rep}_k G \otimes R \xrightarrow{\;\omega_R\;} \mathbf{Vect}_k \otimes R),
-\]</span> where: - <span class="math inline">\(\mathbf{Rep}_k G \otimes R\)</span> is <span class="math inline">\(\mathbf{Rep}_k G / R\)</span>, whose objects are <span class="math inline">\(V \otimes R\)</span> and morphisms are <span class="math inline">\(f \otimes \mathrm{id}_R\)</span> for <span class="math inline">\(V \in \operatorname{Ob}(\mathbf{Rep}_k G)\)</span> and <span class="math inline">\(f \in \operatorname{Mor}(\mathbf{Rep}_k G)\)</span>; - <span class="math inline">\(\mathbf{Vect}_k \otimes R\)</span> consists of <span class="math inline">\(\{ V \otimes R, \, f \otimes \mathrm{id}_R \}_{V \in \mathbf{Vect}_k, f \in \operatorname{Mor}}\)</span>.</p>
+\]</span> where:</p>
+<ul>
+<li><span class="math inline">\(\mathbf{Rep}_k G \otimes R\)</span> is <span class="math inline">\(\mathbf{Rep}_k G / R\)</span>, whose objects are <span class="math inline">\(V \otimes R\)</span> and morphisms are <span class="math inline">\(f \otimes \mathrm{id}_R\)</span> for <span class="math inline">\(V \in \operatorname{Ob}(\mathbf{Rep}_k G)\)</span> and <span class="math inline">\(f \in \operatorname{Mor}(\mathbf{Rep}_k G)\)</span>;</li>
+<li><span class="math inline">\(\mathbf{Vect}_k \otimes R\)</span> consists of <span class="math inline">\(\{ V \otimes R, \, f \otimes \mathrm{id}_R \}_{V \in \mathbf{Vect}_k, f \in \operatorname{Mor}}\)</span>.</li>
+</ul>
 <p>Explicitly, an element <span class="math inline">\(\lambda \in \underline{\operatorname{Aut}}^\otimes(\omega)(R)\)</span> is a family of <span class="math inline">\(R\)</span>-linear isomorphisms: <span class="math display">\[
 \lambda = (\lambda_X)_{X \in \operatorname{Ob}(\mathbf{Rep}_k G)}, \quad \lambda_X: X \otimes R \xrightarrow{\;\sim\;} X \otimes R
-\]</span> such that: 1. <span class="math inline">\(\lambda_{\mathbf{1}} = \mathrm{id}_R\)</span>; 2. <span class="math inline">\(\lambda_{X_1 \otimes X_2} = \lambda_{X_1} \otimes_R \lambda_{X_2}\)</span>; 3. For every morphism <span class="math inline">\(f: X \to Y\)</span> in <span class="math inline">\(\mathbf{Rep}_k G\)</span>, the diagram commutes: <span class="math display">\[
-   \begin{CD}
-   X \otimes R @&gt;{\lambda_X}&gt;&gt; X \otimes R \\
-   @V{f \otimes \mathrm{id}}VV @VV{f \otimes \mathrm{id}}V \\
-   Y \otimes R @&gt;{\lambda_Y}&gt;&gt; Y \otimes R
-   \end{CD}
-   \]</span></p>
+\]</span> such that:</p>
+<ol type="1">
+<li><span class="math inline">\(\lambda_{\mathbf{1}} = \mathrm{id}_R\)</span>;</li>
+<li><span class="math inline">\(\lambda_{X_1 \otimes X_2} = \lambda_{X_1} \otimes_R \lambda_{X_2}\)</span>;</li>
+<li>For every morphism <span class="math inline">\(f: X \to Y\)</span> in <span class="math inline">\(\mathbf{Rep}_k G\)</span>, the diagram commutes: <span class="math display">\[
+\begin{CD}
+X \otimes R @&gt;{\lambda_X}&gt;&gt; X \otimes R \\
+@V{f \otimes \mathrm{id}}VV @VV{f \otimes \mathrm{id}}V \\
+Y \otimes R @&gt;{\lambda_Y}&gt;&gt; Y \otimes R
+\end{CD}
+\]</span></li>
+</ol>
 <p>For any <span class="math inline">\(k\)</span>-algebra homomorphism <span class="math inline">\(R \to R'\)</span>, the induced map: <span class="math display">\[
 \underline{\operatorname{Aut}}^\otimes(\omega)(R) \longrightarrow \underline{\operatorname{Aut}}^\otimes(\omega)(R'), \quad (\lambda_X) \longmapsto (\lambda_X \otimes_R R')
 \]</span> makes <span class="math inline">\(\underline{\operatorname{Aut}}^\otimes(\omega)\)</span> into a group functor.</p>
 </div>
 </div>
 <div id="thm-tannakian-recover-g" class="theorem kind-theorem">
-<div class="theorem-header is-clickable"><span><strong>Theorem 23.2.8</strong> (Tannakian Reconstruction of <span class="math inline"><em>G</em></span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Theorem 23.2.8</strong> (Tannakian Reconstruction of <span class="math inline">\(G\)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>The natural morphism: <span class="math display">\[
 G \longrightarrow \underline{\operatorname{Aut}}^\otimes(\omega), \quad G(R) \longrightarrow \underline{\operatorname{Aut}}^\otimes(\omega)(R), \quad g \longmapsto (\rho_g \otimes R)
@@ -660,7 +675,11 @@ V \otimes R @&gt;&gt;&gt; \mathcal{O}(G)^n \otimes R
 <div class="theorem-header"><span><strong>Remark 23.2.9</strong> (Equivalence of Categories via Tannakian Duality)</span></div>
 <div class="theorem-body">
 <p><em>(Reference: [Milne, §4.7])</em></p>
-<p>Let <span class="math inline">\((\mathcal{C}, \otimes)\)</span> be a neutral Tannakian category over <span class="math inline">\(k\)</span> with a <span class="math inline">\(k\)</span>-valued fibre functor <span class="math inline">\(\omega: \mathcal{C} \to \mathbf{Vect}_k\)</span>. Then: 1. <span class="math inline">\(\underline{\operatorname{Aut}}^\otimes(\omega): k\text{-}\mathbf{Alg} \to \mathbf{Grp}\)</span> is representable by an affine group scheme <span class="math inline">\(G\)</span> over <span class="math inline">\(k\)</span>. 2. The functor <span class="math inline">\(\mathcal{C} \to \mathbf{Rep}_k(G)\)</span> defined by <span class="math inline">\(\omega\)</span> is an equivalence of tensor categories.</p>
+<p>Let <span class="math inline">\((\mathcal{C}, \otimes)\)</span> be a neutral Tannakian category over <span class="math inline">\(k\)</span> with a <span class="math inline">\(k\)</span>-valued fibre functor <span class="math inline">\(\omega: \mathcal{C} \to \mathbf{Vect}_k\)</span>. Then:</p>
+<ol type="1">
+<li><span class="math inline">\(\underline{\operatorname{Aut}}^\otimes(\omega): k\text{-}\mathbf{Alg} \to \mathbf{Grp}\)</span> is representable by an affine group scheme <span class="math inline">\(G\)</span> over <span class="math inline">\(k\)</span>.</li>
+<li>The functor <span class="math inline">\(\mathcal{C} \to \mathbf{Rep}_k(G)\)</span> defined by <span class="math inline">\(\omega\)</span> is an equivalence of tensor categories.</li>
+</ol>
 </div>
 </div>
 <div id="rem-neutral-tannakian-category" class="proof remark theorem kind-remark">

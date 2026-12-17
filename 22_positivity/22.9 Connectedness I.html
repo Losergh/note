@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -508,7 +508,11 @@ V_t = p^{-1}(t)
 <div class="proof-body">
 <p>Since <span class="math inline">\(s(T) \nsubseteq \operatorname{Sing}(V)\)</span>, the generic point <span class="math inline">\(\eta_T \notin s^{-1}(\operatorname{Sing} V)\)</span>. Define the open subset <span class="math inline">\(U := T \setminus s^{-1}(\operatorname{Sing} V)\)</span>. Shrinking <span class="math inline">\(T\)</span> to <span class="math inline">\(U\)</span> and <span class="math inline">\(V\)</span> to <span class="math inline">\(p^{-1}(U)\)</span>, we may assume without loss of generality that <span class="math inline">\(T\)</span> is smooth, <span class="math inline">\(s(T) \cap \operatorname{Sing}(V) = \varnothing\)</span>, and <span class="math inline">\(p\)</span> is flat (hence every fiber has pure dimension).</p>
 <p>Now consider <span class="math inline">\(V_t \cap \operatorname{Sing}(V)\)</span>. Since <span class="math inline">\(s(t) \notin \operatorname{Sing}(V)\)</span>, we have <span class="math inline">\(V_t \nsubseteq \operatorname{Sing}(V)\)</span>, so <span class="math inline">\(V_t \setminus \operatorname{Sing}(V)\)</span> is dense in <span class="math inline">\(V_t\)</span>. Replacing <span class="math inline">\(V\)</span> by <span class="math inline">\(V \setminus \operatorname{Sing}(V)\)</span>, we may assume that <span class="math inline">\(V\)</span> is smooth. By generic smoothness, shrinking the target <span class="math inline">\(T\)</span> further, we may assume that <span class="math inline">\(p\)</span> is smooth.</p>
-<p>It now suffices to show that the fibers of <span class="math inline">\(p\)</span> are generally connected: 1. By [Stacks Project, Tag 055J], for a smooth morphism, the fibers are geometrically irreducible if and only if they are geometrically connected. Hence it suffices to show that the geometric generic fiber <span class="math inline">\(V_{\bar{\eta}}\)</span> is irreducible. 2. By [Stacks Project, Tag 054Q], this is equivalent to showing that the function field <span class="math inline">\(k(T)\)</span> is separably closed in <span class="math inline">\(k(V)\)</span>.</p>
+<p>It now suffices to show that the fibers of <span class="math inline">\(p\)</span> are generally connected:</p>
+<ol type="1">
+<li>By [Stacks Project, Tag 055J], for a smooth morphism, the fibers are geometrically irreducible if and only if they are geometrically connected. Hence it suffices to show that the geometric generic fiber <span class="math inline">\(V_{\bar{\eta}}\)</span> is irreducible.</li>
+<li>By [Stacks Project, Tag 054Q], this is equivalent to showing that the function field <span class="math inline">\(k(T)\)</span> is separably closed in <span class="math inline">\(k(V)\)</span>.</li>
+</ol>
 <p>Consider the Stein factorization: let <span class="math inline">\(\widetilde{k(T)}\)</span> be the separable closure of <span class="math inline">\(k(T)\)</span> in <span class="math inline">\(k(V)\)</span>, and let <span class="math inline">\(\widetilde{T}\)</span> be the normalization of <span class="math inline">\(T\)</span> with respect to <span class="math inline">\(\widetilde{k(T)}\)</span>. This yields the factorization: <span class="math display">\[
 \begin{CD}
 V @&gt;{\tilde{p}}&gt;&gt; \widetilde{T} \\
@@ -626,7 +630,11 @@ X @&gt;&gt;&gt; f(X) @&gt;&gt;&gt; \mathbb{P}^r \times \mathbb{P}^r
 \]</span> where <span class="math inline">\(V_{f(X)} := \operatorname{Im}(f_V)\)</span> is a <span class="math inline">\(\mathbb{G}_m\)</span>-bundle over <span class="math inline">\(f(X)\)</span>. By flatness, <span class="math inline">\(\dim V_{f(X)} = \dim \overline{f(X)} + 1\)</span>. Thus: <span class="math display">\[
 \dim \overline{f_V(V_X)} = \dim \overline{f(X)} + 1 &gt; r + 1 = \operatorname{codim}_{\mathbb{P}^{2r+1}}(\mathcal{L}).
 \]</span> By <a href="#thm-bertini-connectedness-proper" class="theorem-ref">Theorem 22.9.2</a>, <span class="math inline">\(f_V^{-1}(\mathcal{L})\)</span> is connected.</p>
-<p>Set-theoretically, we have <span class="math inline">\(p\big(f_V^{-1}(\mathcal{L})\big) = f^{-1}(\Delta)\)</span>: - First, <span class="math inline">\(p\big(f_V^{-1}(\mathcal{L})\big) \subseteq f^{-1}(\Delta)\)</span> is clear because <span class="math inline">\(p(\mathcal{L}) = \Delta\)</span>. - Conversely, for any <span class="math inline">\(x \in f^{-1}(\Delta)\)</span>, lift <span class="math inline">\(f(x)\)</span> to the unique point <span class="math inline">\(y \in \mathcal{L}\)</span>. Then there exists a unique <span class="math inline">\((x, y) \in V_X\)</span> such that <span class="math inline">\(f_V(x, y) = y \in \mathcal{L}\)</span> and <span class="math inline">\(p(x, y) = x\)</span>. Thus <span class="math inline">\((x, y) \in f_V^{-1}(\mathcal{L})\)</span>, which gives <span class="math inline">\(x \in p\big(f_V^{-1}(\mathcal{L})\big)\)</span>.</p>
+<p>Set-theoretically, we have <span class="math inline">\(p\big(f_V^{-1}(\mathcal{L})\big) = f^{-1}(\Delta)\)</span>:</p>
+<ul>
+<li>First, <span class="math inline">\(p\big(f_V^{-1}(\mathcal{L})\big) \subseteq f^{-1}(\Delta)\)</span> is clear because <span class="math inline">\(p(\mathcal{L}) = \Delta\)</span>.</li>
+<li>Conversely, for any <span class="math inline">\(x \in f^{-1}(\Delta)\)</span>, lift <span class="math inline">\(f(x)\)</span> to the unique point <span class="math inline">\(y \in \mathcal{L}\)</span>. Then there exists a unique <span class="math inline">\((x, y) \in V_X\)</span> such that <span class="math inline">\(f_V(x, y) = y \in \mathcal{L}\)</span> and <span class="math inline">\(p(x, y) = x\)</span>. Thus <span class="math inline">\((x, y) \in f_V^{-1}(\mathcal{L})\)</span>, which gives <span class="math inline">\(x \in p\big(f_V^{-1}(\mathcal{L})\big)\)</span>.</li>
+</ul>
 <p>Since <span class="math inline">\(p\)</span> is continuous, <span class="math inline">\(f^{-1}(\Delta) = p\big(f_V^{-1}(\mathcal{L})\big)\)</span> is connected.</p>
 </div>
 </div>
@@ -649,7 +657,7 @@ X \cap Y
 </div>
 <hr>
 <div id="def-connectedness-dim-k" class="theorem kind-definition">
-<div class="theorem-header is-clickable"><span><strong>Definition 22.9.7</strong> (Connectedness in Dimension <span class="math inline"><em>k</em></span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Definition 22.9.7</strong> (Connectedness in Dimension <span class="math inline">\(k\)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>A Noetherian scheme <span class="math inline">\(X\)</span> is said to be <strong>connected in dimension <span class="math inline">\(k\)</span></strong> (or <strong><span class="math inline">\(k\)</span>-connected</strong>) if <span class="math inline">\(\dim X &gt; k\)</span> and for every closed subset <span class="math inline">\(T \subseteq X\)</span> with <span class="math inline">\(\dim T &lt; k\)</span>, the complement: <span class="math display">\[
 X \setminus T
@@ -657,7 +665,7 @@ X \setminus T
 </div>
 </div>
 <div id="exm-properties-k-connectedness" class="theorem kind-example">
-<div class="theorem-header is-clickable"><span><strong>Example 22.9.8</strong> (Basic Properties of <span class="math inline"><em>k</em></span>-Connectedness)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Example 22.9.8</strong> (Basic Properties of <span class="math inline">\(k\)</span>-Connectedness)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <ol type="1">
 <li><span class="math inline">\(X\)</span> is connected if and only if <span class="math inline">\(X\)</span> is <span class="math inline">\(0\)</span>-connected (since <span class="math inline">\(\dim \varnothing = -1\)</span>).</li>
@@ -677,7 +685,7 @@ X_0 = X, \; X_1, \; \dots, \; X_p = X' \quad (X_i \neq X_j)
 </div>
 </div>
 <div id="rem-why-codimension-two" class="proof remark theorem kind-remark">
-<div class="theorem-header"><span><strong>Remark 22.9.10</strong> (Restriction on the Dimension of <span class="math inline"><em>T</em></span>)</span></div>
+<div class="theorem-header"><span><strong>Remark 22.9.10</strong> (Restriction on the Dimension of <span class="math inline">\(T\)</span>)</span></div>
 <div class="theorem-body">
 <p>Why do we require <span class="math inline">\(\dim T &lt; k \le \dim X\)</span>, and what happens if <span class="math inline">\(\dim T = \dim X - 1\)</span>?</p>
 <p>If <span class="math inline">\(X = X_1 \cup \dots \cup X_m\)</span> is the decomposition into irreducible components with <span class="math inline">\(\dim X_1 \ge \dots \ge \dim X_m\)</span>, then: <span class="math display">\[
@@ -772,7 +780,12 @@ X \times_{\mathbb{P}^r} X
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>A hypersurface <span class="math inline">\(X\)</span> has a <strong>normal crossing singularity</strong> at <span class="math inline">\(p\)</span> if and only if: - Formally: <span class="math inline">\(\widehat{\mathcal{O}}_{X, p} \cong k[[x_1, \dots, x_r]] / (x_1 \cdots x_k)\)</span> for some <span class="math inline">\(k \ge 2\)</span>; - Étale-locally: there exists an étale neighborhood <span class="math inline">\((V, v) \to (X, p)\)</span> and <span class="math inline">\((V, v) \to (U, 0)\)</span>, where <span class="math inline">\(U = \operatorname{Spec}\big(k[x_1, \dots, x_r]/(x_1 \cdots x_k)\big)\)</span> (by Artin approximation [Alper, Theorem B.5.2]); - Analytically: there exists a neighborhood <span class="math inline">\(U \ni p\)</span> with <span class="math inline">\(U \cong V \cap V(z_1 \cdots z_k) \subseteq \mathbb{C}^n\)</span> for <span class="math inline">\(V \subseteq \mathbb{C}^n\)</span> open (Grothendieck–Riemann extension).</p>
+<p>A hypersurface <span class="math inline">\(X\)</span> has a <strong>normal crossing singularity</strong> at <span class="math inline">\(p\)</span> if and only if:</p>
+<ul>
+<li>Formally: <span class="math inline">\(\widehat{\mathcal{O}}_{X, p} \cong k[[x_1, \dots, x_r]] / (x_1 \cdots x_k)\)</span> for some <span class="math inline">\(k \ge 2\)</span>;</li>
+<li>Étale-locally: there exists an étale neighborhood <span class="math inline">\((V, v) \to (X, p)\)</span> and <span class="math inline">\((V, v) \to (U, 0)\)</span>, where <span class="math inline">\(U = \operatorname{Spec}\big(k[x_1, \dots, x_r]/(x_1 \cdots x_k)\big)\)</span> (by Artin approximation [Alper, Theorem B.5.2]);</li>
+<li>Analytically: there exists a neighborhood <span class="math inline">\(U \ni p\)</span> with <span class="math inline">\(U \cong V \cap V(z_1 \cdots z_k) \subseteq \mathbb{C}^n\)</span> for <span class="math inline">\(V \subseteq \mathbb{C}^n\)</span> open (Grothendieck–Riemann extension).</li>
+</ul>
 <p>If <span class="math inline">\(X\)</span> has only normal crossing singularities, then at each singular point <span class="math inline">\(x\)</span>: <span class="math display">\[
 \widehat{\mathcal{O}}_{X, x} \cong k[[x_1, \dots, x_r]] / (x_1 \cdots x_k).
 \]</span> The normalization <span class="math inline">\(\widetilde{\mathcal{O}}_{X, x}\)</span> satisfies: <span class="math display">\[

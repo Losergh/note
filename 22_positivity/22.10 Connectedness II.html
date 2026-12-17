@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -522,7 +522,8 @@ f: X^{[2]} \longrightarrow \operatorname{Gr}(1, \mathbb{P}^r) = \operatorname{Gr
 </div>
 </div>
 <div id="prp-dimension-sec-tan" class="theorem kind-proposition">
-<div class="theorem-header is-clickable"><span><strong>Proposition 22.10.1</strong> (Dimension of <span class="math inline">Sec (<em>X</em>)</span> and <span class="math inline">Tan (<em>X</em>)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Proposition 22.10.1</strong> (Dimension of <span class="math inline">\(\operatorname{Sec}(X)\)</span>
+and <span class="math inline">\(\operatorname{Tan}(X)\)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>Let <span class="math inline">\(X \subseteq \mathbb{P}^r\)</span> be a smooth irreducible subvariety of dimension <span class="math inline">\(n\)</span>. Then either: <span class="math display">\[
 \dim \operatorname{Sec}(X) = 2n + 1 \quad \text{and} \quad \dim \operatorname{Tan}(X) = 2n,
@@ -671,9 +672,13 @@ X := \big\{ (x, H) \in E \times \check{\mathbb{P}}^n \;\big|\; x \in H \big\} \s
 <div id="def-relative-sec-tan" class="theorem kind-definition">
 <div class="theorem-header is-clickable"><span><strong>Definition 22.10.7</strong> (Relative Secant and Tangent Varieties)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\(X \subseteq \mathbb{P}^r\)</span> be a smooth subvariety of dimension <span class="math inline">\(n\)</span>, and let <span class="math inline">\(V \subseteq X\)</span> be a subvariety of dimension <span class="math inline">\(v\)</span>. 1. A linear subspace <span class="math inline">\(L \subseteq \mathbb{P}^r\)</span> is <strong>tangent to <span class="math inline">\(X\)</span> at <span class="math inline">\(x\)</span></strong> if <span class="math inline">\(x \in L \cap X\)</span> and <span class="math inline">\(\mathbb{T}_x \subseteq L\)</span>. 2. Considering the incidence along <span class="math inline">\(V \times X \subseteq X \times X\)</span> inside the blow-up <span class="math inline">\(\mathrm{Bl}_{\Delta}(X \times X) / S_2 \cong X^{[2]}\)</span>, the <strong>relative secant variety</strong> and <strong>relative tangent variety</strong> of <span class="math inline">\(X\)</span> with respect to <span class="math inline">\(V\)</span> are: <span class="math display">\[
-   \operatorname{Sec}_V(X) := \bigcup_{x \in V, \, y \in X} \overline{xy}, \qquad \operatorname{Tan}_V(X) := \bigcup_{x \in V} \mathbb{T}_x.
-   \]</span> Clearly <span class="math inline">\(\operatorname{Tan}_V(X) \subseteq \operatorname{Sec}_V(X)\)</span> and <span class="math inline">\(X \subseteq \operatorname{Sec}_V(X)\)</span>.</p>
+<p>Let <span class="math inline">\(X \subseteq \mathbb{P}^r\)</span> be a smooth subvariety of dimension <span class="math inline">\(n\)</span>, and let <span class="math inline">\(V \subseteq X\)</span> be a subvariety of dimension <span class="math inline">\(v\)</span>.</p>
+<ol type="1">
+<li>A linear subspace <span class="math inline">\(L \subseteq \mathbb{P}^r\)</span> is <strong>tangent to <span class="math inline">\(X\)</span> at <span class="math inline">\(x\)</span></strong> if <span class="math inline">\(x \in L \cap X\)</span> and <span class="math inline">\(\mathbb{T}_x \subseteq L\)</span>.</li>
+<li>Considering the incidence along <span class="math inline">\(V \times X \subseteq X \times X\)</span> inside the blow-up <span class="math inline">\(\mathrm{Bl}_{\Delta}(X \times X) / S_2 \cong X^{[2]}\)</span>, the <strong>relative secant variety</strong> and <strong>relative tangent variety</strong> of <span class="math inline">\(X\)</span> with respect to <span class="math inline">\(V\)</span> are: <span class="math display">\[
+\operatorname{Sec}_V(X) := \bigcup_{x \in V, \, y \in X} \overline{xy}, \qquad \operatorname{Tan}_V(X) := \bigcup_{x \in V} \mathbb{T}_x.
+\]</span> Clearly <span class="math inline">\(\operatorname{Tan}_V(X) \subseteq \operatorname{Sec}_V(X)\)</span> and <span class="math inline">\(X \subseteq \operatorname{Sec}_V(X)\)</span>.</li>
+</ol>
 </div>
 </div>
 <div id="prp-relative-sec-tan-dimension" class="theorem kind-proposition">
@@ -728,17 +733,17 @@ v := \dim V \ge k + 1 - n.
 <div class="theorem-body">
 <p>Let <span class="math inline">\(X \subseteq \mathbb{P}^r\)</span> be a smooth, non-degenerate irreducible subvariety of dimension <span class="math inline">\(n\)</span>.</p>
 <ol type="1">
-<li><strong>Finiteness of the Gauss Map:</strong> The Gauss map <span class="math inline">\(\gamma: X \to \operatorname{Gr}(n, \mathbb{P}^r)\)</span>, <span class="math inline">\(x \mapsto \mathbb{T}_x\)</span> is a finite morphism.</li>
-<li><strong>Singularities of Hyperplane Sections:</strong> For any hyperplane <span class="math inline">\(H \subseteq \mathbb{P}^r\)</span>: <span class="math display">\[
+<li><p><strong>Finiteness of the Gauss Map:</strong> The Gauss map <span class="math inline">\(\gamma: X \to \operatorname{Gr}(n, \mathbb{P}^r)\)</span>, <span class="math inline">\(x \mapsto \mathbb{T}_x\)</span> is a finite morphism.</p></li>
+<li><p><strong>Singularities of Hyperplane Sections:</strong> For any hyperplane <span class="math inline">\(H \subseteq \mathbb{P}^r\)</span>: <span class="math display">\[
 \dim \operatorname{Sing}(X \cap H) \le r - 1 - n.
-\]</span> Consequently:
+\]</span> Consequently:</p>
 <ul>
 <li>If <span class="math inline">\(2n \ge r + 1\)</span>, then <span class="math inline">\(X \cap H\)</span> is reduced for general <span class="math inline">\(H\)</span>.</li>
 <li>If <span class="math inline">\(2n \ge r + 2\)</span>, then <span class="math inline">\(X \cap H\)</span> is normal for general <span class="math inline">\(H\)</span>.</li>
 </ul></li>
-<li><strong>Dimension of the Dual Variety:</strong> Let <span class="math inline">\(\mathcal{P} := \{ (x, H) \in X \times \check{\mathbb{P}}^r \mid \mathbb{T}_x \subseteq H \}\)</span>. Then <span class="math inline">\(\mathcal{P}\)</span> is a <span class="math inline">\(\mathbb{P}^{r - 1 - n}\)</span>-bundle over <span class="math inline">\(X\)</span> with <span class="math inline">\(\dim \mathcal{P} = r - 1\)</span>. The dual variety <span class="math inline">\(X^* := p_2(\mathcal{P}) \subseteq \check{\mathbb{P}}^r\)</span> satisfies: <span class="math display">\[
+<li><p><strong>Dimension of the Dual Variety:</strong> Let <span class="math inline">\(\mathcal{P} := \{ (x, H) \in X \times \check{\mathbb{P}}^r \mid \mathbb{T}_x \subseteq H \}\)</span>. Then <span class="math inline">\(\mathcal{P}\)</span> is a <span class="math inline">\(\mathbb{P}^{r - 1 - n}\)</span>-bundle over <span class="math inline">\(X\)</span> with <span class="math inline">\(\dim \mathcal{P} = r - 1\)</span>. The dual variety <span class="math inline">\(X^* := p_2(\mathcal{P}) \subseteq \check{\mathbb{P}}^r\)</span> satisfies: <span class="math display">\[
 \dim X^* \ge n.
-\]</span></li>
+\]</span></p></li>
 </ol>
 </div>
 </div>
@@ -780,7 +785,12 @@ H^0(\mathbb{P}^r, \mathcal{O}_{\mathbb{P}^r}(1)) \longrightarrow H^0(X, \mathcal
 <div id="prp-characterization-linear-normality" class="theorem kind-proposition">
 <div class="theorem-header is-clickable"><span><strong>Proposition 22.10.13</strong> (Geometric Characterization of Linear Normality)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>For a smooth projective variety <span class="math inline">\(X \subseteq \mathbb{P}^r\)</span>, the following are equivalent: 1. <span class="math inline">\(X\)</span> is not linearly normal. 2. <span class="math inline">\(X\)</span> is the projection of a non-degenerate embedding in <span class="math inline">\(\mathbb{P}^{r+1}\)</span> from an external point <span class="math inline">\(P \notin X\)</span>. 3. There exists a non-degenerate embedding <span class="math inline">\(X \hookrightarrow \mathbb{P}^{r+1}\)</span> such that <span class="math inline">\(\operatorname{Sec}(X) \subsetneq \mathbb{P}^{r+1}\)</span>.</p>
+<p>For a smooth projective variety <span class="math inline">\(X \subseteq \mathbb{P}^r\)</span>, the following are equivalent:</p>
+<ol type="1">
+<li><span class="math inline">\(X\)</span> is not linearly normal.</li>
+<li><span class="math inline">\(X\)</span> is the projection of a non-degenerate embedding in <span class="math inline">\(\mathbb{P}^{r+1}\)</span> from an external point <span class="math inline">\(P \notin X\)</span>.</li>
+<li>There exists a non-degenerate embedding <span class="math inline">\(X \hookrightarrow \mathbb{P}^{r+1}\)</span> such that <span class="math inline">\(\operatorname{Sec}(X) \subsetneq \mathbb{P}^{r+1}\)</span>.</li>
+</ol>
 <p>Consequently, <a href="#thm-linear-normality-1" class="theorem-ref">Theorem 22.10.12</a> is equivalent to:</p>
 <p><strong>Zak’s Theorem on Linear Normality (Form II):</strong> Let <span class="math inline">\(X \subseteq \mathbb{P}^m\)</span> be a smooth, non-degenerate projective variety of dimension <span class="math inline">\(n\)</span>. If: <span class="math display">\[
 3n &gt; 2(m - 2),
@@ -802,7 +812,16 @@ H^0(\mathbb{P}^r, \mathcal{O}_{\mathbb{P}^r}(1)) \longrightarrow H^0(X, \mathcal
 <div id="def-trisecant-variety" class="theorem kind-definition">
 <div class="theorem-header is-clickable"><span><strong>Definition 22.10.14</strong> (Trisecant and Higher Secant Varieties)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\(X \subseteq \mathbb{P}^m\)</span> be a smooth variety of dimension <span class="math inline">\(n\)</span>. A closed subscheme <span class="math inline">\(Z \subseteq X\)</span> of dimension <span class="math inline">\(0\)</span> and length <span class="math inline">\(3\)</span> has local rings <span class="math inline">\(\mathcal{O}_Z = \prod A_i\)</span> with <span class="math inline">\(\sum \operatorname{length}(A_i) = 3\)</span>: - Three distinct points: <span class="math inline">\(A_1 \times A_2 \times A_3\)</span>; - Two points (one tangent vector): <span class="math inline">\(A_1 \times A_2\)</span> with <span class="math inline">\(\operatorname{length}(A_2) = 2\)</span>; - One point (length <span class="math inline">\(3\)</span> local ring): <span class="math inline">\(\mathcal{O}_{X, x} / I\)</span> where: - If <span class="math inline">\(\mathfrak{m} / \mathfrak{m}^2\)</span> has image of dimension <span class="math inline">\(1\)</span>, <span class="math inline">\(I = (x_1^3, x_2, \dots, x_n)\)</span>, which defines an osculating plane <span class="math inline">\(\mathbb{P}^2 \subseteq T_x^{(2)} X\)</span>; - If <span class="math inline">\(\mathfrak{m} / \mathfrak{m}^2\)</span> has image of dimension <span class="math inline">\(2\)</span>, <span class="math inline">\(I = (x_1^2, x_1 x_2, x_2^2, x_3, \dots, x_n)\)</span>, whose spanned plane is already contained in <span class="math inline">\(\mathbb{T}_x X \subseteq \operatorname{Sec}(X)\)</span>.</p>
+<p>Let <span class="math inline">\(X \subseteq \mathbb{P}^m\)</span> be a smooth variety of dimension <span class="math inline">\(n\)</span>. A closed subscheme <span class="math inline">\(Z \subseteq X\)</span> of dimension <span class="math inline">\(0\)</span> and length <span class="math inline">\(3\)</span> has local rings <span class="math inline">\(\mathcal{O}_Z = \prod A_i\)</span> with <span class="math inline">\(\sum \operatorname{length}(A_i) = 3\)</span>:</p>
+<ul>
+<li>Three distinct points: <span class="math inline">\(A_1 \times A_2 \times A_3\)</span>;</li>
+<li>Two points (one tangent vector): <span class="math inline">\(A_1 \times A_2\)</span> with <span class="math inline">\(\operatorname{length}(A_2) = 2\)</span>;</li>
+<li>One point (length <span class="math inline">\(3\)</span> local ring): <span class="math inline">\(\mathcal{O}_{X, x} / I\)</span> where:
+<ul>
+<li>If <span class="math inline">\(\mathfrak{m} / \mathfrak{m}^2\)</span> has image of dimension <span class="math inline">\(1\)</span>, <span class="math inline">\(I = (x_1^3, x_2, \dots, x_n)\)</span>, which defines an osculating plane <span class="math inline">\(\mathbb{P}^2 \subseteq T_x^{(2)} X\)</span>;</li>
+<li>If <span class="math inline">\(\mathfrak{m} / \mathfrak{m}^2\)</span> has image of dimension <span class="math inline">\(2\)</span>, <span class="math inline">\(I = (x_1^2, x_1 x_2, x_2^2, x_3, \dots, x_n)\)</span>, whose spanned plane is already contained in <span class="math inline">\(\mathbb{T}_x X \subseteq \operatorname{Sec}(X)\)</span>.</li>
+</ul></li>
+</ul>
 <p>The <strong>trisecant variety</strong> is the variety: <span class="math display">\[
 \operatorname{Trisec}(X) := \operatorname{Sec}^3(X) = \bigcup_{Z \in \operatorname{Hilb}_3(X)} \operatorname{Span}(Z) = X * X * X \subseteq \mathbb{P}^m.
 \]</span> More generally, the <span class="math inline">\(k\)</span>-th secant variety is <span class="math inline">\(\operatorname{Sec}^k(X) := X * \dots * X\)</span> (<span class="math inline">\(k\)</span> times).</p>
@@ -821,11 +840,15 @@ H^0(\mathbb{P}^r, \mathcal{O}_{\mathbb{P}^r}(1)) \longrightarrow H^0(X, \mathcal
 <div id="lem-terracini" class="theorem kind-lemma">
 <div class="theorem-header is-clickable"><span><strong>Lemma 22.10.16</strong> (Terracini’s Lemma)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\(X \subseteq \mathbb{P}^m\)</span> be a smooth, irreducible subvariety. 1. For distinct points <span class="math inline">\(x, y \in X\)</span> and <span class="math inline">\(p \in \overline{xy}\)</span>: <span class="math display">\[
-   \operatorname{Span}(\mathbb{T}_x, \, \mathbb{T}_y) \subseteq T_p \operatorname{Sec}(X),
-   \]</span> with equality holding for general <span class="math inline">\(x, y \in X\)</span> and general <span class="math inline">\(p \in \overline{xy}\)</span>. 2. For non-collinear points <span class="math inline">\(x, y, z \in X\)</span> and <span class="math inline">\(p \in \overline{xyz}\)</span>: <span class="math display">\[
-   \operatorname{Span}(\mathbb{T}_x, \, \mathbb{T}_y, \, \mathbb{T}_z) \subseteq T_p \operatorname{Trisec}(X),
-   \]</span> with equality holding for general points.</p>
+<p>Let <span class="math inline">\(X \subseteq \mathbb{P}^m\)</span> be a smooth, irreducible subvariety.</p>
+<ol type="1">
+<li>For distinct points <span class="math inline">\(x, y \in X\)</span> and <span class="math inline">\(p \in \overline{xy}\)</span>: <span class="math display">\[
+\operatorname{Span}(\mathbb{T}_x, \, \mathbb{T}_y) \subseteq T_p \operatorname{Sec}(X),
+\]</span> with equality holding for general <span class="math inline">\(x, y \in X\)</span> and general <span class="math inline">\(p \in \overline{xy}\)</span>.</li>
+<li>For non-collinear points <span class="math inline">\(x, y, z \in X\)</span> and <span class="math inline">\(p \in \overline{xyz}\)</span>: <span class="math display">\[
+\operatorname{Span}(\mathbb{T}_x, \, \mathbb{T}_y, \, \mathbb{T}_z) \subseteq T_p \operatorname{Trisec}(X),
+\]</span> with equality holding for general points.</li>
+</ol>
 </div>
 </div>
 <div id="cor-sec-equals-trisec" class="theorem kind-corollary">
@@ -872,7 +895,11 @@ F^{-1}(\Delta_{\mathbb{P}^{m-2}}) = \big\{ (x, y, z) \in X^3 \;\big|\; \pi(x) = 
 <p>By the connectedness of <span class="math inline">\(F^{-1}(\Delta_{\mathbb{P}^{m-2}})\)</span>, <span class="math inline">\(\Phi\)</span> must be constant on every component: <span class="math display">\[
 \Phi(x, y, z) = (a, b, c) \in L^3,
 \]</span> where <span class="math inline">\(a, b, c\)</span> are distinct points on <span class="math inline">\(L\)</span> (if, say, <span class="math inline">\(a = b\)</span>, then <span class="math inline">\(\overline{xy}\)</span> and <span class="math inline">\(\overline{xz}\)</span> meet <span class="math inline">\(L\)</span> at the same point, which forces <span class="math inline">\(x, y, z\)</span> to be collinear, contradicting <span class="math inline">\(L \cap X = \varnothing\)</span>).</p>
-<p>Now take a smooth curve <span class="math inline">\(T\)</span> in an irreducible component of <span class="math inline">\(F^{-1}(\Delta_{\mathbb{P}^{m-2}})\)</span> specializing a general point <span class="math inline">\((x_t, y_t, z_t)\)</span> to a point <span class="math inline">\((x^*, y^*, z^*) \in D_X\)</span> at <span class="math inline">\(t = t^*\)</span>: - If <span class="math inline">\(y^* = z^* \neq x^*\)</span>, then the two secant lines <span class="math inline">\(\overline{x_t y_t}\)</span> and <span class="math inline">\(\overline{x_t z_t}\)</span> both degenerate to the single line <span class="math inline">\(\overline{x^* y^*}\)</span>, forcing their intersection points <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> on <span class="math inline">\(L\)</span> to coincide, a contradiction. - If <span class="math inline">\(x^* = y^* = z^*\)</span>, then by the valuative criterion, the limits of <span class="math inline">\(\overline{x_t y_t}\)</span>, <span class="math inline">\(\overline{x_t z_t}\)</span>, and <span class="math inline">\(\overline{y_t z_t}\)</span> are three distinct tangent lines of <span class="math inline">\(X\)</span> at <span class="math inline">\(x^*\)</span> meeting <span class="math inline">\(L\)</span> at <span class="math inline">\(a, b, c\)</span>. This implies that <span class="math inline">\(L \subseteq \mathbb{T}_{x^*} X \subseteq \operatorname{Sec}(X)\)</span>, which contradicts the fact that <span class="math inline">\(L \cap \operatorname{Sec}(X)\)</span> is finite.</p>
+<p>Now take a smooth curve <span class="math inline">\(T\)</span> in an irreducible component of <span class="math inline">\(F^{-1}(\Delta_{\mathbb{P}^{m-2}})\)</span> specializing a general point <span class="math inline">\((x_t, y_t, z_t)\)</span> to a point <span class="math inline">\((x^*, y^*, z^*) \in D_X\)</span> at <span class="math inline">\(t = t^*\)</span>:</p>
+<ul>
+<li>If <span class="math inline">\(y^* = z^* \neq x^*\)</span>, then the two secant lines <span class="math inline">\(\overline{x_t y_t}\)</span> and <span class="math inline">\(\overline{x_t z_t}\)</span> both degenerate to the single line <span class="math inline">\(\overline{x^* y^*}\)</span>, forcing their intersection points <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span> on <span class="math inline">\(L\)</span> to coincide, a contradiction.</li>
+<li>If <span class="math inline">\(x^* = y^* = z^*\)</span>, then by the valuative criterion, the limits of <span class="math inline">\(\overline{x_t y_t}\)</span>, <span class="math inline">\(\overline{x_t z_t}\)</span>, and <span class="math inline">\(\overline{y_t z_t}\)</span> are three distinct tangent lines of <span class="math inline">\(X\)</span> at <span class="math inline">\(x^*\)</span> meeting <span class="math inline">\(L\)</span> at <span class="math inline">\(a, b, c\)</span>. This implies that <span class="math inline">\(L \subseteq \mathbb{T}_{x^*} X \subseteq \operatorname{Sec}(X)\)</span>, which contradicts the fact that <span class="math inline">\(L \cap \operatorname{Sec}(X)\)</span> is finite.</li>
+</ul>
 <p>This contradiction establishes that <span class="math inline">\(\operatorname{Sec}(X) = \operatorname{Trisec}(X)\)</span>, and thus <span class="math inline">\(\operatorname{Sec}(X) = \mathbb{P}^m\)</span>.</p>
 </div>
 </div>
@@ -881,7 +908,11 @@ F^{-1}(\Delta_{\mathbb{P}^{m-2}}) = \big\{ (x, y, z) \in X^3 \;\big|\; \pi(x) = 
 <div class="theorem-header is-clickable"><span><strong>Theorem 22.10.19</strong> (Branching over Nodal Curves (Zariski’s Problem))</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>Let <span class="math inline">\(C \subseteq \mathbb{P}^2\)</span> be a (possibly reducible) plane curve having only nodal singularities (i.e., at every singular point <span class="math inline">\(p \in C\)</span>, the formal completion satisfies <span class="math inline">\(\widehat{\mathcal{O}}_{C, p} \cong k[[x, y]] / (xy)\)</span>).</p>
-<p>If <span class="math inline">\(f: X \to \mathbb{P}^2\)</span> is a finite covering branched only along <span class="math inline">\(C\)</span> (i.e., <span class="math inline">\(B(f) \subseteq C\)</span>), then: 1. <span class="math inline">\(f\)</span> is a Galois covering; 2. The Galois group <span class="math inline">\(\operatorname{Gal}(X / \mathbb{P}^2)\)</span> is abelian.</p>
+<p>If <span class="math inline">\(f: X \to \mathbb{P}^2\)</span> is a finite covering branched only along <span class="math inline">\(C\)</span> (i.e., <span class="math inline">\(B(f) \subseteq C\)</span>), then:</p>
+<ol type="1">
+<li><span class="math inline">\(f\)</span> is a Galois covering;</li>
+<li>The Galois group <span class="math inline">\(\operatorname{Gal}(X / \mathbb{P}^2)\)</span> is abelian.</li>
+</ol>
 </div>
 </div>
 

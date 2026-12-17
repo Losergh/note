@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -561,7 +561,7 @@ D_1 - D_2 \in \operatorname{PDiv}(X).
 </div>
 </div>
 <div id="def-line-bundle-divisor" class="theorem kind-definition">
-<div class="theorem-header is-clickable"><span><strong>Definition 22.0.5</strong> (The Sheaf <span class="math inline">𝒪<sub><em>X</em></sub>(<em>D</em>)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Definition 22.0.5</strong> (The Sheaf <span class="math inline">\(\mathcal{O}_X(D)\)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <ol type="1">
 <li><p>Every Cartier divisor <span class="math inline">\(D = \{(U_i, f_i)\} \in \operatorname{Div}(X)\)</span> determines an invertible sheaf <span class="math inline">\(\mathcal{O}_X(D)\)</span> (or <span class="math inline">\(\mathcal{L}(D)\)</span>) whose local sections are: <span class="math display">\[
@@ -722,7 +722,18 @@ h^0(X, \mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{O}_X(mD)) = \operatorname{ra
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p><em>Proof of (3).</em> Consider the following three assertions: - (a) <span class="math inline">\(L\)</span> is ample; - (b) The morphism <span class="math inline">\(\phi = \phi_{|L|}: X \to \mathbb{P} H^0(X, L)\)</span> is finite; - (c) <span class="math inline">\((L \cdot C) &gt; 0\)</span> for all irreducible curves <span class="math inline">\(C \subseteq X\)</span>.</p>
+<p><em>Proof of (3).</em> Consider the following three assertions:</p>
+<ul>
+<li><ol type="a">
+<li><span class="math inline">\(L\)</span> is ample;</li>
+</ol></li>
+<li><ol start="2" type="a">
+<li>The morphism <span class="math inline">\(\phi = \phi_{|L|}: X \to \mathbb{P} H^0(X, L)\)</span> is finite;</li>
+</ol></li>
+<li><ol start="3" type="a">
+<li><span class="math inline">\((L \cdot C) &gt; 0\)</span> for all irreducible curves <span class="math inline">\(C \subseteq X\)</span>.</li>
+</ol></li>
+</ul>
 <p>We show <span class="math inline">\((b) \implies (a) \implies (c) \implies (b)\)</span>:</p>
 <ul>
 <li><p><span class="math inline">\((b) \implies (a)\)</span>: Since <span class="math inline">\(\phi\)</span> is finite and <span class="math inline">\(\mathcal{O}_{\mathbb{P}}(1)\)</span> is ample, <span class="math inline">\(L \cong \phi^* \mathcal{O}_{\mathbb{P}}(1)\)</span> is ample by (1).</p></li>
@@ -745,7 +756,7 @@ h^0(X, \mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{O}_X(mD)) = \operatorname{ra
 </div>
 </div>
 <div id="prp-intersection-hypersurfaces" class="theorem kind-proposition">
-<div class="theorem-header is-clickable"><span><strong>Proposition 22.0.17</strong> (Intersection with Complete Intersections in <span class="math inline">ℙ<sup><em>N</em></sup></span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Proposition 22.0.17</strong> (Intersection with Complete Intersections in <span class="math inline">\(\mathbb{P}^N\)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>Let <span class="math inline">\(X = \mathbb{P}^N\)</span>, and let <span class="math inline">\(Y \subseteq X\)</span> be an irreducible subvariety of dimension <span class="math inline">\(n\)</span>. If <span class="math inline">\(H_1, \dots, H_n\)</span> are effective hypersurfaces of degrees <span class="math inline">\(d_1, \dots, d_n\)</span> in <span class="math inline">\(\mathbb{P}^N\)</span>, then: <span class="math display">\[
 (\mathcal{O}_X(H_1) \cdots \mathcal{O}_X(H_n) \cdot Y) = d_1 \cdots d_n \deg(Y).

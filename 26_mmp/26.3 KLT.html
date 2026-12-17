@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -549,9 +549,15 @@ g^* \operatorname{div}_X v + g^*(D + K_X + B) \ge 0 \iff \operatorname{div}_Y v 
 <div id="def-26-3-5" class="theorem kind-definition">
 <div class="theorem-header is-clickable"><span><strong>Definition 26.3.5</strong> (LC, DLT, PLT, KLT)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\((X, B)\)</span> be a pair. 1. <strong>LC (log canonical):</strong> if there exists a log resolution <span class="math inline">\(f: Y \to (X, B)\)</span> such that <span class="math inline">\(C := f^*(K_X + B) - K_Y \le 1\)</span>. 2. <strong>DLT (divisorially log terminal):</strong> if there exists a log resolution such that <span class="math inline">\(C - f_*^{-1} B &lt; 1 \iff\)</span> there exists a strong log resolution such that <span class="math inline">\(C - f_*^{-1} B &lt; 1\)</span> (and <span class="math inline">\(f_*^{-1} B \le 1\)</span>). 3. <strong>PLT (purely log terminal):</strong> if for every log resolution <span class="math inline">\((Y, C) \to (X, B)\)</span>, we have <span class="math inline">\(C - f_*^{-1} B &lt; 1\)</span>. 4. <strong><span class="math inline">\(\overline{\mathrm{KLT}}\)</span>:</strong> if <span class="math inline">\((X, B)\)</span> is LC and there exists an effective <span class="math inline">\(\mathbb{R}\)</span>-divisor <span class="math inline">\(B' \le B\)</span> such that <span class="math inline">\((X, B')\)</span> is KLT. <em>(For the family <span class="math inline">\((X, B_\varepsilon)_{0 \le \varepsilon \le 1}\)</span> where <span class="math inline">\(B_\varepsilon := \varepsilon B' + (1-\varepsilon) B\)</span>, take <span class="math inline">\(Y \to (X, B)\)</span> a log resolution. Then: <span class="math display">\[
-   C_\varepsilon = f^*(K_X + B_\varepsilon) - K_Y = f^*(K_X + B_1) - K_Y - f^* B_1 + f^* B_\varepsilon = C_1 + f^*(B_\varepsilon - B_1) = C_1 + (1-\varepsilon) f^*(B - B') = C_1 + (1-\varepsilon)(C_0 - C_1).
-   \]</span> Then <span class="math inline">\(C_\varepsilon &lt; 1\)</span> (KLT) if <span class="math inline">\(\varepsilon &gt; 0\)</span>, and <span class="math inline">\(C_\varepsilon \le 1\)</span> (LC) if <span class="math inline">\(\varepsilon = 0\)</span>)</em>.</p>
+<p>Let <span class="math inline">\((X, B)\)</span> be a pair.</p>
+<ol type="1">
+<li><strong>LC (log canonical):</strong> if there exists a log resolution <span class="math inline">\(f: Y \to (X, B)\)</span> such that <span class="math inline">\(C := f^*(K_X + B) - K_Y \le 1\)</span>.</li>
+<li><strong>DLT (divisorially log terminal):</strong> if there exists a log resolution such that <span class="math inline">\(C - f_*^{-1} B &lt; 1 \iff\)</span> there exists a strong log resolution such that <span class="math inline">\(C - f_*^{-1} B &lt; 1\)</span> (and <span class="math inline">\(f_*^{-1} B \le 1\)</span>).</li>
+<li><strong>PLT (purely log terminal):</strong> if for every log resolution <span class="math inline">\((Y, C) \to (X, B)\)</span>, we have <span class="math inline">\(C - f_*^{-1} B &lt; 1\)</span>.</li>
+<li><strong><span class="math inline">\(\overline{\mathrm{KLT}}\)</span>:</strong> if <span class="math inline">\((X, B)\)</span> is LC and there exists an effective <span class="math inline">\(\mathbb{R}\)</span>-divisor <span class="math inline">\(B' \le B\)</span> such that <span class="math inline">\((X, B')\)</span> is KLT. <em>(For the family <span class="math inline">\((X, B_\varepsilon)_{0 \le \varepsilon \le 1}\)</span> where <span class="math inline">\(B_\varepsilon := \varepsilon B' + (1-\varepsilon) B\)</span>, take <span class="math inline">\(Y \to (X, B)\)</span> a log resolution. Then: <span class="math display">\[
+C_\varepsilon = f^*(K_X + B_\varepsilon) - K_Y = f^*(K_X + B_1) - K_Y - f^* B_1 + f^* B_\varepsilon = C_1 + f^*(B_\varepsilon - B_1) = C_1 + (1-\varepsilon) f^*(B - B') = C_1 + (1-\varepsilon)(C_0 - C_1).
+\]</span> Then <span class="math inline">\(C_\varepsilon &lt; 1\)</span> (KLT) if <span class="math inline">\(\varepsilon &gt; 0\)</span>, and <span class="math inline">\(C_\varepsilon \le 1\)</span> (LC) if <span class="math inline">\(\varepsilon = 0\)</span>)</em>.</li>
+</ol>
 </div>
 </div>
 <div id="exm-26-3-6" class="theorem kind-example">
@@ -707,7 +713,12 @@ Z @&gt;&gt;&gt; X
 (K_Y + C)|_W = f^*(K_X + B)|_W = f|_W^*((K_X + B)|_Z),
 \]</span> <span class="math display">\[
 (K_X + B)|_Z = f_{W*} f|_W^*((K_X + B)|_Z) = f|_W^*((K_Y + C)|_W) = f|_{W*}(K_W + (C - W)|_W) = K_Z + B_Z.
-\]</span> Define <span class="math inline">\(C_W := (C - W)|_W\)</span> and <span class="math inline">\(B_Z := (f|_W)_* C_W \le 1\)</span>. It suffices to show <span class="math inline">\((Z, B_Z)\)</span> is a DLT pair: 1. <span class="math inline">\(B_Z \ge 0\)</span>: By locally cutting <span class="math inline">\(X\)</span> by hyperplanes, we may assume without loss of generality that <span class="math inline">\(\dim X = 2\)</span>. Then we may take the minimal resolution <span class="math inline">\((Y_0, C_0) \xrightarrow{f_0} X\)</span>. <strong>Fact:</strong> <span class="math inline">\((Y, C)\)</span> factors as <span class="math inline">\((Y, C) \to (Y_0, C_0) \to X\)</span>. Then <span class="math inline">\((f|_W)_* C_W = (f_0|_W)_* C_{0W}\)</span>; but <span class="math inline">\(C \ge 0\)</span>, thus <span class="math inline">\(B_Z \ge 0\)</span>. 2. <span class="math inline">\(K_Z + B_Z = (K_X + B)|_Z\)</span> is <span class="math inline">\(\mathbb{Q}\)</span>-Cartier. <span class="math inline">\(f|_W\)</span> is a log resolution of <span class="math inline">\((Z, B_Z)\)</span>, and <span class="math inline">\(f|_W^*(K_Z + B_Z) = (K_Y + C)|_W = K_W + C_W\)</span>, i.e., <span class="math inline">\(f|_W: (W, C_W) \to (Z, B_Z)\)</span>. For every irreducible component of <span class="math inline">\(C_W\)</span> with coefficient <span class="math inline">\(1\)</span>, <span class="math inline">\(D\)</span> is contained in <span class="math inline">\((f_*^{-1}\lfloor B \rfloor - W) \cap W\)</span>. Then <span class="math inline">\(D \subseteq \operatorname{Exc}(f)\)</span> since <span class="math inline">\(\operatorname{Exc}(f) \cup f_*^{-1} \lfloor B \rfloor\)</span> is SNC, and <span class="math inline">\(\operatorname{Exc}(f|_W) \subseteq \operatorname{Exc}(f) \cap W\)</span>. Thus <span class="math inline">\(D \subseteq \operatorname{Exc}(f|_W)\)</span>, and <span class="math inline">\(D = f_W^{-1} f_W D \implies C_W - f_W^{-1} B_Z &lt; 1\)</span>. 3. If <span class="math inline">\((X, B)\)</span> is PLT near <span class="math inline">\(Z\)</span>, then <span class="math inline">\(f_*^{-1} Z\)</span> has no intersection with <span class="math inline">\(\lfloor C^+ \rfloor\)</span>. Since <span class="math inline">\((X, B)\)</span> is DLT <span class="math inline">\(\implies\)</span> exceptional part of <span class="math inline">\(C = 1\)</span>, then <span class="math inline">\(C - W &lt; 1\)</span> near <span class="math inline">\(W\)</span>. Hence <span class="math inline">\(C_W &lt; 1\)</span> and <span class="math inline">\(f|_W^*(K_Z + B) = K_W + C_W \implies (Z, B_Z)\)</span> is KLT.</p>
+\]</span> Define <span class="math inline">\(C_W := (C - W)|_W\)</span> and <span class="math inline">\(B_Z := (f|_W)_* C_W \le 1\)</span>. It suffices to show <span class="math inline">\((Z, B_Z)\)</span> is a DLT pair:</p>
+<ol type="1">
+<li><span class="math inline">\(B_Z \ge 0\)</span>: By locally cutting <span class="math inline">\(X\)</span> by hyperplanes, we may assume without loss of generality that <span class="math inline">\(\dim X = 2\)</span>. Then we may take the minimal resolution <span class="math inline">\((Y_0, C_0) \xrightarrow{f_0} X\)</span>. <strong>Fact:</strong> <span class="math inline">\((Y, C)\)</span> factors as <span class="math inline">\((Y, C) \to (Y_0, C_0) \to X\)</span>. Then <span class="math inline">\((f|_W)_* C_W = (f_0|_W)_* C_{0W}\)</span>; but <span class="math inline">\(C \ge 0\)</span>, thus <span class="math inline">\(B_Z \ge 0\)</span>.</li>
+<li><span class="math inline">\(K_Z + B_Z = (K_X + B)|_Z\)</span> is <span class="math inline">\(\mathbb{Q}\)</span>-Cartier. <span class="math inline">\(f|_W\)</span> is a log resolution of <span class="math inline">\((Z, B_Z)\)</span>, and <span class="math inline">\(f|_W^*(K_Z + B_Z) = (K_Y + C)|_W = K_W + C_W\)</span>, i.e., <span class="math inline">\(f|_W: (W, C_W) \to (Z, B_Z)\)</span>. For every irreducible component of <span class="math inline">\(C_W\)</span> with coefficient <span class="math inline">\(1\)</span>, <span class="math inline">\(D\)</span> is contained in <span class="math inline">\((f_*^{-1}\lfloor B \rfloor - W) \cap W\)</span>. Then <span class="math inline">\(D \subseteq \operatorname{Exc}(f)\)</span> since <span class="math inline">\(\operatorname{Exc}(f) \cup f_*^{-1} \lfloor B \rfloor\)</span> is SNC, and <span class="math inline">\(\operatorname{Exc}(f|_W) \subseteq \operatorname{Exc}(f) \cap W\)</span>. Thus <span class="math inline">\(D \subseteq \operatorname{Exc}(f|_W)\)</span>, and <span class="math inline">\(D = f_W^{-1} f_W D \implies C_W - f_W^{-1} B_Z &lt; 1\)</span>.</li>
+<li>If <span class="math inline">\((X, B)\)</span> is PLT near <span class="math inline">\(Z\)</span>, then <span class="math inline">\(f_*^{-1} Z\)</span> has no intersection with <span class="math inline">\(\lfloor C^+ \rfloor\)</span>. Since <span class="math inline">\((X, B)\)</span> is DLT <span class="math inline">\(\implies\)</span> exceptional part of <span class="math inline">\(C = 1\)</span>, then <span class="math inline">\(C - W &lt; 1\)</span> near <span class="math inline">\(W\)</span>. Hence <span class="math inline">\(C_W &lt; 1\)</span> and <span class="math inline">\(f|_W^*(K_Z + B) = K_W + C_W \implies (Z, B_Z)\)</span> is KLT.</li>
+</ol>
 </div>
 </div>
 <hr>
@@ -724,7 +735,13 @@ Z @&gt;&gt;&gt; X
 <div id="prp-26-3-14" class="theorem kind-proposition">
 <div class="theorem-header is-clickable"><span><strong>Proposition 26.3.14</strong> (Equivalent Definitions of DLT)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\((X, B)\)</span> be a pair. The following statements are equivalent: - <strong>(B)</strong> <span class="math inline">\((X, B)\)</span> is DLT. - <strong>(A)</strong> There exists an open set <span class="math inline">\(U \subseteq X\)</span> such that <span class="math inline">\((U, B|_U)\)</span> is SNC, and for all birational morphisms <span class="math inline">\((Y, C) \to (X, B)\)</span> isomorphic on <span class="math inline">\(U\)</span>, we have <span class="math inline">\(C|_{\operatorname{Exc}(f)} &lt; 1\)</span> (i.e.&nbsp;<span class="math inline">\((X \setminus U, B|_{X \setminus U})\)</span> is KLT). - <strong>(C)</strong> The generic points of all LC centers lie in <span class="math inline">\(U\)</span>. - <strong>(D)</strong> For every proper log resolution <span class="math inline">\((Y, C)/(X, B)\)</span>, we have <span class="math inline">\(C - f_*^{-1} B &lt; 1\)</span>.</p>
+<p>Let <span class="math inline">\((X, B)\)</span> be a pair. The following statements are equivalent:</p>
+<ul>
+<li><strong>(B)</strong> <span class="math inline">\((X, B)\)</span> is DLT.</li>
+<li><strong>(A)</strong> There exists an open set <span class="math inline">\(U \subseteq X\)</span> such that <span class="math inline">\((U, B|_U)\)</span> is SNC, and for all birational morphisms <span class="math inline">\((Y, C) \to (X, B)\)</span> isomorphic on <span class="math inline">\(U\)</span>, we have <span class="math inline">\(C|_{\operatorname{Exc}(f)} &lt; 1\)</span> (i.e.&nbsp;<span class="math inline">\((X \setminus U, B|_{X \setminus U})\)</span> is KLT).</li>
+<li><strong>(C)</strong> The generic points of all LC centers lie in <span class="math inline">\(U\)</span>.</li>
+<li><strong>(D)</strong> For every proper log resolution <span class="math inline">\((Y, C)/(X, B)\)</span>, we have <span class="math inline">\(C - f_*^{-1} B &lt; 1\)</span>.</li>
+</ul>
 <p>Further, one can take <span class="math inline">\(U = \operatorname{Reg}(X, B)\)</span> to be the largest such open set.</p>
 </div>
 </div>
@@ -780,13 +797,18 @@ R^p f_* g_* \mathcal{O}_Y(D' + K_Y + C') = R^p h_* \mathcal{O}_Y(D' + K_Y + C') 
 <div id="rem-26-3-16" class="proof remark theorem kind-remark">
 <div class="theorem-header"><span><strong>Remark 26.3.16</strong> (Topological Properties of Singularities)</span></div>
 <div class="theorem-body">
-<p>Fix prime Weil divisors <span class="math inline">\(D_1, \dots, D_n\)</span> on <span class="math inline">\(X\)</span>. - <strong>KLT is open:</strong> <span class="math display">\[
-  \big\{ \vec{a} \;\big|\; (X, \, a_1 D_1 + \dots + a_n D_n) \text{ is KLT} \big\} \quad \text{is open in } \mathbb{R}^n.
-  \]</span> - <strong>LC is closed:</strong> <span class="math display">\[
-  \big\{ \vec{b} \;\big|\; (X, \, b_1 D_1 + \dots + b_n D_n) \text{ is LC} \big\} \quad \text{is closed in } \mathbb{R}^n.
-  \]</span> - <strong><span class="math inline">\(\overline{\mathrm{KLT}}\)</span> is closed:</strong> If <span class="math inline">\(D\)</span> is <span class="math inline">\(\overline{\mathrm{KLT}}\)</span> with <span class="math inline">\(\operatorname{Supp} D \subseteq \bigcup D_i\)</span>, then: <span class="math display">\[
-  D \in \overline{\big\{ \vec{a} \;\big|\; a_1 D_1 + \dots + a_n D_n \text{ is KLT} \big\}}.
-  \]</span></p>
+<p>Fix prime Weil divisors <span class="math inline">\(D_1, \dots, D_n\)</span> on <span class="math inline">\(X\)</span>.</p>
+<ul>
+<li><strong>KLT is open:</strong> <span class="math display">\[
+\big\{ \vec{a} \;\big|\; (X, \, a_1 D_1 + \dots + a_n D_n) \text{ is KLT} \big\} \quad \text{is open in } \mathbb{R}^n.
+\]</span></li>
+<li><strong>LC is closed:</strong> <span class="math display">\[
+\big\{ \vec{b} \;\big|\; (X, \, b_1 D_1 + \dots + b_n D_n) \text{ is LC} \big\} \quad \text{is closed in } \mathbb{R}^n.
+\]</span></li>
+<li><strong><span class="math inline">\(\overline{\mathrm{KLT}}\)</span> is closed:</strong> If <span class="math inline">\(D\)</span> is <span class="math inline">\(\overline{\mathrm{KLT}}\)</span> with <span class="math inline">\(\operatorname{Supp} D \subseteq \bigcup D_i\)</span>, then: <span class="math display">\[
+D \in \overline{\big\{ \vec{a} \;\big|\; a_1 D_1 + \dots + a_n D_n \text{ is KLT} \big\}}.
+\]</span></li>
+</ul>
 </div>
 </div>
 

@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -455,7 +455,13 @@ window.Quarto = {
 
 
 <div id="note-course-setup">
-<p><strong>Course logistics &amp; fundamental goal.</strong> - <strong>Lecturer:</strong> Chen Jiang (Fall 2026, Birational Geometry) - <strong>Grading:</strong> HW: 40%, Final Exam: 60% - <strong>Base Field:</strong> <span class="math inline">\(\mathbb{C}\)</span> (or an algebraically closed field <span class="math inline">\(k = \bar{k}\)</span> with <span class="math inline">\(\operatorname{char} k = 0\)</span>). - <strong>Central Goal:</strong> Classify all algebraic varieties up to birational equivalence.</p>
+<p><strong>Course logistics &amp; fundamental goal.</strong></p>
+<ul>
+<li><strong>Lecturer:</strong> Chen Jiang (Fall 2026, Birational Geometry)</li>
+<li><strong>Grading:</strong> HW: 40%, Final Exam: 60%</li>
+<li><strong>Base Field:</strong> <span class="math inline">\(\mathbb{C}\)</span> (or an algebraically closed field <span class="math inline">\(k = \bar{k}\)</span> with <span class="math inline">\(\operatorname{char} k = 0\)</span>).</li>
+<li><strong>Central Goal:</strong> Classify all algebraic varieties up to birational equivalence.</li>
+</ul>
 </div>
 <hr>
 <div id="exm-surfaces" class="theorem kind-example">
@@ -498,7 +504,7 @@ flowchart TD
 </div>
 <hr>
 <div id="rem-higher-dimensions" class="proof remark theorem kind-remark">
-<div class="theorem-header"><span><strong>Remark 26.0.1</strong> (Generalization to Higher Dimensions (<span class="math inline">1970∼</span>))</span></div>
+<div class="theorem-header"><span><strong>Remark 26.0.1</strong> (Generalization to Higher Dimensions (<span class="math inline">\(1970\sim\)</span>))</span></div>
 <div class="theorem-body">
 <ol type="1">
 <li><strong>Generalize <span class="math inline">\((-1)\)</span>-curves:</strong> <span class="math inline">\(\leadsto\)</span> <strong>Extremal rays</strong> in the cone of curves (using convex geometry and Kleiman’s criterion).</li>
@@ -515,7 +521,11 @@ flowchart TD
 <li>General dimension <span class="math inline">\(n\)</span>: Still largely open, known only in special cases.</li>
 </ul></li>
 </ol>
-<p><strong>Complications in Higher Dimensions:</strong> - Contracting an extremal ray usually leads to <strong>singularities</strong> (terminal, canonical, klt). - Small contractions (contracting loci of codimension <span class="math inline">\(\ge 2\)</span>) do not yield projective varieties directly; one must perform birational surgeries called <strong>flips</strong>.</p>
+<p><strong>Complications in Higher Dimensions:</strong></p>
+<ul>
+<li>Contracting an extremal ray usually leads to <strong>singularities</strong> (terminal, canonical, klt).</li>
+<li>Small contractions (contracting loci of codimension <span class="math inline">\(\ge 2\)</span>) do not yield projective varieties directly; one must perform birational surgeries called <strong>flips</strong>.</li>
+</ul>
 </div>
 </div>
 <div class="cell" data-layout-align="center">
@@ -544,9 +554,13 @@ flowchart TD
 <p><strong>Ultimate Goal:</strong> For every smooth projective complex algebraic variety <span class="math inline">\(X\)</span>, the canonical ring: <span class="math display">\[
 R(X, K_X) := \bigoplus_{m=0}^\infty H^0(X, \mathcal{O}_X(m K_X))
 \]</span> is a finitely generated <span class="math inline">\(\mathbb{C}\)</span>-algebra.</p>
-<p>To establish this by induction on dimension, one must enlarge the category: 1. <strong>Log Version:</strong> Consider <strong>pairs</strong> <span class="math inline">\((X, B)\)</span>, where <span class="math inline">\(B = \sum b_i B_i \in Z^1_{\mathbb{R}}(X)\)</span> is an effective <span class="math inline">\(\mathbb{R}\)</span>-boundary divisor, and study <span class="math inline">\(K_X + B\)</span>. 2. <strong>Relative Version:</strong> Consider a projective morphism <span class="math inline">\(f: (X, B) \to S\)</span>, and study the relative log canonical algebra: <span class="math display">\[
-   R(X/S, K_X + B) := \bigoplus_{m=0}^\infty f_* \mathcal{O}_X(\lfloor m(K_X + B) \rfloor).
-   \]</span></p>
+<p>To establish this by induction on dimension, one must enlarge the category:</p>
+<ol type="1">
+<li><strong>Log Version:</strong> Consider <strong>pairs</strong> <span class="math inline">\((X, B)\)</span>, where <span class="math inline">\(B = \sum b_i B_i \in Z^1_{\mathbb{R}}(X)\)</span> is an effective <span class="math inline">\(\mathbb{R}\)</span>-boundary divisor, and study <span class="math inline">\(K_X + B\)</span>.</li>
+<li><strong>Relative Version:</strong> Consider a projective morphism <span class="math inline">\(f: (X, B) \to S\)</span>, and study the relative log canonical algebra: <span class="math display">\[
+R(X/S, K_X + B) := \bigoplus_{m=0}^\infty f_* \mathcal{O}_X(\lfloor m(K_X + B) \rfloor).
+\]</span></li>
+</ol>
 <p><strong>Fundamental Result (BCHM 2010):</strong> If <span class="math inline">\(f: (X, B) \to S\)</span> is a Kawamata log terminal (klt) pair with <span class="math inline">\(B \in Z^1_{\mathbb{Q}}(X)\)</span>, then <span class="math inline">\(R(X/S, K_X + B)\)</span> is a finitely generated graded <span class="math inline">\(\mathcal{O}_S\)</span>-algebra.</p>
 </div>
 </div>
@@ -555,9 +569,14 @@ R(X, K_X) := \bigoplus_{m=0}^\infty H^0(X, \mathcal{O}_X(m K_X))
 <div class="theorem-header is-clickable"><span><strong>Definition 26.0.3</strong> (Divisors and Associated Sheaves)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p><strong>Convention:</strong> A <em>variety</em> is an integral separated scheme of finite type over <span class="math inline">\(\mathbb{C}\)</span>. Unless explicitly stated otherwise, every variety is assumed to be <strong>normal</strong>.</p>
-<p>Let <span class="math inline">\(X\)</span> be a normal variety. 1. <span class="math inline">\(Z^1(X)\)</span> denotes the free abelian group generated by prime divisors (irreducible closed subvarieties of pure codimension <span class="math inline">\(1\)</span>). 2. For <span class="math inline">\(D \in Z^1(X)\)</span>, the sheaf <span class="math inline">\(\mathcal{O}_X(D) \subseteq \mathcal{K}\)</span> is defined on open subsets <span class="math inline">\(U \subseteq X\)</span> by: <span class="math display">\[
-   \mathcal{O}_X(D)(U) := \big\{ f \in K(X)^* \;\big|\; (\operatorname{div} f)|_U + D|_U \ge 0 \big\} \cup \{0\}.
-   \]</span> 3. <span class="math inline">\(\operatorname{PDiv}(X) := \{ \operatorname{div} f \mid f \in K(X)^* \}\)</span> is the subgroup of principal divisors.</p>
+<p>Let <span class="math inline">\(X\)</span> be a normal variety.</p>
+<ol type="1">
+<li><span class="math inline">\(Z^1(X)\)</span> denotes the free abelian group generated by prime divisors (irreducible closed subvarieties of pure codimension <span class="math inline">\(1\)</span>).</li>
+<li>For <span class="math inline">\(D \in Z^1(X)\)</span>, the sheaf <span class="math inline">\(\mathcal{O}_X(D) \subseteq \mathcal{K}\)</span> is defined on open subsets <span class="math inline">\(U \subseteq X\)</span> by: <span class="math display">\[
+\mathcal{O}_X(D)(U) := \big\{ f \in K(X)^* \;\big|\; (\operatorname{div} f)|_U + D|_U \ge 0 \big\} \cup \{0\}.
+\]</span></li>
+<li><span class="math inline">\(\operatorname{PDiv}(X) := \{ \operatorname{div} f \mid f \in K(X)^* \}\)</span> is the subgroup of principal divisors.</li>
+</ol>
 </div>
 </div>
 <div id="prp-reflexive-sheaf-weil" class="theorem kind-proposition">
@@ -590,7 +609,7 @@ R(X, K_X) := \bigoplus_{m=0}^\infty H^0(X, \mathcal{O}_X(m K_X))
 </div>
 <hr>
 <div id="def-q-r-divisors" class="theorem kind-definition">
-<div class="theorem-header is-clickable"><span><strong>Definition 26.0.5</strong> (<span class="math inline">ℚ</span>-Weil, <span class="math inline">ℝ</span>-Weil, and <span class="math inline">ℚ</span>-Factorial Varieties)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Definition 26.0.5</strong> (<span class="math inline">\(\mathbb{Q}\)</span>-Weil, <span class="math inline">\(\mathbb{R}\)</span>-Weil, and <span class="math inline">\(\mathbb{Q}\)</span>-Factorial Varieties)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <ol type="1">
 <li>A <strong><span class="math inline">\(\mathbb{Q}\)</span>-Weil divisor</strong> (resp. <strong><span class="math inline">\(\mathbb{R}\)</span>-Weil divisor</strong>) is an element of: <span class="math display">\[
@@ -644,7 +663,11 @@ D|_{f^{-1}(S_i)} \sim D'|_{f^{-1}(S_i)} \quad \forall i.
 <div id="rem-snc-vs-nc" class="proof remark theorem kind-remark">
 <div class="theorem-header"><span><strong>Remark 26.0.8</strong> (SNC is Strictly Stronger than NC)</span></div>
 <div class="theorem-body">
-<p>Consider <span class="math inline">\(X = \mathbb{A}^2\)</span> and <span class="math inline">\(B = V(y^2 - x^2(x+1)) \subseteq \mathbb{A}^2\)</span> (the nodal cubic curve). - Analytically near <span class="math inline">\((0, 0)\)</span>, <span class="math inline">\(B = V(u v)\)</span> with respect to local analytic coordinates <span class="math inline">\(u = y - x\sqrt{x+1}\)</span> and <span class="math inline">\(v = y + x\sqrt{x+1}\)</span>, so <span class="math inline">\(B\)</span> is <strong>NC</strong>. - However, <span class="math inline">\(B\)</span> is irreducible and has a singularity at the origin, so it is <strong>not SNC</strong>.</p>
+<p>Consider <span class="math inline">\(X = \mathbb{A}^2\)</span> and <span class="math inline">\(B = V(y^2 - x^2(x+1)) \subseteq \mathbb{A}^2\)</span> (the nodal cubic curve).</p>
+<ul>
+<li>Analytically near <span class="math inline">\((0, 0)\)</span>, <span class="math inline">\(B = V(u v)\)</span> with respect to local analytic coordinates <span class="math inline">\(u = y - x\sqrt{x+1}\)</span> and <span class="math inline">\(v = y + x\sqrt{x+1}\)</span>, so <span class="math inline">\(B\)</span> is <strong>NC</strong>.</li>
+<li>However, <span class="math inline">\(B\)</span> is irreducible and has a singularity at the origin, so it is <strong>not SNC</strong>.</li>
+</ul>
 </div>
 </div>
 <hr>

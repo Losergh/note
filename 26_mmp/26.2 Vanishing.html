@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -482,14 +482,19 @@ window.Quarto = {
 <div id="prp-26-2-2" class="theorem kind-proposition">
 <div class="theorem-header is-clickable"><span><strong>Proposition 26.2.2</strong> (Negativity Lemma)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\(f: X \to Y\)</span> be a projective birational morphism between normal algebraic varieties. Let <span class="math inline">\(D \in \operatorname{Div}_{\mathbb{R}}(X)\)</span> with <span class="math inline">\(\operatorname{Supp} D \subseteq \operatorname{Exc}(f)\)</span>. Then: 1. If <span class="math inline">\(D\)</span> is nonzero effective, there exists an irreducible component <span class="math inline">\(E \subseteq D\)</span> and a dense open subset <span class="math inline">\(U \subseteq E\)</span> such that for all <span class="math inline">\(x \in U\)</span>, there exists a curve <span class="math inline">\(C\)</span> contracted by <span class="math inline">\(f\)</span> through <span class="math inline">\(x\)</span> such that <span class="math inline">\(C \not\subseteq \operatorname{Supp}(D - E)\)</span> (i.e.&nbsp;<span class="math inline">\(x \in C \subseteq D\)</span>) and: <span class="math display">\[
-   (D \cdot C) &lt; 0.
-   \]</span> 2. If <span class="math inline">\(D\)</span> is <span class="math inline">\(f\)</span>-nef and <span class="math inline">\(D \ne 0\)</span>, then <span class="math inline">\(-D \ge 0\)</span>. Furthermore, <span class="math inline">\(\operatorname{Supp} D = f^{-1}(f(\operatorname{Supp} D))\)</span>. 3. If <span class="math inline">\(-D\)</span> is <span class="math inline">\(f\)</span>-ample, then <span class="math inline">\(\operatorname{Supp} D = \operatorname{Exc}(f)\)</span> (the case of strong resolution).</p>
+<p>Let <span class="math inline">\(f: X \to Y\)</span> be a projective birational morphism between normal algebraic varieties. Let <span class="math inline">\(D \in \operatorname{Div}_{\mathbb{R}}(X)\)</span> with <span class="math inline">\(\operatorname{Supp} D \subseteq \operatorname{Exc}(f)\)</span>. Then:</p>
+<ol type="1">
+<li>If <span class="math inline">\(D\)</span> is nonzero effective, there exists an irreducible component <span class="math inline">\(E \subseteq D\)</span> and a dense open subset <span class="math inline">\(U \subseteq E\)</span> such that for all <span class="math inline">\(x \in U\)</span>, there exists a curve <span class="math inline">\(C\)</span> contracted by <span class="math inline">\(f\)</span> through <span class="math inline">\(x\)</span> such that <span class="math inline">\(C \not\subseteq \operatorname{Supp}(D - E)\)</span> (i.e.&nbsp;<span class="math inline">\(x \in C \subseteq D\)</span>) and: <span class="math display">\[
+(D \cdot C) &lt; 0.
+\]</span></li>
+<li>If <span class="math inline">\(D\)</span> is <span class="math inline">\(f\)</span>-nef and <span class="math inline">\(D \ne 0\)</span>, then <span class="math inline">\(-D \ge 0\)</span>. Furthermore, <span class="math inline">\(\operatorname{Supp} D = f^{-1}(f(\operatorname{Supp} D))\)</span>.</li>
+<li>If <span class="math inline">\(-D\)</span> is <span class="math inline">\(f\)</span>-ample, then <span class="math inline">\(\operatorname{Supp} D = \operatorname{Exc}(f)\)</span> (the case of strong resolution).</li>
+</ol>
 </div>
 </div>
 <hr>
 <div id="lem-26-2-3" class="theorem kind-lemma">
-<div class="theorem-header is-clickable"><span><strong>Lemma 26.2.3</strong> (Strict Transform on <span class="math inline"><em>N</em><sup>1</sup></span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Lemma 26.2.3</strong> (Strict Transform on <span class="math inline">\(N^1\)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>Let <span class="math inline">\(\alpha: X \dashrightarrow X'\)</span> be a birational map between normal <span class="math inline">\(\mathbb{Q}\)</span>-factorial varieties projective over <span class="math inline">\(S\)</span>: <span class="math display">\[
 \begin{CD}
@@ -497,9 +502,14 @@ X @&gt;{\alpha}&gt;&gt; X' \\
 @V{f}VV @VV{f'}V \\
 S @= S
 \end{CD}
-\]</span> 1. <span class="math inline">\(\alpha\)</span> induces <span class="math inline">\(\alpha_*: N^1(X/S) \longrightarrow N^1(X'/S)\)</span>. 2. <span class="math inline">\(\alpha_*(\overline{\operatorname{Eff}}(X/S)) = \overline{\operatorname{Eff}}(X'/S)\)</span>. 3. If <span class="math inline">\(\alpha\)</span> is not an isomorphism, then: <span class="math display">\[
-   \alpha_*(\operatorname{Amp}(X/S)) \cap \operatorname{Amp}(X'/S) = \emptyset.
-   \]</span></p>
+\]</span></p>
+<ol type="1">
+<li><span class="math inline">\(\alpha\)</span> induces <span class="math inline">\(\alpha_*: N^1(X/S) \longrightarrow N^1(X'/S)\)</span>.</li>
+<li><span class="math inline">\(\alpha_*(\overline{\operatorname{Eff}}(X/S)) = \overline{\operatorname{Eff}}(X'/S)\)</span>.</li>
+<li>If <span class="math inline">\(\alpha\)</span> is not an isomorphism, then: <span class="math display">\[
+\alpha_*(\operatorname{Amp}(X/S)) \cap \operatorname{Amp}(X'/S) = \emptyset.
+\]</span></li>
+</ol>
 </div>
 </div>
 <div class="proof is-folded">
@@ -563,11 +573,19 @@ H^i(X, \mathcal{O}_X(K_X + B + A)) = 0 \quad \forall i &gt; 0.
 <div class="proof is-folded">
 <div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="proof-body">
-<p>Induction on <span class="math inline">\(\dim X\)</span>: - If <span class="math inline">\(\dim X = 0\)</span>, trivial. - If <span class="math inline">\(\dim X = n\)</span>, proceed by induction on <span class="math inline">\(k\)</span>: - <span class="math inline">\(k = 0\)</span>: trivial by Theorem 26.2.6. - If <span class="math inline">\(k &gt; 0\)</span>: since <span class="math inline">\(B_k\)</span> is smooth, consider: <span class="math display">\[
-    0 \longrightarrow \mathcal{O}_X(K_X + B - B_k + A) \longrightarrow \mathcal{O}_X(K_X + B + A) \longrightarrow \mathcal{O}_{B_k}(K_{B_k} + A) \longrightarrow 0.
-    \]</span> Then the induction hypothesis on dimension <span class="math inline">\(n-1\)</span> and on <span class="math inline">\(k-1\)</span> gives: <span class="math display">\[
-    H^i(X, \mathcal{O}_X(K_X + B - B_k + A)) \longrightarrow H^i(X, \mathcal{O}_X(K_X + B + A)) \longrightarrow H^i(B_k, \mathcal{O}_{B_k}(K_{B_k} + A)).
-    \]</span> Since the two outer groups are <span class="math inline">\(0\)</span>, <span class="math inline">\(H^i(X, \mathcal{O}_X(K_X + B + A)) = 0\)</span>.</p>
+<p>Induction on <span class="math inline">\(\dim X\)</span>:</p>
+<ul>
+<li>If <span class="math inline">\(\dim X = 0\)</span>, trivial.</li>
+<li>If <span class="math inline">\(\dim X = n\)</span>, proceed by induction on <span class="math inline">\(k\)</span>:
+<ul>
+<li><span class="math inline">\(k = 0\)</span>: trivial by Theorem 26.2.6.</li>
+<li>If <span class="math inline">\(k &gt; 0\)</span>: since <span class="math inline">\(B_k\)</span> is smooth, consider: <span class="math display">\[
+0 \longrightarrow \mathcal{O}_X(K_X + B - B_k + A) \longrightarrow \mathcal{O}_X(K_X + B + A) \longrightarrow \mathcal{O}_{B_k}(K_{B_k} + A) \longrightarrow 0.
+\]</span> Then the induction hypothesis on dimension <span class="math inline">\(n-1\)</span> and on <span class="math inline">\(k-1\)</span> gives: <span class="math display">\[
+H^i(X, \mathcal{O}_X(K_X + B - B_k + A)) \longrightarrow H^i(X, \mathcal{O}_X(K_X + B + A)) \longrightarrow H^i(B_k, \mathcal{O}_{B_k}(K_{B_k} + A)).
+\]</span> Since the two outer groups are <span class="math inline">\(0\)</span>, <span class="math inline">\(H^i(X, \mathcal{O}_X(K_X + B + A)) = 0\)</span>.</li>
+</ul></li>
+</ul>
 </div>
 </div>
 <div id="lem-26-2-8" class="theorem kind-lemma">
@@ -698,7 +716,11 @@ g^*(K_X + \lceil D \rceil) = g^*(K_X + B + D) = K_Y + C + g^* D \le K_Y + \lceil
 <div id="lem-26-2-14" class="theorem kind-lemma">
 <div class="theorem-header is-clickable"><span><strong>Lemma 26.2.14</strong></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\(Y \to X\)</span> be a projective birational morphism between algebraic varieties, and let <span class="math inline">\(B, C\)</span> be <span class="math inline">\(\mathbb{R}\)</span>-divisors on <span class="math inline">\(X, Y\)</span> with <span class="math inline">\(\operatorname{Supp} B, \operatorname{Supp} C\)</span> SNC, satisfying <span class="math inline">\(g^*(K_X + B) = K_Y + C\)</span>. Then: 1. <span class="math inline">\(B &lt; 1 \iff C &lt; 1\)</span>. 2. <span class="math inline">\(B \le 1 \iff C \le 1\)</span>, in which case if the components of <span class="math inline">\(B\)</span> with coefficient <span class="math inline">\(1\)</span> are disjoint, then <span class="math inline">\(C - g_*^{-1} B &lt; 1\)</span>.</p>
+<p>Let <span class="math inline">\(Y \to X\)</span> be a projective birational morphism between algebraic varieties, and let <span class="math inline">\(B, C\)</span> be <span class="math inline">\(\mathbb{R}\)</span>-divisors on <span class="math inline">\(X, Y\)</span> with <span class="math inline">\(\operatorname{Supp} B, \operatorname{Supp} C\)</span> SNC, satisfying <span class="math inline">\(g^*(K_X + B) = K_Y + C\)</span>. Then:</p>
+<ol type="1">
+<li><span class="math inline">\(B &lt; 1 \iff C &lt; 1\)</span>.</li>
+<li><span class="math inline">\(B \le 1 \iff C \le 1\)</span>, in which case if the components of <span class="math inline">\(B\)</span> with coefficient <span class="math inline">\(1\)</span> are disjoint, then <span class="math inline">\(C - g_*^{-1} B &lt; 1\)</span>.</li>
+</ol>
 </div>
 </div>
 

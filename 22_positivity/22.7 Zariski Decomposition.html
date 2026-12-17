@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -675,7 +675,7 @@ q_V: N^1(X)_{\mathbb{R}} \longrightarrow \mathbb{R}, \quad q_V(\xi) := (\xi^d \c
 </div>
 </div>
 <div id="exm-blowups-p2" class="theorem kind-example">
-<div class="theorem-header is-clickable"><span><strong>Example 22.7.13</strong> (Extremal Rays on Blowups of <span class="math inline">ℙ<sup>2</sup></span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Example 22.7.13</strong> (Extremal Rays on Blowups of <span class="math inline">\(\mathbb{P}^2\)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>Let <span class="math inline">\(X = \operatorname{Bl}_{P_1, \dots, P_n}(\mathbb{P}^2)\)</span> be the blow-up of <span class="math inline">\(\mathbb{P}^2\)</span> at <span class="math inline">\(n\)</span> points in general position. Let <span class="math inline">\(\ell\)</span> be the pullback of the line class and <span class="math inline">\(e_1, \dots, e_n\)</span> the exceptional divisors, so <span class="math inline">\(-K_X = 3\ell - \sum_{i=1}^n e_i\)</span>.</p>
 <ul>
@@ -694,7 +694,11 @@ q_V: N^1(X)_{\mathbb{R}} \longrightarrow \mathbb{R}, \quad q_V(\xi) := (\xi^d \c
 <p>Let <span class="math inline">\(T\)</span> be a smooth curve. There exists a family of smooth projective surfaces <span class="math inline">\(X \to T\)</span> and a line bundle <span class="math inline">\(L\)</span> on <span class="math inline">\(X\)</span> such that: <span class="math display">\[
 \kappa(X_t, L_t) = -\infty \quad \text{for general } t \in T, \qquad \text{while} \qquad \kappa(X_0, L_0) = 2 \quad (\text{big})
 \]</span> at a special closed point <span class="math inline">\(0 \in T\)</span>.</p>
-<p><em>Construction:</em> Let <span class="math inline">\(S \subseteq \mathbb{P}^2\)</span> be a set of 9 distinct points, and consider <span class="math inline">\(X_S = \operatorname{Bl}_S(\mathbb{P}^2)\)</span> with divisor <span class="math inline">\(D_S = 2 H_S - E_S\)</span>. - If the 9 points lie on a smooth cubic <span class="math inline">\(B\)</span>, the strict transform <span class="math inline">\(C = 3H - E\)</span> satisfies <span class="math inline">\((D_S \cdot C) = -3 &lt; 0\)</span>. Slicing by multiples of <span class="math inline">\(C\)</span> reveals that <span class="math inline">\(H^0(X_S, \mathcal{O}_{X_S}(m D_S)) = 0\)</span> for all <span class="math inline">\(m \ge 1\)</span>. Hence <span class="math inline">\(\kappa(X_S, D_S) = -\infty\)</span> for general configurations <span class="math inline">\(S\)</span>. - If the 9 points become collinear, <span class="math inline">\(D_S - H_S\)</span> becomes effective, which implies <span class="math inline">\(D_S\)</span> is big, so <span class="math inline">\(\kappa = 2\)</span>.</p>
+<p><em>Construction:</em> Let <span class="math inline">\(S \subseteq \mathbb{P}^2\)</span> be a set of 9 distinct points, and consider <span class="math inline">\(X_S = \operatorname{Bl}_S(\mathbb{P}^2)\)</span> with divisor <span class="math inline">\(D_S = 2 H_S - E_S\)</span>.</p>
+<ul>
+<li>If the 9 points lie on a smooth cubic <span class="math inline">\(B\)</span>, the strict transform <span class="math inline">\(C = 3H - E\)</span> satisfies <span class="math inline">\((D_S \cdot C) = -3 &lt; 0\)</span>. Slicing by multiples of <span class="math inline">\(C\)</span> reveals that <span class="math inline">\(H^0(X_S, \mathcal{O}_{X_S}(m D_S)) = 0\)</span> for all <span class="math inline">\(m \ge 1\)</span>. Hence <span class="math inline">\(\kappa(X_S, D_S) = -\infty\)</span> for general configurations <span class="math inline">\(S\)</span>.</li>
+<li>If the 9 points become collinear, <span class="math inline">\(D_S - H_S\)</span> becomes effective, which implies <span class="math inline">\(D_S\)</span> is big, so <span class="math inline">\(\kappa = 2\)</span>.</li>
+</ul>
 </div>
 </div>
 

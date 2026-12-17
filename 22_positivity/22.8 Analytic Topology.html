@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -640,16 +640,18 @@ H^i(X, D; \mathbb{Z}) = 0 \quad \text{for all } i \le n - 1.
 </ol>
 </div>
 </div>
-<div id="lem-lefschetz-duality" class="theorem kind-lemma">
-<div class="theorem-header is-clickable"><span><strong>Lemma 22.8.8</strong> (Lefschetz Duality)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-<div class="theorem-body">
+<div class="proof is-folded">
+<div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="proof-body">
 <p>Because <span class="math inline">\(\operatorname{Supp}(D) = \operatorname{Supp}(mD)\)</span>, we may replace <span class="math inline">\(D\)</span> by a large multiple <span class="math inline">\(m D\)</span> and assume without loss of generality that <span class="math inline">\(D\)</span> is very ample, cut out by a hyperplane section <span class="math inline">\(H\)</span>. The complement: <span class="math display">\[
 X \setminus D = X \setminus (X \cap H)
 \]</span> is an affine variety of complex dimension <span class="math inline">\(n\)</span>. By the Andreotti-Frankel Theorem (<a href="#thm-andreotti-frankel" class="theorem-ref">Theorem 22.8.4</a>) or Artin-Grothendieck vanishing (<a href="#thm-artin-grothendieck" class="theorem-ref">Theorem 22.8.6</a>): <span class="math display">\[
 H_i(X \setminus D, \mathbb{Z}) = 0 \quad \text{for all } i &gt; n.
 \]</span></p>
-<div id="lem-lefschetz-duality" class="theorem lemma">
-<p><span class="theorem-title"><strong>Lemma 1 (Lefschetz Duality)</strong></span> Consider the long exact sequence of compactly supported cohomology and relative cohomology: <span class="math display">\[
+<div id="lem-lefschetz-duality" class="theorem kind-lemma">
+<div class="theorem-header is-clickable"><span><strong>Lemma 22.8.8</strong> (Lefschetz Duality)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-body">
+<p>Consider the long exact sequence of compactly supported cohomology and relative cohomology: <span class="math display">\[
 \begin{CD}
 H_c^k(X \setminus D) @&gt;&gt;&gt; H^k(X) @&gt;&gt;&gt; H^k(D) @&gt;&gt;&gt; H_c^{k+1}(X \setminus D) \\
 @V{\cong}VV @| @| \\
@@ -661,15 +663,20 @@ H_i(X \setminus D, \mathbb{Z}) = 0 \iff H_c^{2n - i}(X \setminus D, \mathbb{Z}) 
 H^k(X, D; \mathbb{Z}) = 0 \quad \text{for all } 0 \le k \le n - 1.
 \]</span></p>
 </div>
+</div>
 <p>Now examine the long exact sequence of the pair <span class="math inline">\((X, D)\)</span>: <span class="math display">\[
 H^{i-1}(D, \mathbb{Z}) \longrightarrow H^i(X, D; \mathbb{Z}) \longrightarrow H^i(X, \mathbb{Z}) \longrightarrow H^i(D, \mathbb{Z}) \longrightarrow H^{i+1}(X, D; \mathbb{Z}).
-\]</span> - For <span class="math inline">\(i \le n - 2\)</span>, both <span class="math inline">\(H^i(X, D; \mathbb{Z}) = 0\)</span> and <span class="math inline">\(H^{i+1}(X, D; \mathbb{Z}) = 0\)</span>, so <span class="math inline">\(H^i(X, \mathbb{Z}) \xrightarrow{\sim} H^i(D, \mathbb{Z})\)</span> is an isomorphism. - For <span class="math inline">\(i = n - 1\)</span>, <span class="math inline">\(H^{n-1}(X, D; \mathbb{Z}) = 0\)</span>, so <span class="math inline">\(H^{n-1}(X, \mathbb{Z}) \hookrightarrow H^{n-1}(D, \mathbb{Z})\)</span> is injective.</p>
+\]</span></p>
+<ul>
+<li>For <span class="math inline">\(i \le n - 2\)</span>, both <span class="math inline">\(H^i(X, D; \mathbb{Z}) = 0\)</span> and <span class="math inline">\(H^{i+1}(X, D; \mathbb{Z}) = 0\)</span>, so <span class="math inline">\(H^i(X, \mathbb{Z}) \xrightarrow{\sim} H^i(D, \mathbb{Z})\)</span> is an isomorphism.</li>
+<li>For <span class="math inline">\(i = n - 1\)</span>, <span class="math inline">\(H^{n-1}(X, D; \mathbb{Z}) = 0\)</span>, so <span class="math inline">\(H^{n-1}(X, \mathbb{Z}) \hookrightarrow H^{n-1}(D, \mathbb{Z})\)</span> is injective.</li>
+</ul>
 </div>
 </div>
 <hr>
-<div class="proof is-folded">
-<div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-<div class="proof-body">
+<div id="cor-connectedness-picard-ample" class="theorem kind-corollary">
+<div class="theorem-header is-clickable"><span><strong>Corollary 22.8.9</strong> (Connectedness and Picard Group of Ample Divisors)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-body">
 <p>Let <span class="math inline">\(X\)</span> be a smooth projective variety over <span class="math inline">\(\mathbb{C}\)</span>.</p>
 <ol type="1">
 <li>If <span class="math inline">\(\dim X \ge 2\)</span> and <span class="math inline">\(D \subseteq X\)</span> is an effective ample divisor, then <span class="math inline">\(D\)</span> is connected in both the classical (analytic) and Zariski topologies.</li>
@@ -679,9 +686,9 @@ H^{i-1}(D, \mathbb{Z}) \longrightarrow H^i(X, D; \mathbb{Z}) \longrightarrow H^i
 </ol>
 </div>
 </div>
-<div id="cor-connectedness-picard-ample" class="theorem kind-corollary">
-<div class="theorem-header is-clickable"><span><strong>Corollary 22.8.9</strong> (Connectedness and Picard Group of Ample Divisors)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-<div class="theorem-body">
+<div class="proof is-folded">
+<div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="proof-body">
 <p><em>Proof of (1):</em> Since <span class="math inline">\(n = \dim X \ge 2\)</span>, we have <span class="math inline">\(n - 2 \ge 0\)</span>. By <a href="#thm-lefschetz-hyperplane" class="theorem-ref">Theorem 22.8.7</a>: <span class="math display">\[
 H^0(X, \mathbb{Z}) \xrightarrow{\;\sim\;} H^0(D, \mathbb{Z}) \cong \mathbb{Z}.
 \]</span> Therefore, <span class="math inline">\(D\)</span> is connected in the classical analytic topology. By Serre’s GAGA, <span class="math inline">\(H^0(D, \mathcal{O}_D) \cong H^0(D^{\mathrm{an}}, \mathcal{O}_{D^{\mathrm{an}}})\)</span> has no nontrivial idempotents, which proves <span class="math inline">\(D\)</span> is also connected in the Zariski topology.</p>
@@ -695,16 +702,20 @@ H^1(D, \mathbb{Z}) @&gt;&gt;&gt; H^1(D, \mathcal{O}_D) @&gt;&gt;&gt; H^1(D, \mat
 H^i(X, \mathcal{O}_X(-D)) \longrightarrow H^i(X, \mathcal{O}_X) \longrightarrow H^i(D, \mathcal{O}_D) \longrightarrow H^{i+1}(X, \mathcal{O}_X(-D)).
 \]</span> By Kodaira vanishing and Serre duality, <span class="math inline">\(H^j(X, \mathcal{O}_X(-D)) \cong H^{n-j}(X, K_X + D)^\vee = 0\)</span> for all <span class="math inline">\(j &lt; n\)</span>. Since <span class="math inline">\(n \ge 3\)</span>, this vanishing holds for <span class="math inline">\(j = 1, 2\)</span>, which implies: <span class="math display">\[
 H^i(X, \mathcal{O}_X) \xrightarrow{\;\sim\;} H^i(D, \mathcal{O}_D) \quad \text{for } i \le n - 2.
-\]</span> Since <span class="math inline">\(n \ge 3\)</span>, this is an isomorphism for <span class="math inline">\(i = 1\)</span> (and for <span class="math inline">\(i = 2\)</span> when <span class="math inline">\(n \ge 4\)</span>; when <span class="math inline">\(n = 3\)</span>, it is injective). Furthermore, by <a href="#thm-lefschetz-hyperplane" class="theorem-ref">Theorem 22.8.7</a>: - <span class="math inline">\(H^1(X, \mathbb{Z}) \xrightarrow{\sim} H^1(D, \mathbb{Z})\)</span> is an isomorphism (as <span class="math inline">\(1 \le n - 2\)</span>); - <span class="math inline">\(H^2(X, \mathbb{Z}) \to H^2(D, \mathbb{Z})\)</span> is an isomorphism for <span class="math inline">\(n \ge 4\)</span>, and injective for <span class="math inline">\(n = 3\)</span>.</p>
+\]</span> Since <span class="math inline">\(n \ge 3\)</span>, this is an isomorphism for <span class="math inline">\(i = 1\)</span> (and for <span class="math inline">\(i = 2\)</span> when <span class="math inline">\(n \ge 4\)</span>; when <span class="math inline">\(n = 3\)</span>, it is injective). Furthermore, by <a href="#thm-lefschetz-hyperplane" class="theorem-ref">Theorem 22.8.7</a>:</p>
+<ul>
+<li><span class="math inline">\(H^1(X, \mathbb{Z}) \xrightarrow{\sim} H^1(D, \mathbb{Z})\)</span> is an isomorphism (as <span class="math inline">\(1 \le n - 2\)</span>);</li>
+<li><span class="math inline">\(H^2(X, \mathbb{Z}) \to H^2(D, \mathbb{Z})\)</span> is an isomorphism for <span class="math inline">\(n \ge 4\)</span>, and injective for <span class="math inline">\(n = 3\)</span>.</li>
+</ul>
 <p>By the Five Lemma, the restriction map on Picard groups: <span class="math display">\[
 \operatorname{Pic}(X) \cong H^1(X, \mathcal{O}_X^*) \xrightarrow{\;\sim\;} H^1(D, \mathcal{O}_D^*) \cong \operatorname{Pic}(D)
 \]</span> is an isomorphism.</p>
 </div>
 </div>
 <hr>
-<div class="proof is-folded">
-<div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-<div class="proof-body">
+<div id="cor-hodge-restriction-ufd" class="theorem kind-corollary">
+<div class="theorem-header is-clickable"><span><strong>Corollary 22.8.10</strong></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-body">
 <ol type="1">
 <li>Let <span class="math inline">\(X\)</span> be a smooth projective variety of dimension <span class="math inline">\(n\)</span>, and let <span class="math inline">\(D \subseteq X\)</span> be a nonsingular ample effective divisor. The restriction map on Hodge cohomology: <span class="math display">\[
 \operatorname{res}: H^p(X, \Omega_X^q) \longrightarrow H^p(D, \Omega_D^q)
@@ -715,9 +726,9 @@ R = \mathbb{C}[x_0, \dots, x_n] / (F)
 </ol>
 </div>
 </div>
-<div id="cor-hodge-restriction-ufd" class="theorem kind-corollary">
-<div class="theorem-header is-clickable"><span><strong>Corollary 22.8.10</strong></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-<div class="theorem-body">
+<div class="proof is-folded">
+<div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="proof-body">
 <p><em>Proof of (2):</em> An integral domain <span class="math inline">\(R\)</span> is a UFD if and only if <span class="math inline">\(R\)</span> is normal and its divisor class group vanishes: <span class="math inline">\(\operatorname{Cl}(R) = 0\)</span>.</p>
 <ul>
 <li><strong>Normality:</strong> Because <span class="math inline">\(D = V(F)\)</span> is smooth in <span class="math inline">\(\mathbb{P}^n\)</span>, normal ci is projectively normal. Then the affine cone i.e.&nbsp;<span class="math inline">\(R\)</span> is normal.</li>
@@ -740,17 +751,17 @@ R = \mathbb{C}[x_0, \dots, x_n] / (F)
 </div>
 </div>
 <hr>
-<div class="proof is-folded">
-<div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-<div class="proof-body">
+<div id="thm-barth" class="theorem kind-theorem">
+<div class="theorem-header is-clickable"><span><strong>Theorem 22.8.11</strong> (Barth’s Theorem)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-body">
 <p>Let <span class="math inline">\(X \subseteq \mathbb{P}^r\)</span> be a nonsingular complex subvariety of dimension <span class="math inline">\(n\)</span> and codimension <span class="math inline">\(e = r - n\)</span>. Then the restriction homomorphism: <span class="math display">\[
 j^*: H^i(\mathbb{P}^r, \mathbb{C}) \longrightarrow H^i(X, \mathbb{C})
 \]</span> is an <strong>isomorphism</strong> for all <span class="math inline">\(i \le n - e = 2n - r\)</span>.</p>
 </div>
 </div>
-<div id="thm-barth" class="theorem kind-theorem">
-<div class="theorem-header is-clickable"><span><strong>Theorem 22.8.11</strong> (Barth’s Theorem)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-<div class="theorem-body">
+<div class="proof is-folded">
+<div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="proof-body">
 <p>Let <span class="math inline">\(j: X \hookrightarrow \mathbb{P}^r\)</span> denote the inclusion. Let <span class="math inline">\(\zeta = c_1(\mathcal{O}_{\mathbb{P}^r}(1)) \in H^2(\mathbb{P}^r, \mathbb{C})\)</span> be the hyperplane class, so that: <span class="math display">\[
 H^*(\mathbb{P}^r, \mathbb{C}) \cong \mathbb{C}[\zeta] / (\zeta^{r+1}), \quad \deg \zeta = 2.
 \]</span> Let <span class="math inline">\(d = (X \cdot H^e)\)</span> be the degree of <span class="math inline">\(X\)</span>.</p>
@@ -759,13 +770,18 @@ a = \int_{\mathbb{P}^r} \eta_X \cup \zeta^n = \eta_X(\zeta^n) = \int_X j^* \zeta
 \]</span> Thus <span class="math inline">\(\eta_X = d \cdot \zeta^e\)</span>.</p>
 <p><strong>Step 2: The Gysin homomorphism.</strong> The Gysin pushforward map <span class="math inline">\(j_*: H^i(X, \mathbb{C}) \to H^{i+2e}(\mathbb{P}^r, \mathbb{C})\)</span> is defined via Poincaré duality: <span class="math display">\[
 j_*: H^i(X) \xrightarrow{\;\mathrm{PD}\;} H_{2n-i}(X) \xrightarrow{\;j_*\;} H_{2n-i}(\mathbb{P}^r) \xrightarrow{\;\mathrm{PD}\;} H^{i+2e}(\mathbb{P}^r).
-\]</span> The pushforward and pullback satisfy the following two relations: 1. For any <span class="math inline">\(x \in H^i(\mathbb{P}^r, \mathbb{C})\)</span>, the projection formula gives: <span class="math display">\[
-   j_*(j^*(x)) = x \cup \eta_X = d \cdot (x \cup \zeta^e).
-   \]</span> Hence the composition: <span class="math display">\[
-   H^i(\mathbb{P}^r, \mathbb{C}) \xrightarrow{\;j^* \;} H^i(X, \mathbb{C}) \xrightarrow{\;j_*\;} H^{i+2e}(\mathbb{P}^r, \mathbb{C})
-   \]</span> is multiplication by <span class="math inline">\(d \zeta^e\)</span>. Because <span class="math inline">\(H^*(\mathbb{P}^r, \mathbb{C})\)</span> is generated by <span class="math inline">\(\zeta\)</span>, multiplication by <span class="math inline">\(\zeta^e\)</span> is an isomorphism <span class="math inline">\(H^i(\mathbb{P}^r, \mathbb{C}) \xrightarrow{\sim} H^{i+2e}(\mathbb{P}^r, \mathbb{C})\)</span> for all <span class="math inline">\(i \le 2(r - e) = 2n\)</span>. In particular, for <span class="math inline">\(i \le n - e\)</span>, the composition <span class="math inline">\(j_* \circ j^*\)</span> is an isomorphism. This implies: - <span class="math inline">\(j_*\)</span> is <strong>surjective</strong>; - <span class="math inline">\(j^*\)</span> is <strong>injective</strong>.</p>
-<ol start="2" type="1">
-<li>For any <span class="math inline">\(y \in H^i(X, \mathbb{C})\)</span>, the pullback of the pushforward satisfies: <span class="math display">\[
+\]</span> The pushforward and pullback satisfy the following two relations:</p>
+<ol type="1">
+<li><p>For any <span class="math inline">\(x \in H^i(\mathbb{P}^r, \mathbb{C})\)</span>, the projection formula gives: <span class="math display">\[
+j_*(j^*(x)) = x \cup \eta_X = d \cdot (x \cup \zeta^e).
+\]</span> Hence the composition: <span class="math display">\[
+H^i(\mathbb{P}^r, \mathbb{C}) \xrightarrow{\;j^* \;} H^i(X, \mathbb{C}) \xrightarrow{\;j_*\;} H^{i+2e}(\mathbb{P}^r, \mathbb{C})
+\]</span> is multiplication by <span class="math inline">\(d \zeta^e\)</span>. Because <span class="math inline">\(H^*(\mathbb{P}^r, \mathbb{C})\)</span> is generated by <span class="math inline">\(\zeta\)</span>, multiplication by <span class="math inline">\(\zeta^e\)</span> is an isomorphism <span class="math inline">\(H^i(\mathbb{P}^r, \mathbb{C}) \xrightarrow{\sim} H^{i+2e}(\mathbb{P}^r, \mathbb{C})\)</span> for all <span class="math inline">\(i \le 2(r - e) = 2n\)</span>. In particular, for <span class="math inline">\(i \le n - e\)</span>, the composition <span class="math inline">\(j_* \circ j^*\)</span> is an isomorphism. This implies:</p>
+<ul>
+<li><span class="math inline">\(j_*\)</span> is <strong>surjective</strong>;</li>
+<li><span class="math inline">\(j^*\)</span> is <strong>injective</strong>.</li>
+</ul></li>
+<li><p>For any <span class="math inline">\(y \in H^i(X, \mathbb{C})\)</span>, the pullback of the pushforward satisfies: <span class="math display">\[
 j^*(j_*(y)) = y \cup j^*(\eta_X) = d \cdot \big(y \cup (j^* \zeta)^e\big).
 \]</span> Consider the commutative diagram: <span class="math display">\[
 \begin{CD}
@@ -777,24 +793,24 @@ H^{i+2e}(\mathbb{P}^r) @&gt;&gt;{j^*}&gt; H^{i+2e}(X)
 L^k: H^{n-k}(X, \mathbb{C}) \xrightarrow{\;\sim\;} H^{n+k}(X, \mathbb{C}).
 \]</span> For <span class="math inline">\(i \le n - e\)</span>, writing <span class="math inline">\(k = n - i \ge e\)</span>, the map <span class="math inline">\(L^k = L^{k-e} \circ L^e\)</span> is an isomorphism, which forces the factor: <span class="math display">\[
 L^e: H^i(X, \mathbb{C}) \longrightarrow H^{i+2e}(X, \mathbb{C})
-\]</span> to be <strong>injective</strong>. Therefore, <span class="math inline">\(j^* \circ j_* = d \cdot L^e\)</span> is injective, which implies that <span class="math inline">\(j_*\)</span> is <strong>injective</strong>.</li>
+\]</span> to be <strong>injective</strong>. Therefore, <span class="math inline">\(j^* \circ j_* = d \cdot L^e\)</span> is injective, which implies that <span class="math inline">\(j_*\)</span> is <strong>injective</strong>.</p></li>
 </ol>
 <p><strong>Step 3: Conclusion.</strong> From (1), <span class="math inline">\(j_*\)</span> is surjective; from (2), <span class="math inline">\(j_*\)</span> is injective. Hence <span class="math inline">\(j_*\)</span> is an isomorphism. Because <span class="math inline">\(j_* \circ j^*\)</span> is an isomorphism, the restriction map: <span class="math display">\[
 j^*: H^i(\mathbb{P}^r, \mathbb{C}) \xrightarrow{\;\sim\;} H^i(X, \mathbb{C})
 \]</span> is an isomorphism for all <span class="math inline">\(i \le n - e\)</span>.</p>
 </div>
 </div>
-<div class="proof is-folded">
-<div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-<div class="proof-body">
+<div id="cor-barth-picard" class="theorem kind-corollary">
+<div class="theorem-header is-clickable"><span><strong>Corollary 22.8.12</strong> (Picard Group of Subvarieties of Small Codimension)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-body">
 <p>Let <span class="math inline">\(X \subseteq \mathbb{P}^r\)</span> be a smooth subvariety of dimension <span class="math inline">\(n\)</span>. If <span class="math inline">\(2n - r \ge 2\)</span>, then the restriction map induces an isomorphism: <span class="math display">\[
 \operatorname{Pic}(\mathbb{P}^r) \xrightarrow{\;\sim\;} \operatorname{Pic}(X) \cong \mathbb{Z}.
 \]</span></p>
 </div>
 </div>
-<div id="cor-barth-picard" class="theorem kind-corollary">
-<div class="theorem-header is-clickable"><span><strong>Corollary 22.8.12</strong> (Picard Group of Subvarieties of Small Codimension)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-<div class="theorem-body">
+<div class="proof is-folded">
+<div class="proof-header"><span><em>Proof.</em></span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="proof-body">
 <p>By Barth’s Theorem on <span class="math inline">\(\mathbb{Z}\)</span> (Deep Fact), <span class="math inline">\(2n - r = n - e \ge 2\)</span> implies that: <span class="math display">\[
 H^i(\mathbb{P}^r, \mathbb{Z}) \xrightarrow{\;\sim\;} H^i(X, \mathbb{Z}) \quad \text{for } i = 1, 2.
 \]</span> In particular, <span class="math inline">\(H^1(X, \mathbb{Z}) = 0\)</span> and <span class="math inline">\(H^2(X, \mathbb{Z}) \cong \mathbb{Z} \cdot c_1(\mathcal{O}_X(1))\)</span>. By Hodge decomposition, <span class="math inline">\(H^1(X, \mathcal{O}_X) = 0\)</span>. From the exponential sheaf sequence: <span class="math display">\[

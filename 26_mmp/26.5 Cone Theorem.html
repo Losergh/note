@@ -50,9 +50,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -543,7 +543,11 @@ D \sim_{\mathbb{Q}} h^* E \quad (\text{numerical triviality } \implies \mathbb{Q
 <p>It therefore suffices to prove (1) and (4):</p>
 <p>Fix <span class="math inline">\(L \in N^1(X)_{\mathbb{Q}}\)</span> supporting <span class="math inline">\(F\)</span>. Taking <span class="math inline">\(m L\)</span> for <span class="math inline">\(m \gg 0\)</span>, we may assume <span class="math inline">\(L \in N^1(X)_{\mathbb{Z}}\)</span>. Then <span class="math inline">\(F = \overline{\operatorname{NE}}(X/S)_{L=0}\)</span>, and <span class="math inline">\(L \ge 0\)</span> on <span class="math inline">\(\overline{\operatorname{NE}}(X/S) \implies L\)</span> is nef. We want to apply the BPF theorem to <span class="math inline">\(L\)</span>. It suffices to show that <span class="math inline">\(m L - (K_X + B)\)</span> is ample. Since <span class="math inline">\(K_X + B &lt; 0\)</span> on <span class="math inline">\(F \setminus \{0\}\)</span>, take the unit sphere <span class="math inline">\(S_1 \subseteq N_1(X/S)\)</span>, and set <span class="math inline">\(S' := S_1 \cap \overline{\operatorname{NE}}(X/S)\)</span>. Define: <span class="math display">\[
 P := \{ x \in S' \mid (K_X + B) \cdot x \ge 0 \}.
-\]</span> Then <span class="math inline">\(P\)</span> is closed and compact, and <span class="math inline">\(P \cap F = \emptyset\)</span>. Thus <span class="math inline">\(\delta := \min_P L &gt; 0\)</span>. Take <span class="math inline">\(m \gg 0\)</span> such that <span class="math inline">\(m \delta &gt; \max_{S'} (K_X + B)\)</span>. For any <span class="math inline">\(x \in S'\)</span>: - If <span class="math inline">\(x \notin P\)</span>, <span class="math inline">\((m L - K_X - B) \cdot x \ge m L \cdot x \ge 0\)</span>; - If <span class="math inline">\(x \in P\)</span>, <span class="math inline">\((m L - K_X - B) \cdot x \ge m \delta - \max_{S'} (K_X + B) &gt; 0\)</span>.</p>
+\]</span> Then <span class="math inline">\(P\)</span> is closed and compact, and <span class="math inline">\(P \cap F = \emptyset\)</span>. Thus <span class="math inline">\(\delta := \min_P L &gt; 0\)</span>. Take <span class="math inline">\(m \gg 0\)</span> such that <span class="math inline">\(m \delta &gt; \max_{S'} (K_X + B)\)</span>. For any <span class="math inline">\(x \in S'\)</span>:</p>
+<ul>
+<li>If <span class="math inline">\(x \notin P\)</span>, <span class="math inline">\((m L - K_X - B) \cdot x \ge m L \cdot x \ge 0\)</span>;</li>
+<li>If <span class="math inline">\(x \in P\)</span>, <span class="math inline">\((m L - K_X - B) \cdot x \ge m \delta - \max_{S'} (K_X + B) &gt; 0\)</span>.</li>
+</ul>
 <p>Hence <span class="math inline">\(m L - K_X - B &gt; 0\)</span> on <span class="math inline">\(\overline{\operatorname{NE}}(X/S) \setminus \{0\} \implies m L - K_X - B\)</span> is ample. By the BPF Theorem (<a href="26.4 BPF Theorem.html#thm-bpf" class="theorem-ref">Theorem 26.4.0</a>), there exists a contraction <span class="math inline">\(h: X \to Y\)</span> over <span class="math inline">\(S\)</span> and an ample divisor <span class="math inline">\(H\)</span> on <span class="math inline">\(Y/S\)</span> such that <span class="math inline">\(L = h^* H\)</span>. Consider the sequence: <span class="math display">\[
 0 \longrightarrow N_1(X/Y) \longrightarrow N_1(X/S) \xrightarrow{h_*} N_1(Y/S) \longrightarrow 0.
 \]</span> Then for any <span class="math inline">\(\alpha \in \overline{\operatorname{NE}}(X/S)\)</span>, <span class="math display">\[
@@ -603,7 +607,12 @@ r_H := \max \big\{ t \in \mathbb{R} \;\big|\; H + t(K_X + B) \text{ is } f\text{
 \widetilde{H} + t(K_X + B) = H' + k L_H + t(K_X + B) = H' + t(K_X + B) + k L_H
 \]</span> is nef but not ample. Thus: <span class="math display">\[
 \widetilde{H} + r'(K_X + B) = L_{H'} + k L_H =: L_{\widetilde{H}}.
-\]</span> Notice that: - <span class="math inline">\(L_H = 0\)</span> on <span class="math inline">\(F_H\)</span>, and <span class="math inline">\(L_H &gt; 0\)</span> on <span class="math inline">\(\overline{\operatorname{NE}}(X/S) \setminus F_H\)</span>; - <span class="math inline">\(L_{H'} = 0\)</span> on <span class="math inline">\(F_{H'} \subseteq F_H\)</span>, and <span class="math inline">\(L_{H'} &gt; 0\)</span> on <span class="math inline">\(F_H \setminus F_{H'}\)</span>; - <span class="math inline">\(L_{\widetilde{H}} = 0\)</span> on <span class="math inline">\(F_{H'} \implies L_{\widetilde{H}}\)</span> is not ample.</p>
+\]</span> Notice that:</p>
+<ul>
+<li><span class="math inline">\(L_H = 0\)</span> on <span class="math inline">\(F_H\)</span>, and <span class="math inline">\(L_H &gt; 0\)</span> on <span class="math inline">\(\overline{\operatorname{NE}}(X/S) \setminus F_H\)</span>;</li>
+<li><span class="math inline">\(L_{H'} = 0\)</span> on <span class="math inline">\(F_{H'} \subseteq F_H\)</span>, and <span class="math inline">\(L_{H'} &gt; 0\)</span> on <span class="math inline">\(F_H \setminus F_{H'}\)</span>;</li>
+<li><span class="math inline">\(L_{\widetilde{H}} = 0\)</span> on <span class="math inline">\(F_{H'} \implies L_{\widetilde{H}}\)</span> is not ample.</li>
+</ul>
 <p>Thus <span class="math inline">\(h_H\)</span> contracts more curves than <span class="math inline">\(h_{H'}\)</span>. Let <span class="math inline">\(A_k := A_{H'} + k g^* A_H\)</span>, then: <span class="math display">\[
 L_{\widetilde{H}} = L_{H'} + k L_H = h_{H'}^* A_{H'} + k h_H^* A_H = h_{H'}^* A_k.
 \]</span> Taking <span class="math inline">\(k \gg 0\)</span> such that <span class="math inline">\(A_k\)</span> is <span class="math inline">\(S\)</span>-ample, we have that <span class="math inline">\(L_{\widetilde{H}}\)</span> is <span class="math inline">\(S\)</span>-nef. Then <span class="math inline">\(F_{\widetilde{H}} = F_{H'}\)</span>, so <span class="math inline">\(F_H\)</span> decomposes into smaller faces: <span class="math display">\[
@@ -719,7 +728,7 @@ D \in \ker\big(N^1(X/S) \to N^1(X/Y_i)\big) = \operatorname{Im}\big(N^1(Y_i/S) \
 </div>
 <hr>
 <div id="cor-bpf-r-div" class="theorem kind-corollary">
-<div class="theorem-header is-clickable"><span><strong>Corollary 26.5.7</strong> (BPF for <span class="math inline">ℝ</span>-Divisors)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Corollary 26.5.7</strong> (BPF for <span class="math inline">\(\mathbb{R}\)</span>-Divisors)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>Let <span class="math inline">\((X, B)\)</span> be a KLT pair and <span class="math inline">\(f: X \to S\)</span> a projective morphism. Let <span class="math inline">\(D\)</span> be an <span class="math inline">\(\mathbb{R}\)</span>-Cartier divisor on <span class="math inline">\(X\)</span>. Assume:</p>
 <ol type="1">

@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -634,7 +634,11 @@ g_* Z := \begin{cases} [k(Z) : k(g(Z))] \, g(Z), &amp; \text{if } \dim g(Z) = \d
 <div id="prp-pullback-numerical" class="theorem kind-proposition">
 <div class="theorem-header is-clickable"><span><strong>Proposition 26.1.11</strong> (Pullback of Numerical Classes)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\(f: X \to S\)</span> and <span class="math inline">\(g: Y \to X\)</span> be proper morphisms. 1. If <span class="math inline">\(L \equiv_S 0\)</span>, then <span class="math inline">\(g^* L \equiv_S 0\)</span>, inducing <span class="math inline">\(g^*: N^1(X/S)_{\mathbb{R}} \to N^1(Y/S)_{\mathbb{R}}\)</span>. 2. If <span class="math inline">\(g\)</span> is surjective, then <span class="math inline">\(g^* L \equiv_S 0 \implies L \equiv_S 0\)</span>, so <span class="math inline">\(g^*\)</span> is <strong>injective</strong>.</p>
+<p>Let <span class="math inline">\(f: X \to S\)</span> and <span class="math inline">\(g: Y \to X\)</span> be proper morphisms.</p>
+<ol type="1">
+<li>If <span class="math inline">\(L \equiv_S 0\)</span>, then <span class="math inline">\(g^* L \equiv_S 0\)</span>, inducing <span class="math inline">\(g^*: N^1(X/S)_{\mathbb{R}} \to N^1(Y/S)_{\mathbb{R}}\)</span>.</li>
+<li>If <span class="math inline">\(g\)</span> is surjective, then <span class="math inline">\(g^* L \equiv_S 0 \implies L \equiv_S 0\)</span>, so <span class="math inline">\(g^*\)</span> is <strong>injective</strong>.</li>
+</ol>
 </div>
 </div>
 <hr>
@@ -643,15 +647,15 @@ g_* Z := \begin{cases} [k(Z) : k(g(Z))] \, g(Z), &amp; \text{if } \dim g(Z) = \d
 <div class="theorem-body">
 <p>Let <span class="math inline">\(f: X \to S\)</span> be a projective morphism.</p>
 <ol type="1">
-<li><strong>Relative Ampleness:</strong> A line bundle <span class="math inline">\(\mathcal{L}\)</span> on <span class="math inline">\(X\)</span> is <strong><span class="math inline">\(f\)</span>-ample</strong> (relatively ample) if there exists an open cover <span class="math inline">\(S = \bigcup U_i\)</span>, integers <span class="math inline">\(m, N &gt; 0\)</span>, and immersions <span class="math inline">\(g_i: f^{-1}(U_i) \hookrightarrow \mathbb{P}_{U_i}^N\)</span> over <span class="math inline">\(U_i\)</span> such that <span class="math inline">\(\mathcal{L}^{\otimes m}|_{f^{-1}(U_i)} \cong g_i^* \mathcal{O}_{\mathbb{P}^N}(1)\)</span>.</li>
-<li><strong>Relative Nefness:</strong> <span class="math inline">\(D \in \operatorname{Div}_{\mathbb{R}}(X)\)</span> is <strong><span class="math inline">\(f\)</span>-nef</strong> if <span class="math inline">\((D \cdot C) \ge 0\)</span> for every relative curve <span class="math inline">\(C \subseteq X\)</span>.
+<li><p><strong>Relative Ampleness:</strong> A line bundle <span class="math inline">\(\mathcal{L}\)</span> on <span class="math inline">\(X\)</span> is <strong><span class="math inline">\(f\)</span>-ample</strong> (relatively ample) if there exists an open cover <span class="math inline">\(S = \bigcup U_i\)</span>, integers <span class="math inline">\(m, N &gt; 0\)</span>, and immersions <span class="math inline">\(g_i: f^{-1}(U_i) \hookrightarrow \mathbb{P}_{U_i}^N\)</span> over <span class="math inline">\(U_i\)</span> such that <span class="math inline">\(\mathcal{L}^{\otimes m}|_{f^{-1}(U_i)} \cong g_i^* \mathcal{O}_{\mathbb{P}^N}(1)\)</span>.</p></li>
+<li><p><strong>Relative Nefness:</strong> <span class="math inline">\(D \in \operatorname{Div}_{\mathbb{R}}(X)\)</span> is <strong><span class="math inline">\(f\)</span>-nef</strong> if <span class="math inline">\((D \cdot C) \ge 0\)</span> for every relative curve <span class="math inline">\(C \subseteq X\)</span>.</p>
 <ul>
 <li><span class="math inline">\(\operatorname{Nef}(X/S) \subseteq N^1(X/S)_{\mathbb{R}}\)</span> is the closed convex cone of nef classes.</li>
 <li><span class="math inline">\(\operatorname{Amp}(X/S) := \operatorname{Nef}(X/S)^\circ\)</span> is the open cone of ample classes, and <span class="math inline">\(\overline{\operatorname{Amp}(X/S)} = \operatorname{Nef}(X/S)\)</span>.</li>
 </ul></li>
-<li><strong>Mori Cone of Curves:</strong> <span class="math inline">\(\overline{\operatorname{NE}}(X/S) \subseteq N_1(X/S)_{\mathbb{R}}\)</span> is the closed cone generated by classes of effective relative curves. By Kleiman’s criterion, the nef cone and Mori cone are <strong>dual cones</strong>: <span class="math display">\[
+<li><p><strong>Mori Cone of Curves:</strong> <span class="math inline">\(\overline{\operatorname{NE}}(X/S) \subseteq N_1(X/S)_{\mathbb{R}}\)</span> is the closed cone generated by classes of effective relative curves. By Kleiman’s criterion, the nef cone and Mori cone are <strong>dual cones</strong>: <span class="math display">\[
 \operatorname{Nef}(X/S) = \big(\overline{\operatorname{NE}}(X/S)\big)^\vee.
-\]</span></li>
+\]</span></p></li>
 </ol>
 </div>
 </div>
@@ -664,7 +668,12 @@ g_* Z := \begin{cases} [k(Z) : k(g(Z))] \, g(Z), &amp; \text{if } \dim g(Z) = \d
 <div id="prp-pullback-cones" class="theorem kind-proposition">
 <div class="theorem-header is-clickable"><span><strong>Proposition 26.1.14</strong> (Pullback of Cones under Morphisms)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\(f: X \to S\)</span> and <span class="math inline">\(g: Y \to X\)</span> be projective morphisms, and <span class="math inline">\(L \in \operatorname{Pic}(X)\)</span>. 1. If <span class="math inline">\(L\)</span> is <span class="math inline">\(f\)</span>-nef, then <span class="math inline">\(g^* L\)</span> is <span class="math inline">\((f \circ g)\)</span>-nef. 2. If <span class="math inline">\(g\)</span> is surjective, then <span class="math inline">\(g^* \operatorname{Nef}(X/S) = \operatorname{Nef}(Y/S) \cap g^* N^1(X/S)_{\mathbb{R}}\)</span>. 3. If <span class="math inline">\(g\)</span> is surjective and <strong>finite</strong>, then <span class="math inline">\(g^* \operatorname{Amp}(X/S) = \operatorname{Amp}(Y/S) \cap g^* N^1(X/S)_{\mathbb{R}}\)</span>. <em>(If <span class="math inline">\(g\)</span> is not finite, <span class="math inline">\(g^* \operatorname{Amp}(X/S) \not\subseteq \operatorname{Amp}(Y/S)\)</span> because <span class="math inline">\(g\)</span> contracts curves, so <span class="math inline">\(g^* L\)</span> vanishes on them).</em></p>
+<p>Let <span class="math inline">\(f: X \to S\)</span> and <span class="math inline">\(g: Y \to X\)</span> be projective morphisms, and <span class="math inline">\(L \in \operatorname{Pic}(X)\)</span>.</p>
+<ol type="1">
+<li>If <span class="math inline">\(L\)</span> is <span class="math inline">\(f\)</span>-nef, then <span class="math inline">\(g^* L\)</span> is <span class="math inline">\((f \circ g)\)</span>-nef.</li>
+<li>If <span class="math inline">\(g\)</span> is surjective, then <span class="math inline">\(g^* \operatorname{Nef}(X/S) = \operatorname{Nef}(Y/S) \cap g^* N^1(X/S)_{\mathbb{R}}\)</span>.</li>
+<li>If <span class="math inline">\(g\)</span> is surjective and <strong>finite</strong>, then <span class="math inline">\(g^* \operatorname{Amp}(X/S) = \operatorname{Amp}(Y/S) \cap g^* N^1(X/S)_{\mathbb{R}}\)</span>. <em>(If <span class="math inline">\(g\)</span> is not finite, <span class="math inline">\(g^* \operatorname{Amp}(X/S) \not\subseteq \operatorname{Amp}(Y/S)\)</span> because <span class="math inline">\(g\)</span> contracts curves, so <span class="math inline">\(g^* L\)</span> vanishes on them).</em></li>
+</ol>
 </div>
 </div>
 <hr>

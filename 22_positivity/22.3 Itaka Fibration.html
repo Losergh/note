@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -710,9 +710,13 @@ H^0(X_\infty, M_{pq}) \hookrightarrow H^0(X_\infty, u_\infty^* L^{\otimes k}).
 <p>For all <span class="math inline">\(k \gg 0\)</span>, the rational map <span class="math inline">\(\phi_k \circ u_\infty\)</span> is defined along <span class="math inline">\(F\)</span> and contracts <span class="math inline">\(F\)</span> to a single point <span class="math inline">\(\phi_k(u_\infty(F)) = \{p_k\} \subseteq Y_k\)</span>. Thus the image of the restriction map: <span class="math display">\[
 \rho_k: H^0(X_\infty, L_\infty^{\otimes k}) \longrightarrow H^0(F, L_\infty^{\otimes k}|_F)
 \]</span> has dimension <span class="math inline">\(\le 1\)</span> for all <span class="math inline">\(k \ge 1\)</span>.</p>
-<p><em>Claim:</em> Fix a very ample line bundle <span class="math inline">\(B\)</span> on <span class="math inline">\(Y_\infty\)</span>. 1. There exists <span class="math inline">\(m_0 &gt; 0\)</span> such that <span class="math inline">\(H^0(X_\infty, L_\infty^{\otimes m_0} \otimes \phi_\infty^* B^\vee) \neq 0\)</span>. 2. For any fixed <span class="math inline">\(k\)</span> and all <span class="math inline">\(r \gg 0\)</span>, the restriction: <span class="math display">\[
-   \beta_{k, r}: H^0(X_\infty, L_\infty^{\otimes k} \otimes \phi_\infty^* B^{\otimes r}) \longrightarrow H^0(F, L_\infty^{\otimes k} \otimes \phi_\infty^* B^{\otimes r}|_F) \cong H^0(F, L_\infty^{\otimes k}|_F)
-   \]</span> is surjective.</p>
+<p><em>Claim:</em> Fix a very ample line bundle <span class="math inline">\(B\)</span> on <span class="math inline">\(Y_\infty\)</span>.</p>
+<ol type="1">
+<li>There exists <span class="math inline">\(m_0 &gt; 0\)</span> such that <span class="math inline">\(H^0(X_\infty, L_\infty^{\otimes m_0} \otimes \phi_\infty^* B^\vee) \neq 0\)</span>.</li>
+<li>For any fixed <span class="math inline">\(k\)</span> and all <span class="math inline">\(r \gg 0\)</span>, the restriction: <span class="math display">\[
+\beta_{k, r}: H^0(X_\infty, L_\infty^{\otimes k} \otimes \phi_\infty^* B^{\otimes r}) \longrightarrow H^0(F, L_\infty^{\otimes k} \otimes \phi_\infty^* B^{\otimes r}|_F) \cong H^0(F, L_\infty^{\otimes k}|_F)
+\]</span> is surjective.</li>
+</ol>
 <p><em>Proof of Claim:</em> For (1), by the proof of <a href="#thm-iitaka-fibration" class="theorem-ref">Theorem 22.3.11</a>, there exists an ample line bundle <span class="math inline">\(A\)</span> on <span class="math inline">\(Y_\infty\)</span> such that <span class="math inline">\(\phi_\infty^* A \subseteq L_\infty^{\otimes m_0}\)</span>. Because <span class="math inline">\(A\)</span> is ample, <span class="math inline">\(A^{\otimes m_0} \otimes B^\vee\)</span> has a non-zero section for <span class="math inline">\(m_0 \gg 0\)</span>, yielding a non-zero section <span class="math inline">\(s \in H^0(X_\infty, L_\infty^{\otimes m_0} \otimes \phi_\infty^* B^\vee)\)</span>. For a very general fiber <span class="math inline">\(F\)</span>, <span class="math inline">\(s|_F \neq 0\)</span>.</p>
 <p>For (2), by generic flatness, <span class="math inline">\(X_\infty \to Y_\infty\)</span> is flat over a neighborhood of the generic point. By Grauert’s Semicontinuity Theorem, <span class="math inline">\((\phi_\infty)_* L_\infty^{\otimes k}\)</span> is locally free near <span class="math inline">\(y\)</span>, and the fiber cohomology satisfies: <span class="math display">\[
 H^0(F, L_\infty^{\otimes k}|_F) \cong (\phi_\infty)_* L_\infty^{\otimes k} \otimes k(y).

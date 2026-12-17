@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -497,7 +497,7 @@ window.Quarto = {
 </div>
 </div>
 <div id="def-cone-effective-curves" class="theorem kind-definition">
-<div class="theorem-header is-clickable"><span><strong>Definition 22.2.1</strong> (The Cone of Effective Curves <span class="math inline">NE (<em>X</em>)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+<div class="theorem-header is-clickable"><span><strong>Definition 22.2.1</strong> (The Cone of Effective Curves <span class="math inline">\(\operatorname{NE}(X)\)</span>)</span><svg class="fold-chevron" width="13" height="13" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
 <div class="theorem-body">
 <p>Let <span class="math inline">\(X\)</span> be a complete variety.</p>
 <ol type="1">
@@ -672,11 +672,15 @@ h^i(X, \mathcal{F} \otimes_{\mathcal{O}_X} \mathcal{O}_X(mD)) = O(m^{n-i}) \quad
 \]</span> which integrates to <span class="math inline">\(h^i(X, \mathcal{O}_X(mD)) = O(m^{n-i})\)</span> for all <span class="math inline">\(i \ge 2\)</span>.</p>
 <p>For <span class="math inline">\(i = 1\)</span>: by Asymptotic Riemann-Roch I (<a href="22.0 Preliminaries.html#thm-asymptotic-rr-1" class="theorem-ref">Theorem 22.0.14</a>), <span class="math display">\[
 \chi(X, \mathcal{O}_X(mD)) = h^0(X, \mathcal{O}_X(mD)) - h^1(X, \mathcal{O}_X(mD)) + O(m^{n-2}) = \frac{(D^n)}{n!} m^n + O(m^{n-1}).
-\]</span> - If <span class="math inline">\(h^0(X, \mathcal{O}_X(mD)) = 0\)</span> for all <span class="math inline">\(m \gg 0\)</span>, then <span class="math inline">\(-h^1(X, \mathcal{O}_X(mD)) = \frac{(D^n)}{n!} m^n + O(m^{n-1}) \le 0\)</span>. Since <span class="math inline">\(D\)</span> is nef, Kleiman’s Theorem forces <span class="math inline">\((D^n) \ge 0\)</span>, whence <span class="math inline">\((D^n) = 0\)</span>, giving <span class="math inline">\(h^1(X, \mathcal{O}_X(mD)) = O(m^{n-1})\)</span>. - If <span class="math inline">\(h^0(X, \mathcal{O}_X(m_0 D)) &gt; 0\)</span> for some <span class="math inline">\(m_0 &gt; 0\)</span>, choose an effective section <span class="math inline">\(E \in |m_0 D|\)</span> and consider: <span class="math display">\[
-  0 \longrightarrow \mathcal{O}_X((m - m_0)D) \longrightarrow \mathcal{O}_X(mD) \longrightarrow \mathcal{O}_E(mD) \longrightarrow 0.
-  \]</span> Applying the induction hypothesis to the subvariety <span class="math inline">\(E\)</span> of dimension <span class="math inline">\(n - 1\)</span>: <span class="math display">\[
-  h^1(X, \mathcal{O}_X(mD)) - h^1(X, \mathcal{O}_X((m - m_0)D)) \le h^1(E, \mathcal{O}_E(mD)) = O(m^{n-2}).
-  \]</span> Summing telescopically over <span class="math inline">\(m\)</span> proves <span class="math inline">\(h^1(X, \mathcal{O}_X(mD)) = O(m^{n-1})\)</span>.</p>
+\]</span></p>
+<ul>
+<li>If <span class="math inline">\(h^0(X, \mathcal{O}_X(mD)) = 0\)</span> for all <span class="math inline">\(m \gg 0\)</span>, then <span class="math inline">\(-h^1(X, \mathcal{O}_X(mD)) = \frac{(D^n)}{n!} m^n + O(m^{n-1}) \le 0\)</span>. Since <span class="math inline">\(D\)</span> is nef, Kleiman’s Theorem forces <span class="math inline">\((D^n) \ge 0\)</span>, whence <span class="math inline">\((D^n) = 0\)</span>, giving <span class="math inline">\(h^1(X, \mathcal{O}_X(mD)) = O(m^{n-1})\)</span>.</li>
+<li>If <span class="math inline">\(h^0(X, \mathcal{O}_X(m_0 D)) &gt; 0\)</span> for some <span class="math inline">\(m_0 &gt; 0\)</span>, choose an effective section <span class="math inline">\(E \in |m_0 D|\)</span> and consider: <span class="math display">\[
+0 \longrightarrow \mathcal{O}_X((m - m_0)D) \longrightarrow \mathcal{O}_X(mD) \longrightarrow \mathcal{O}_E(mD) \longrightarrow 0.
+\]</span> Applying the induction hypothesis to the subvariety <span class="math inline">\(E\)</span> of dimension <span class="math inline">\(n - 1\)</span>: <span class="math display">\[
+h^1(X, \mathcal{O}_X(mD)) - h^1(X, \mathcal{O}_X((m - m_0)D)) \le h^1(E, \mathcal{O}_E(mD)) = O(m^{n-2}).
+\]</span> Summing telescopically over <span class="math inline">\(m\)</span> proves <span class="math inline">\(h^1(X, \mathcal{O}_X(mD)) = O(m^{n-1})\)</span>.</li>
+</ul>
 </div>
 </div>
 <div id="prp-asymptotic-rr-3" class="theorem kind-proposition">

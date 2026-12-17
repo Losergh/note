@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-895f67681c0cd4f6a14be07d94dbd3b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-e0a7d3b64abdd04fc5fb60bada89a1fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-1f641bb0a487f8b45bc4cf07a93b9794.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-383ca8063319c6b8ae2b62818da976f6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -488,7 +488,11 @@ H^0\big(Y, \mathcal{O}_Y(m\phi^* D + \lceil -B_Y \rceil)\big) \twoheadrightarrow
 \text{LHS} &amp;= (m - t m_3')\phi^* D + t M_1 + t M_2 - K_Y \\
 &amp;= \underbrace{(m - t m_3' - m_1)\phi^* D}_{\text{nef}} + \underbrace{t M_1}_{\text{free}} + \underbrace{t M_2 - \phi^* E + C + \varepsilon C'}_{Z + B_Y} + \underbrace{\phi^*(m_1 D + E) - K_Y - C - \varepsilon C'}_{\text{ample}}.
 \end{aligned}
-\]</span> We require: 1. There exists a unique component of <span class="math inline">\(t M_2 - \phi^* E + C + \varepsilon C'\)</span> with coefficient <span class="math inline">\(1\)</span> (which will be our prime divisor <span class="math inline">\(Z\)</span>); 2. <span class="math inline">\((m - t m_3' - m_1)\phi^* D + t M_1\)</span> is free.</p>
+\]</span> We require:</p>
+<ol type="1">
+<li>There exists a unique component of <span class="math inline">\(t M_2 - \phi^* E + C + \varepsilon C'\)</span> with coefficient <span class="math inline">\(1\)</span> (which will be our prime divisor <span class="math inline">\(Z\)</span>);</li>
+<li><span class="math inline">\((m - t m_3' - m_1)\phi^* D + t M_1\)</span> is free.</li>
+</ol>
 <p>Then we set: <span class="math display">\[
 A_Y := (m - t m_3' - m_1)\phi^* D + t M_1 + \big(\phi^*(m_1 D + E) - K_Y - C - \varepsilon C'\big),
 \]</span> and <span class="math inline">\(Z + B_Y = t M_2 - \phi^* E + C + \varepsilon C'\)</span>, so that <span class="math inline">\(m\phi^* D - B_Y - Z - K_Y = A_Y\)</span> is ample.</p>
@@ -518,7 +522,12 @@ H^0(Y, \mathcal{O}_Y(m\phi^* D)) @&gt;&gt;&gt; H^0(Z, \mathcal{O}_Z(m\phi^* D|_Z
 B_Z := (-\lfloor F \rfloor + F)|_Z,
 \]</span> then <span class="math inline">\(0 \le B_Z &lt; 1\)</span>, <span class="math inline">\(B_Z\)</span> is SNC, and <span class="math inline">\((Z, B_Z)\)</span> is a klt pair. Set <span class="math inline">\(E_Z := \lceil -F \rceil|_Z \ge 0\)</span>. Note that: <span class="math display">\[
 H^0(Z, \mathcal{O}_Z(m\phi^* D|_Z)) \longhookrightarrow H^0(Z, \mathcal{O}_Z(m\phi^* D|_Z + \lceil -F \rceil|_Z)).
-\]</span> The triple <span class="math inline">\((\phi^* D|_Z, E_Z)\)</span> on <span class="math inline">\((Z, B_Z)\)</span> satisfies conditions (1), (2), and (3): 1. <span class="math inline">\(\phi^* D|_Z\)</span> is nef; 2. There exists <span class="math inline">\(m_1 &gt; 0\)</span> such that <span class="math inline">\(m_1 \phi^* D|_Z + E_Z - (K_Z + B_Z)\)</span> is nef and big; 3. <span class="math inline">\(E_Z\)</span> is effective, and for <span class="math inline">\(m \ge m_2\)</span>, the sections stabilize.</p>
+\]</span> The triple <span class="math inline">\((\phi^* D|_Z, E_Z)\)</span> on <span class="math inline">\((Z, B_Z)\)</span> satisfies conditions (1), (2), and (3):</p>
+<ol type="1">
+<li><span class="math inline">\(\phi^* D|_Z\)</span> is nef;</li>
+<li>There exists <span class="math inline">\(m_1 &gt; 0\)</span> such that <span class="math inline">\(m_1 \phi^* D|_Z + E_Z - (K_Z + B_Z)\)</span> is nef and big;</li>
+<li><span class="math inline">\(E_Z\)</span> is effective, and for <span class="math inline">\(m \ge m_2\)</span>, the sections stabilize.</li>
+</ol>
 <p>By induction on dimension, <span class="math inline">\(\mathcal{O}_Z(\phi^* D|_Z)\)</span> is semiample. For <span class="math inline">\(m \gg 0\)</span>, there exists a section <span class="math inline">\(s \in H^0(Z, \mathcal{O}_Z(m\phi^* D|_Z))\)</span> such that <span class="math inline">\(V(s) \subsetneq Z\)</span>. By the surjection from Step 3, lift <span class="math inline">\(s\)</span> to a section <span class="math inline">\(\tilde{s} \in H^0(Y, \mathcal{O}_Y(m\phi^* D))\)</span>; then <span class="math inline">\(Z \not\subseteq V(\tilde{s})\)</span>. Since <span class="math inline">\(Z \subseteq M_2\)</span>, this implies <span class="math inline">\(Z \not\subseteq \operatorname{Bs}|\phi^* m D|\)</span>. Thus, there exists <span class="math inline">\(m \gg 0\)</span> such that: <span class="math display">\[
 \operatorname{Bs}|\phi^*(m m_3' D)| \subsetneq \operatorname{Bs}|\phi^* m_3' D| \quad (\dim \operatorname{Bs} \downarrow).
 \]</span> By Noetherian induction on the base locus, there exists <span class="math inline">\(m \gg 0\)</span> such that: <span class="math display">\[
@@ -599,7 +608,13 @@ H^0(Y, \mathcal{O}_Y(m'\phi^* D - \lfloor F \rfloor)) \twoheadrightarrow H^0(Z, 
 <p>Suppose <span class="math inline">\(f: (X, B) \to S\)</span> and <span class="math inline">\(D, E\)</span> satisfy conditions (1), (2), and (3) in <a href="#thm-bpf" class="theorem-ref">Theorem 26.4.0</a>. Then there exists a unique normal variety <span class="math inline">\(Z \to S\)</span> projective over <span class="math inline">\(S\)</span> and a surjective projective morphism: <span class="math display">\[
 h: X \longrightarrow Z \quad \text{with } h_* \mathcal{O}_X = \mathcal{O}_Z \text{ and } h^* H \sim_{\mathbb{Q}} D,
 \]</span> where <span class="math inline">\(H\)</span> is an <span class="math inline">\(S\)</span>-ample divisor on <span class="math inline">\(Z\)</span>, and <span class="math inline">\(Z \cong \operatorname{Proj}_S \bigoplus_{m \ge 0} f_* \mathcal{O}_X(mD)\)</span>.</p>
-<p>Moreover: 1. <strong>Theorem 26.4.0 <span class="math inline">\(\iff\)</span> Corollary 26.4.3.</strong> 2. In this case, for any relative curve <span class="math inline">\(C \subseteq X/S\)</span>, <span class="math inline">\(h(C) = \text{pt} \iff (C \cdot D) = 0\)</span>. 3. <span class="math inline">\(Z \cong X\)</span> if and only if <span class="math inline">\(D\)</span> is <span class="math inline">\(f\)</span>-ample. 4. In particular, if <span class="math inline">\(D\)</span> is not <span class="math inline">\(f\)</span>-ample, there exists an irreducible effective curve <span class="math inline">\(C\)</span> such that <span class="math inline">\((C \cdot D) = 0\)</span> (which is not true for a general nef divisor).</p>
+<p>Moreover:</p>
+<ol type="1">
+<li><strong>Theorem 26.4.0 <span class="math inline">\(\iff\)</span> Corollary 26.4.3.</strong></li>
+<li>In this case, for any relative curve <span class="math inline">\(C \subseteq X/S\)</span>, <span class="math inline">\(h(C) = \text{pt} \iff (C \cdot D) = 0\)</span>.</li>
+<li><span class="math inline">\(Z \cong X\)</span> if and only if <span class="math inline">\(D\)</span> is <span class="math inline">\(f\)</span>-ample.</li>
+<li>In particular, if <span class="math inline">\(D\)</span> is not <span class="math inline">\(f\)</span>-ample, there exists an irreducible effective curve <span class="math inline">\(C\)</span> such that <span class="math inline">\((C \cdot D) = 0\)</span> (which is not true for a general nef divisor).</li>
+</ol>
 </div>
 </div>
 <hr>
@@ -645,7 +660,12 @@ f_* \mathcal{O}_X(mD) \xrightarrow{\sim} f_* \mathcal{O}_X(mD + E).
 <div id="rem-effective-bpf" class="proof remark theorem kind-remark">
 <div class="theorem-header"><span><strong>Remark 26.4.6</strong> (Effective BPF Theorem)</span></div>
 <div class="theorem-body">
-<p>Let <span class="math inline">\((X, B)/S\)</span> be a KLT pair with <span class="math inline">\(\dim X = n\)</span>, and let <span class="math inline">\(D, E\)</span> be <span class="math inline">\(\mathbb{Z}\)</span>-Cartier divisors with <span class="math inline">\(E\)</span> effective. If: 1. <span class="math inline">\(D\)</span> is <span class="math inline">\(f\)</span>-nef; 2. There exists <span class="math inline">\(m_1 &gt; 0\)</span> such that <span class="math inline">\(m_1 D + E - (K_X + B)\)</span> is <span class="math inline">\(f\)</span>-nef and <span class="math inline">\(f\)</span>-big; 3. <span class="math inline">\(E\)</span> is effective, and there exists <span class="math inline">\(m_2 &gt; 0\)</span> such that for all <span class="math inline">\(m \ge m_2\)</span>, <span class="math inline">\(f_* \mathcal{O}_X(mD) \xrightarrow{\sim} f_* \mathcal{O}_X(mD + E)\)</span>;</p>
+<p>Let <span class="math inline">\((X, B)/S\)</span> be a KLT pair with <span class="math inline">\(\dim X = n\)</span>, and let <span class="math inline">\(D, E\)</span> be <span class="math inline">\(\mathbb{Z}\)</span>-Cartier divisors with <span class="math inline">\(E\)</span> effective. If:</p>
+<ol type="1">
+<li><span class="math inline">\(D\)</span> is <span class="math inline">\(f\)</span>-nef;</li>
+<li>There exists <span class="math inline">\(m_1 &gt; 0\)</span> such that <span class="math inline">\(m_1 D + E - (K_X + B)\)</span> is <span class="math inline">\(f\)</span>-nef and <span class="math inline">\(f\)</span>-big;</li>
+<li><span class="math inline">\(E\)</span> is effective, and there exists <span class="math inline">\(m_2 &gt; 0\)</span> such that for all <span class="math inline">\(m \ge m_2\)</span>, <span class="math inline">\(f_* \mathcal{O}_X(mD) \xrightarrow{\sim} f_* \mathcal{O}_X(mD + E)\)</span>;</li>
+</ol>
 <p>then for all integers: <span class="math display">\[
 m \ge \max\{m_1, m_2\} \cdot 2(n + 2)^{n+2},
 \]</span> the linear system <span class="math inline">\(|mD|\)</span> is free.</p>
