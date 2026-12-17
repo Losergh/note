@@ -66,6 +66,7 @@ $$
 H^0(X, \mathcal{O}_X(mD)) \otimes_k \mathcal{O}_{X, P} \longrightarrow \mathcal{O}_X(mD)_P
 $$
 is surjective for every point $P \in X$.
+
 - If $P \notin \operatorname{Supp}(D)$, the canonical section $s_D^{\otimes m}$ does not vanish at $P$, so surjectivity holds trivially.
 - For $P \in \operatorname{Supp}(D)$, consider the exact sequence:
   $$
@@ -275,6 +276,7 @@ $$
 Thus we may assume $X$ is projective.
 
 We induct on $n = \dim X$:
+
 - If $n = 1$, $(D \cdot X) \ge 0$ by the definition of nefness.
 - Assume the result holds in dimensions $\le n - 1$. For any proper subvariety $V \subsetneq X$ of dimension $k \le n - 1$, $D|_V$ is nef, so $(D^k \cdot V) \ge 0$ by induction. It remains to show that $(D^n) = (D^n \cdot X) \ge 0$.
 
@@ -289,6 +291,7 @@ Suppose toward a contradiction that $a_0 = (D^n) < 0$. By Descartes' rule of sig
 
 *Claim:* For any rational $t > t_0$, the divisor $D + t H$ is ample.
 We verify the Nakai-Moishezon criterion (@thm-nakai-moishezon):
+
 - For $V = X$, $((D + t H)^n \cdot X) = P(t) > 0$ because $t > t_0$ and $a_n > 0$.
 - For any subvariety $V \subsetneq X$ of dimension $k < n$, the expansion:
   $$

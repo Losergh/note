@@ -5,7 +5,7 @@
 
 <%= item.description %>
 
-[Start reading →](<%= "<" + item["start-page"] + ">" %>)
+[Start reading →](<%= "<" + (item["start-page"] || item.path) + ">" %>)
 :::
 <% } %>
 

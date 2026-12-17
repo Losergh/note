@@ -20,6 +20,7 @@ Let $X$ be an irreducible projective variety of dimension $n$, and let $L \in \o
 $$
 \operatorname{vol}(L) = \operatorname{vol}_X(L) := \limsup_{m \to \infty} \frac{h^0(X, L^{\otimes m})}{m^n / n!}.
 $$
+
 - $\operatorname{vol}(L) = 0 \iff L$ is not big.
 - $\operatorname{vol}(L) > 0 \iff L$ is big.
 - If $L$ is nef, then by Asymptotic Riemann-Roch III (@prp-asymptotic-rr-3), $\operatorname{vol}(L) = (L^n)$.

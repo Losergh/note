@@ -116,6 +116,7 @@ $$
 Then $P$ is closed and compact, and $P \cap F = \emptyset$.
 Thus $\delta := \min_P L > 0$. Take $m \gg 0$ such that $m \delta > \max_{S'} (K_X + B)$.
 For any $x \in S'$:
+
 - If $x \notin P$, $(m L - K_X - B) \cdot x \ge m L \cdot x \ge 0$;
 - If $x \in P$, $(m L - K_X - B) \cdot x \ge m \delta - \max_{S'} (K_X + B) > 0$.
 
@@ -224,6 +225,7 @@ $$
 \widetilde{H} + r'(K_X + B) = L_{H'} + k L_H =: L_{\widetilde{H}}.
 $$
 Notice that:
+
 - $L_H = 0$ on $F_H$, and $L_H > 0$ on $\overline{\operatorname{NE}}(X/S) \setminus F_H$;
 - $L_{H'} = 0$ on $F_{H'} \subseteq F_H$, and $L_{H'} > 0$ on $F_H \setminus F_{H'}$;
 - $L_{\widetilde{H}} = 0$ on $F_{H'} \implies L_{\widetilde{H}}$ is not ample.

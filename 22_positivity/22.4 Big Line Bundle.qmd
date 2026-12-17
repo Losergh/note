@@ -233,6 +233,7 @@ $$
 By @thm-numerical-criterion-bigness, the rational class $(\delta + \alpha') - (\alpha + \alpha') = \delta - \alpha$ is big. 
 
 Write $\delta - \alpha \equiv_{\mathrm{num}} E$ for an effective $\mathbb{Q}$-divisor $E = \sum q_i Y_i$. For $0 < \varepsilon \ll 1$, the restriction $(\delta - \varepsilon \alpha)|_{Y_i}$ is nef by induction. For any curve $C \subseteq X$:
+
 - If $C \subseteq Y_i$, then $((\delta - \varepsilon \alpha) \cdot C) \ge 0$;
 - If $C \not\subseteq \operatorname{Supp}(E)$, then $(E \cdot C) \ge 0$, which implies $((\delta - \varepsilon \alpha) \cdot C) \ge 0$.
 

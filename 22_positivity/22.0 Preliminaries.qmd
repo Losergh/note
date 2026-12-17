@@ -270,6 +270,7 @@ $$
 
 ::: {.proof}
 *Proof of (3).* Consider the following three assertions:
+
 - (a) $L$ is ample;
 - (b) The morphism $\phi = \phi_{|L|}: X \to \mathbb{P} H^0(X, L)$ is finite;
 - (c) $(L \cdot C) > 0$ for all irreducible curves $C \subseteq X$.

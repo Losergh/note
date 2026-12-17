@@ -196,6 +196,7 @@ By @prp-characters-properties(2), the distinct group-like elements $a(\chi_i)$ a
 ::: {#def-rep-category}
 ## Category of Representations
 Let $\mathbf{Rep}_k G$ denote the category of linear representations of $G$ on finite-dimensional $k$-vector spaces.
+
 - It is a **tensor category** equipped with:
   $$
   \otimes: \mathbf{Rep}_k G \times \mathbf{Rep}_k G \longrightarrow \mathbf{Rep}_k G, \quad (V, W) \longmapsto V \otimes W,
@@ -225,6 +226,7 @@ $$
 R \longmapsto \underline{\operatorname{Aut}}^\otimes(\omega)(R) := \operatorname{Aut}^\otimes(\omega_R) = \operatorname{Aut}^\otimes(\mathbf{Rep}_k G \otimes R \xrightarrow{\;\omega_R\;} \mathbf{Vect}_k \otimes R),
 $$
 where:
+
 - $\mathbf{Rep}_k G \otimes R$ is $\mathbf{Rep}_k G / R$, whose objects are $V \otimes R$ and morphisms are $f \otimes \mathrm{id}_R$ for $V \in \operatorname{Ob}(\mathbf{Rep}_k G)$ and $f \in \operatorname{Mor}(\mathbf{Rep}_k G)$;
 - $\mathbf{Vect}_k \otimes R$ consists of $\{ V \otimes R, \, f \otimes \mathrm{id}_R \}_{V \in \mathbf{Vect}_k, f \in \operatorname{Mor}}$.
 
@@ -233,6 +235,7 @@ $$
 \lambda = (\lambda_X)_{X \in \operatorname{Ob}(\mathbf{Rep}_k G)}, \quad \lambda_X: X \otimes R \xrightarrow{\;\sim\;} X \otimes R
 $$
 such that:
+
 1. $\lambda_{\mathbf{1}} = \mathrm{id}_R$;
 2. $\lambda_{X_1 \otimes X_2} = \lambda_{X_1} \otimes_R \lambda_{X_2}$;
 3. For every morphism $f: X \to Y$ in $\mathbf{Rep}_k G$, the diagram commutes:
@@ -306,6 +309,7 @@ The element $g \in G(R)$ is uniquely determined by any faithful representation: 
 *(Reference: [Milne, §4.7])*
 
 Let $(\mathcal{C}, \otimes)$ be a neutral Tannakian category over $k$ with a $k$-valued fibre functor $\omega: \mathcal{C} \to \mathbf{Vect}_k$. Then:
+
 1. $\underline{\operatorname{Aut}}^\otimes(\omega): k\text{-}\mathbf{Alg} \to \mathbf{Grp}$ is representable by an affine group scheme $G$ over $k$.
 2. The functor $\mathcal{C} \to \mathbf{Rep}_k(G)$ defined by $\omega$ is an equivalence of tensor categories.
 :::

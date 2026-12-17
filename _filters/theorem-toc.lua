@@ -81,7 +81,7 @@ local function block_to_html(block)
   if not block then
     return ""
   end
-  local html = pandoc.write(pandoc.Pandoc({ block }), "html")
+  local html = pandoc.write(pandoc.Pandoc({ block }), "html", { html_math_method = "mathjax" })
   html = html:gsub("^%s*<p>", ""):gsub("</p>%s*$", "")
   return html:gsub("%s+$", "")
 end
@@ -207,7 +207,7 @@ local pass_scan = {
 
 --------------------------------------------------------------------- 第 3 趟
 
-local function rebuild_theorem(node, info, sub_html)
+local function rebuild_theorem(body, info, sub_html)
   local conf = KIND_LABEL[info.kind]
   local can_fold = info.kind ~= "remark"
 
@@ -225,16 +225,16 @@ local function rebuild_theorem(node, info, sub_html)
 
   return pandoc.Div({
     pandoc.RawBlock("html", header),
-    pandoc.Div(custom_body(node), pandoc.Attr("", { "theorem-body" })),
+    pandoc.Div(body, pandoc.Attr("", { "theorem-body" })),
   }, pandoc.Attr(info.id, classes))
 end
 
-local function rebuild_proof(node)
+local function rebuild_proof(node, body)
   local header = '<div class="proof-header"><span><em>Proof.</em></span>' .. CHEVRON .. "</div>"
 
   return pandoc.Div({
     pandoc.RawBlock("html", header),
-    pandoc.Div(custom_body(node), pandoc.Attr("", { "proof-body" })),
+    pandoc.Div(body, pandoc.Attr("", { "proof-body" })),
   }, pandoc.Attr(node.identifier, { "proof", "is-folded" }))
 end
 
@@ -245,12 +245,14 @@ local function process_blocks(blocks, cursor)
     local ctype = block.t == "Div" and block.attributes["__quarto_custom_type"] or nil
 
     if ctype == "Theorem" or ctype == "Proof" then
+      -- Quarto 在扫描时先回调内层节点。重建也须先处理正文中的嵌套引理。
+      local body = process_blocks(custom_body(block), cursor)
       cursor.n = cursor.n + 1
       local info = state.seq[cursor.n]
       if info and info.kind ~= "proof" then
-        result[#result + 1] = rebuild_theorem(block, info, block_to_html(info.name))
+        result[#result + 1] = rebuild_theorem(body, info, block_to_html(info.name))
       else
-        result[#result + 1] = rebuild_proof(block)
+        result[#result + 1] = rebuild_proof(block, body)
       end
     elseif block.t == "Div"
       and not SKIP_IDS[block.identifier]

@@ -30,6 +30,7 @@ Since $s(T) \nsubseteq \operatorname{Sing}(V)$, the generic point $\eta_T \notin
 Now consider $V_t \cap \operatorname{Sing}(V)$. Since $s(t) \notin \operatorname{Sing}(V)$, we have $V_t \nsubseteq \operatorname{Sing}(V)$, so $V_t \setminus \operatorname{Sing}(V)$ is dense in $V_t$. Replacing $V$ by $V \setminus \operatorname{Sing}(V)$, we may assume that $V$ is smooth. By generic smoothness, shrinking the target $T$ further, we may assume that $p$ is smooth.
 
 It now suffices to show that the fibers of $p$ are generally connected:
+
 1. By [Stacks Project, Tag 055J], for a smooth morphism, the fibers are geometrically irreducible if and only if they are geometrically connected. Hence it suffices to show that the geometric generic fiber $V_{\bar{\eta}}$ is irreducible.
 2. By [Stacks Project, Tag 054Q], this is equivalent to showing that the function field $k(T)$ is separably closed in $k(V)$.
 
@@ -197,6 +198,7 @@ $$
 By @thm-bertini-connectedness-proper, $f_V^{-1}(\mathcal{L})$ is connected.
 
 Set-theoretically, we have $p\big(f_V^{-1}(\mathcal{L})\big) = f^{-1}(\Delta)$:
+
 - First, $p\big(f_V^{-1}(\mathcal{L})\big) \subseteq f^{-1}(\Delta)$ is clear because $p(\mathcal{L}) = \Delta$.
 - Conversely, for any $x \in f^{-1}(\Delta)$, lift $f(x)$ to the unique point $y \in \mathcal{L}$. Then there exists a unique $(x, y) \in V_X$ such that $f_V(x, y) = y \in \mathcal{L}$ and $p(x, y) = x$. Thus $(x, y) \in f_V^{-1}(\mathcal{L})$, which gives $x \in p\big(f_V^{-1}(\mathcal{L})\big)$.
 
@@ -378,6 +380,7 @@ If $r \ge 3$, there are **no** irreducible singular hypersurfaces $X \subseteq \
 
 ::: {.proof}
 A hypersurface $X$ has a **normal crossing singularity** at $p$ if and only if:
+
 - Formally: $\widehat{\mathcal{O}}_{X, p} \cong k[[x_1, \dots, x_r]] / (x_1 \cdots x_k)$ for some $k \ge 2$;
 - Étale-locally: there exists an étale neighborhood $(V, v) \to (X, p)$ and $(V, v) \to (U, 0)$, where $U = \operatorname{Spec}\big(k[x_1, \dots, x_r]/(x_1 \cdots x_k)\big)$ (by Artin approximation [Alper, Theorem B.5.2]);
 - Analytically: there exists a neighborhood $U \ni p$ with $U \cong V \cap V(z_1 \cdots z_k) \subseteq \mathbb{C}^n$ for $V \subseteq \mathbb{C}^n$ open (Grothendieck–Riemann extension).

@@ -269,6 +269,7 @@ $$
 has dimension $\le 1$ for all $k \ge 1$.
 
 *Claim:* Fix a very ample line bundle $B$ on $Y_\infty$. 
+
 1. There exists $m_0 > 0$ such that $H^0(X_\infty, L_\infty^{\otimes m_0} \otimes \phi_\infty^* B^\vee) \neq 0$.
 2. For any fixed $k$ and all $r \gg 0$, the restriction:
    $$

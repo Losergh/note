@@ -238,6 +238,7 @@ $$
 at a special closed point $0 \in T$.
 
 *Construction:* Let $S \subseteq \mathbb{P}^2$ be a set of 9 distinct points, and consider $X_S = \operatorname{Bl}_S(\mathbb{P}^2)$ with divisor $D_S = 2 H_S - E_S$.
+
 - If the 9 points lie on a smooth cubic $B$, the strict transform $C = 3H - E$ satisfies $(D_S \cdot C) = -3 < 0$. Slicing by multiples of $C$ reveals that $H^0(X_S, \mathcal{O}_{X_S}(m D_S)) = 0$ for all $m \ge 1$. Hence $\kappa(X_S, D_S) = -\infty$ for general configurations $S$.
 - If the 9 points become collinear, $D_S - H_S$ becomes effective, which implies $D_S$ is big, so $\kappa = 2$.
 :::

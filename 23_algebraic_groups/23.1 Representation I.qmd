@@ -405,6 +405,7 @@ $$
 to be surjective. It suffices to find $b_{ij}$ generating $\mathcal{O}(G)$.
 
 Since $\mathrm{id}: G \xrightarrow{e \times \mathrm{id}} G \times G \xrightarrow{m} G \implies f_i = \sum_j f_j(e) b_{ij}$, it suffices to choose $V \subseteq \mathcal{O}(G)$ such that:
+
 - $V$ generates $\mathcal{O}(G)$,
 - $V$ is a submodule of $\mathcal{O}(G)$,
 - $\dim_k V < +\infty$.

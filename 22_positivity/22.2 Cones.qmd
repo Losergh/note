@@ -244,6 +244,7 @@ For $i = 1$: by Asymptotic Riemann-Roch I (@thm-asymptotic-rr-1),
 $$
 \chi(X, \mathcal{O}_X(mD)) = h^0(X, \mathcal{O}_X(mD)) - h^1(X, \mathcal{O}_X(mD)) + O(m^{n-2}) = \frac{(D^n)}{n!} m^n + O(m^{n-1}).
 $$
+
 - If $h^0(X, \mathcal{O}_X(mD)) = 0$ for all $m \gg 0$, then $-h^1(X, \mathcal{O}_X(mD)) = \frac{(D^n)}{n!} m^n + O(m^{n-1}) \le 0$. Since $D$ is nef, Kleiman's Theorem forces $(D^n) \ge 0$, whence $(D^n) = 0$, giving $h^1(X, \mathcal{O}_X(mD)) = O(m^{n-1})$.
 - If $h^0(X, \mathcal{O}_X(m_0 D)) > 0$ for some $m_0 > 0$, choose an effective section $E \in |m_0 D|$ and consider:
   $$

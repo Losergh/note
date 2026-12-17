@@ -76,6 +76,7 @@ $$
 \end{aligned}
 $$
 We require:
+
 1. There exists a unique component of $t M_2 - \phi^* E + C + \varepsilon C'$ with coefficient $1$ (which will be our prime divisor $Z$);
 2. $(m - t m_3' - m_1)\phi^* D + t M_1$ is free.
 
@@ -138,6 +139,7 @@ $$
 H^0(Z, \mathcal{O}_Z(m\phi^* D|_Z)) \longhookrightarrow H^0(Z, \mathcal{O}_Z(m\phi^* D|_Z + \lceil -F \rceil|_Z)).
 $$
 The triple $(\phi^* D|_Z, E_Z)$ on $(Z, B_Z)$ satisfies conditions (1), (2), and (3):
+
 1. $\phi^* D|_Z$ is nef;
 2. There exists $m_1 > 0$ such that $m_1 \phi^* D|_Z + E_Z - (K_Z + B_Z)$ is nef and big;
 3. $E_Z$ is effective, and for $m \ge m_2$, the sections stabilize.
@@ -275,6 +277,7 @@ $$
 where $H$ is an $S$-ample divisor on $Z$, and $Z \cong \operatorname{Proj}_S \bigoplus_{m \ge 0} f_* \mathcal{O}_X(mD)$.
 
 Moreover:
+
 1. **Theorem 26.4.0 $\iff$ Corollary 26.4.3.**
 2. In this case, for any relative curve $C \subseteq X/S$, $h(C) = \text{pt} \iff (C \cdot D) = 0$.
 3. $Z \cong X$ if and only if $D$ is $f$-ample.
@@ -335,6 +338,7 @@ If $\varepsilon$ is small, $m_1 D + E - (K_X + B')$ remains relatively ample. Th
 ## Effective BPF Theorem
 Let $(X, B)/S$ be a KLT pair with $\dim X = n$, and let $D, E$ be $\mathbb{Z}$-Cartier divisors with $E$ effective.
 If:
+
 1. $D$ is $f$-nef;
 2. There exists $m_1 > 0$ such that $m_1 D + E - (K_X + B)$ is $f$-nef and $f$-big;
 3. $E$ is effective, and there exists $m_2 > 0$ such that for all $m \ge m_2$, $f_* \mathcal{O}_X(mD) \xrightarrow{\sim} f_* \mathcal{O}_X(mD + E)$;

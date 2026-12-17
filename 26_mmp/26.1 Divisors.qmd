@@ -113,6 +113,7 @@ which implies that the linear system $\Lambda_1$ corresponding to $V \subseteq H
 
 2. **Relative Version:**
    Let $f: X \to S$ be a proper morphism and $D \in \operatorname{Div}_{\mathbb{R}}(X)$ an $\mathbb{R}$-Cartier divisor.
+
    - $D$ is **relatively free** if the natural evaluation map $f^* f_* \mathcal{O}_X(D) \twoheadrightarrow \mathcal{O}_X(D)$ is surjective.
    - The relative section ring is $R(X/S, D) := \bigoplus_{m=0}^\infty f_* \mathcal{O}_X(\lfloor mD \rfloor)$, which is a graded $\mathcal{O}_S$-algebra.
    - The **relative Iitaka dimension** is $\kappa(X/S, D) := \kappa(X_{\bar{\eta}}, D|_{X_{\bar{\eta}}})$, where $\bar{\eta}$ is the geometric generic point of $S$.
@@ -236,6 +237,7 @@ $$
 ::: {#prp-pullback-numerical}
 ## Pullback of Numerical Classes
 Let $f: X \to S$ and $g: Y \to X$ be proper morphisms.
+
 1. If $L \equiv_S 0$, then $g^* L \equiv_S 0$, inducing $g^*: N^1(X/S)_{\mathbb{R}} \to N^1(Y/S)_{\mathbb{R}}$.
 2. If $g$ is surjective, then $g^* L \equiv_S 0 \implies L \equiv_S 0$, so $g^*$ is **injective**.
 :::
@@ -250,6 +252,7 @@ Let $f: X \to S$ be a projective morphism.
    A line bundle $\mathcal{L}$ on $X$ is **$f$-ample** (relatively ample) if there exists an open cover $S = \bigcup U_i$, integers $m, N > 0$, and immersions $g_i: f^{-1}(U_i) \hookrightarrow \mathbb{P}_{U_i}^N$ over $U_i$ such that $\mathcal{L}^{\otimes m}|_{f^{-1}(U_i)} \cong g_i^* \mathcal{O}_{\mathbb{P}^N}(1)$.
 2. **Relative Nefness:**
    $D \in \operatorname{Div}_{\mathbb{R}}(X)$ is **$f$-nef** if $(D \cdot C) \ge 0$ for every relative curve $C \subseteq X$.
+
    - $\operatorname{Nef}(X/S) \subseteq N^1(X/S)_{\mathbb{R}}$ is the closed convex cone of nef classes.
    - $\operatorname{Amp}(X/S) := \operatorname{Nef}(X/S)^\circ$ is the open cone of ample classes, and $\overline{\operatorname{Amp}(X/S)} = \operatorname{Nef}(X/S)$.
 3. **Mori Cone of Curves:**
@@ -269,6 +272,7 @@ Indeed, fixing an $f$-ample divisor $A$, for every nonzero $[C] \in \overline{\o
 ::: {#prp-pullback-cones}
 ## Pullback of Cones under Morphisms
 Let $f: X \to S$ and $g: Y \to X$ be projective morphisms, and $L \in \operatorname{Pic}(X)$.
+
 1. If $L$ is $f$-nef, then $g^* L$ is $(f \circ g)$-nef.
 2. If $g$ is surjective, then $g^* \operatorname{Nef}(X/S) = \operatorname{Nef}(Y/S) \cap g^* N^1(X/S)_{\mathbb{R}}$.
 3. If $g$ is surjective and **finite**, then $g^* \operatorname{Amp}(X/S) = \operatorname{Amp}(Y/S) \cap g^* N^1(X/S)_{\mathbb{R}}$.

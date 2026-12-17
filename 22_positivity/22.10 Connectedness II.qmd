@@ -198,6 +198,7 @@ If $d = 1$, the map is birational and finite, hence an isomorphism since $\mathb
   is connected.
 
   Notice that $\Delta_S := \{ (s, s) \mid s \in S \} \subseteq F^{-1}(\Delta_{\mathbb{P}^n})$ is an irreducible component of dimension $\dim S$.
+
   - If $\Delta_S = F^{-1}(\Delta_{\mathbb{P}^n})$, then $f(x) = f(s)$ implies $x = s$, meaning every point $s \in S$ has a unique preimage $\# f^{-1}(f(s)) = 1$. Thus $e_f(s) = d \ge n + 1$, which gives $S \subseteq R_n(f)$, so $R_n(f) \neq \varnothing$.
   - If $\Delta_S \subsetneq F^{-1}(\Delta_{\mathbb{P}^n})$, by connectedness of $F^{-1}(\Delta_{\mathbb{P}^n})$ there exists another irreducible component $T \neq \Delta_S$ meeting $\Delta_S$:
     $$
@@ -256,6 +257,7 @@ so $\pi_1^{\text{ét}}(X) \cong \widehat{\mathbb{Z}}^2 \neq \{e\}$.
 ::: {#def-relative-sec-tan}
 ## Relative Secant and Tangent Varieties
 Let $X \subseteq \mathbb{P}^r$ be a smooth subvariety of dimension $n$, and let $V \subseteq X$ be a subvariety of dimension $v$.
+
 1. A linear subspace $L \subseteq \mathbb{P}^r$ is **tangent to $X$ at $x$** if $x \in L \cap X$ and $\mathbb{T}_x \subseteq L$.
 2. Considering the incidence along $V \times X \subseteq X \times X$ inside the blow-up $\mathrm{Bl}_{\Delta}(X \times X) / S_2 \cong X^{[2]}$, the **relative secant variety** and **relative tangent variety** of $X$ with respect to $V$ are:
    $$
@@ -341,6 +343,7 @@ Let $X \subseteq \mathbb{P}^r$ be a smooth, non-degenerate irreducible subvariet
    \dim \operatorname{Sing}(X \cap H) \le r - 1 - n.
    $$
    Consequently:
+
    - If $2n \ge r + 1$, then $X \cap H$ is reduced for general $H$.
    - If $2n \ge r + 2$, then $X \cap H$ is normal for general $H$.
 3. **Dimension of the Dual Variety:**
@@ -358,6 +361,7 @@ Let $X \subseteq \mathbb{P}^r$ be a smooth, non-degenerate irreducible subvariet
    \operatorname{Sing}(X \cap H) = \big\{ x \in X \;\big|\; \mathbb{T}_x \subseteq H \big\}.
    $$
    Applying Zak's Theorem with $k = r - 1$, we obtain $\dim \operatorname{Sing}(X \cap H) \le (r - 1) - n = r - 1 - n$.
+
    - If $2n \ge r + 1$, then $\dim \operatorname{Sing}(X \cap H) \le n - 2 = \dim(X \cap H) - 1$, so $X \cap H$ is regular in codimension $0$ ($R_0$). Since $X$ is smooth (hence Cohen–Macaulay), the hypersurface section $X \cap H$ is Cohen–Macaulay ($S_1$). By Serre's criterion, $R_0 + S_1$ implies that $X \cap H$ is reduced.
    - If $2n \ge r + 2$, then $\dim \operatorname{Sing}(X \cap H) \le n - 3 = \dim(X \cap H) - 2$, so $X \cap H$ satisfies $R_1$. Together with $S_2$, Serre's criterion implies that $X \cap H$ is normal.
 
@@ -390,6 +394,7 @@ is surjective.
 ::: {#prp-characterization-linear-normality}
 ## Geometric Characterization of Linear Normality
 For a smooth projective variety $X \subseteq \mathbb{P}^r$, the following are equivalent:
+
 1. $X$ is not linearly normal.
 2. $X$ is the projection of a non-degenerate embedding in $\mathbb{P}^{r+1}$ from an external point $P \notin X$.
 3. There exists a non-degenerate embedding $X \hookrightarrow \mathbb{P}^{r+1}$ such that $\operatorname{Sec}(X) \subsetneq \mathbb{P}^{r+1}$.
@@ -417,6 +422,7 @@ $$
 ::: {#def-trisecant-variety}
 ## Trisecant and Higher Secant Varieties
 Let $X \subseteq \mathbb{P}^m$ be a smooth variety of dimension $n$. A closed subscheme $Z \subseteq X$ of dimension $0$ and length $3$ has local rings $\mathcal{O}_Z = \prod A_i$ with $\sum \operatorname{length}(A_i) = 3$:
+
 - Three distinct points: $A_1 \times A_2 \times A_3$;
 - Two points (one tangent vector): $A_1 \times A_2$ with $\operatorname{length}(A_2) = 2$;
 - One point (length $3$ local ring): $\mathcal{O}_{X, x} / I$ where:
@@ -440,6 +446,7 @@ More generally, the $k$-th secant variety is $\operatorname{Sec}^k(X) := X * \do
 ::: {#lem-terracini}
 ## Terracini's Lemma
 Let $X \subseteq \mathbb{P}^m$ be a smooth, irreducible subvariety.
+
 1. For distinct points $x, y \in X$ and $p \in \overline{xy}$:
    $$
    \operatorname{Span}(\mathbb{T}_x, \, \mathbb{T}_y) \subseteq T_p \operatorname{Sec}(X),
@@ -513,6 +520,7 @@ $$
 where $a, b, c$ are distinct points on $L$ (if, say, $a = b$, then $\overline{xy}$ and $\overline{xz}$ meet $L$ at the same point, which forces $x, y, z$ to be collinear, contradicting $L \cap X = \varnothing$).
 
 Now take a smooth curve $T$ in an irreducible component of $F^{-1}(\Delta_{\mathbb{P}^{m-2}})$ specializing a general point $(x_t, y_t, z_t)$ to a point $(x^*, y^*, z^*) \in D_X$ at $t = t^*$:
+
 - If $y^* = z^* \neq x^*$, then the two secant lines $\overline{x_t y_t}$ and $\overline{x_t z_t}$ both degenerate to the single line $\overline{x^* y^*}$, forcing their intersection points $a$ and $b$ on $L$ to coincide, a contradiction.
 - If $x^* = y^* = z^*$, then by the valuative criterion, the limits of $\overline{x_t y_t}$, $\overline{x_t z_t}$, and $\overline{y_t z_t}$ are three distinct tangent lines of $X$ at $x^*$ meeting $L$ at $a, b, c$. This implies that $L \subseteq \mathbb{T}_{x^*} X \subseteq \operatorname{Sec}(X)$, which contradicts the fact that $L \cap \operatorname{Sec}(X)$ is finite.
 
@@ -526,6 +534,7 @@ This contradiction establishes that $\operatorname{Sec}(X) = \operatorname{Trise
 Let $C \subseteq \mathbb{P}^2$ be a (possibly reducible) plane curve having only nodal singularities (i.e., at every singular point $p \in C$, the formal completion satisfies $\widehat{\mathcal{O}}_{C, p} \cong k[[x, y]] / (xy)$). 
 
 If $f: X \to \mathbb{P}^2$ is a finite covering branched only along $C$ (i.e., $B(f) \subseteq C$), then:
+
 1. $f$ is a Galois covering;
 2. The Galois group $\operatorname{Gal}(X / \mathbb{P}^2)$ is abelian.
 :::

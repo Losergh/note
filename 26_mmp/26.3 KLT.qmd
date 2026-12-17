@@ -123,6 +123,7 @@ Since $C < 1$, $g^* D + K_Y + C \le \lceil g^* D + K_Y \rceil$, which implies $v
 ::: {#def-26-3-5}
 ## LC, DLT, PLT, KLT
 Let $(X, B)$ be a pair.
+
 1. **LC (log canonical):** if there exists a log resolution $f: Y \to (X, B)$ such that $C := f^*(K_X + B) - K_Y \le 1$.
 2. **DLT (divisorially log terminal):** if there exists a log resolution such that $C - f_*^{-1} B < 1 \iff$ there exists a strong log resolution such that $C - f_*^{-1} B < 1$ (and $f_*^{-1} B \le 1$).
 3. **PLT (purely log terminal):** if for every log resolution $(Y, C) \to (X, B)$, we have $C - f_*^{-1} B < 1$.
@@ -335,6 +336,7 @@ $$
 $$
 Define $C_W := (C - W)|_W$ and $B_Z := (f|_W)_* C_W \le 1$.
 It suffices to show $(Z, B_Z)$ is a DLT pair:
+
 1. $B_Z \ge 0$: By locally cutting $X$ by hyperplanes, we may assume without loss of generality that $\dim X = 2$.
    Then we may take the minimal resolution $(Y_0, C_0) \xrightarrow{f_0} X$.
    **Fact:** $(Y, C)$ factors as $(Y, C) \to (Y_0, C_0) \to X$.
@@ -361,6 +363,7 @@ It suffices to show $(Z, B_Z)$ is a DLT pair:
 ::: {#prp-26-3-14}
 ## Equivalent Definitions of DLT
 Let $(X, B)$ be a pair. The following statements are equivalent:
+
 - **(B)** $(X, B)$ is DLT.
 - **(A)** There exists an open set $U \subseteq X$ such that $(U, B|_U)$ is SNC, and for all birational morphisms $(Y, C) \to (X, B)$ isomorphic on $U$, we have $C|_{\operatorname{Exc}(f)} < 1$ (i.e. $(X \setminus U, B|_{X \setminus U})$ is KLT).
 - **(C)** The generic points of all LC centers lie in $U$.
@@ -449,6 +452,7 @@ $$
 ::: {#rem-26-3-16}
 ## Topological Properties of Singularities
 Fix prime Weil divisors $D_1, \dots, D_n$ on $X$.
+
 - **KLT is open:**
   $$
   \big\{ \vec{a} \;\big|\; (X, \, a_1 D_1 + \dots + a_n D_n) \text{ is KLT} \big\} \quad \text{is open in } \mathbb{R}^n.

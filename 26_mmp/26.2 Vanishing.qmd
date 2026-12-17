@@ -26,6 +26,7 @@ sec: "26.2."
 ::: {#prp-26-2-2}
 ## Negativity Lemma
 Let $f: X \to Y$ be a projective birational morphism between normal algebraic varieties. Let $D \in \operatorname{Div}_{\mathbb{R}}(X)$ with $\operatorname{Supp} D \subseteq \operatorname{Exc}(f)$. Then:
+
 1. If $D$ is nonzero effective, there exists an irreducible component $E \subseteq D$ and a dense open subset $U \subseteq E$ such that for all $x \in U$, there exists a curve $C$ contracted by $f$ through $x$ such that $C \not\subseteq \operatorname{Supp}(D - E)$ (i.e. $x \in C \subseteq D$) and:
    $$
    (D \cdot C) < 0.
@@ -46,6 +47,7 @@ X @>{\alpha}>> X' \\
 S @= S
 \end{CD}
 $$
+
 1. $\alpha$ induces $\alpha_*: N^1(X/S) \longrightarrow N^1(X'/S)$.
 2. $\alpha_*(\overline{\operatorname{Eff}}(X/S)) = \overline{\operatorname{Eff}}(X'/S)$.
 3. If $\alpha$ is not an isomorphism, then:
@@ -137,6 +139,7 @@ $$
 
 ::: {.proof}
 Induction on $\dim X$:
+
 - If $\dim X = 0$, trivial.
 - If $\dim X = n$, proceed by induction on $k$:
   - $k = 0$: trivial by Theorem 26.2.6.
@@ -343,6 +346,7 @@ Replacing $X$ by open subsets $U \subseteq X$, we obtain $g_* \mathcal{O}_Y(K_Y 
 
 ::: {#lem-26-2-14}
 Let $Y \to X$ be a projective birational morphism between algebraic varieties, and let $B, C$ be $\mathbb{R}$-divisors on $X, Y$ with $\operatorname{Supp} B, \operatorname{Supp} C$ SNC, satisfying $g^*(K_X + B) = K_Y + C$. Then:
+
 1. $B < 1 \iff C < 1$.
 2. $B \le 1 \iff C \le 1$, in which case if the components of $B$ with coefficient $1$ are disjoint, then $C - g_*^{-1} B < 1$.
 :::

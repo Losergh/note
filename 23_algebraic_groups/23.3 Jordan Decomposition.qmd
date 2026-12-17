@@ -322,6 +322,7 @@ Let $X$ be an algebraic scheme over a field $k$.
 
 1. A subset $S \subseteq X(k)$ is **schematically dense** in $X$ if the only closed subscheme $Z \subseteq X$ containing $S$ (i.e., $S \subseteq Z(k)$) is $X$ itself.
    Equivalently:
+
    - $X$ is reduced ($X = X^{\mathrm{red}}$) and $S$ is topologically dense in $|X|$ ($\overline{S} = |X|$);
    - The canonical evaluation morphism
      $$
