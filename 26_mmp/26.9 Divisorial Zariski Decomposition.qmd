@@ -1,0 +1,225 @@
+---
+title: "26.9 Divisorial Zariski Decomposition"
+subtitle: "Birational Geometry (Chen Jiang, Fall 2026)"
+description: "Fixed and movable parts, numerical dimension, multiplier ideals and extension."
+date: last-modified
+number-sections: true
+sec: "26.9."
+---
+
+On a smooth projective surface the Zariski decomposition of a pseudo-effective divisor is
+$$
+D=P+N,\qquad P\text{ nef},\quad N=\sum a_iN_i\ge0.
+$$
+For every component $N_i$ we have $P\cdot N_i=0$, and the intersection matrix $(N_i\cdot N_j)$ is negative definite. The negative part is fixed. For integral $D$ one has $h^0(X,mD)=h^0(X,\lfloor mP\rfloor)$. For example, if $f:X\to Y$ is a minimal model of a smooth surface with pseudo-effective canonical class, $K_X=f^*K_Y+E$ is such a decomposition.
+
+## The fixed part in higher dimension
+
+::: {#def-26-9-0}
+## Divisorial Zariski decomposition
+Let $X/S$ be projective and $\mathbb Q$-factorial, $D$ pseudo-effective over $S$ and $H$ relatively ample. For $t>0$ put
+$$
+N_t=\inf\{D'\ge0\mid D'\equiv_S D+tH\}.
+$$
+The infimum is taken coefficient by coefficient. The set is nonempty since $D+tH$ is big.
+
+If $0<t'\le t$, take an effective representative of $D+t'H$ and add an effective representative of $(t-t')H$ avoiding a prescribed prime $E$. One may use a general member of a sufficiently divisible free linear system for a rational ample class, then take positive linear combinations. Taking infima at $E$ gives $N_t\le N_{t'}$.
+
+When the limit exists as a divisor, write
+$$
+N_\sigma(D/S)=\lim_{t\downarrow0}N_t,\qquad
+P_\sigma(D/S)=D-N_\sigma(D/S).
+$$
+This is the **Nakayama–Zariski decomposition** $D=P+N$.
+:::
+
+::: {#rem-26-9-1}
+## Existence of the limit
+The notes single out two sufficient cases.
+
+1. $D\equiv_S M$ for some effective divisor $M$. Here $M$ bounds the fixed parts from above.
+2. For each prime $N_i$ with positive limiting coefficient, $\operatorname{codim}_S f(N_i)\le1$. This includes the case where $S$ is a point.
+:::
+
+::: {#lem-26-9-2}
+## Properties of the two parts
+Whenever the relative decomposition exists, the number of prime components of $N$ is at most $\rho(X/S)$, the class of $P$ is pseudo-effective, and both parts are independent of the ample perturbation $H$.
+:::
+
+::: {#rem-26-9-3}
+## Why perturb by an ample class?
+For an effective divisor the linear system $|D|$ separates fixed components from the part that moves. Numerically one first replaces $|D|$ by all effective $D'\equiv_S D$. This set can be empty for a pseudo-effective divisor on the boundary. The classes $D+tH$ have effective representatives for every $t>0$.
+
+There is a second reason for the perturbation. Blow up nine very general points of a smooth plane cubic $C$, and let $\widetilde C$ be the strict transform. It is nef with $\widetilde C^2=0$, yet $|m\widetilde C|=\{m\widetilde C\}$ for all $m>0$ when the degree-zero normal bundle is non-torsion. Adding any positive ample perturbation gives an ample class. Thus the numerical fixed part vanishes even though the original linear systems do not move.
+:::
+
+::: {#def-26-9-4}
+## Movable cone
+The closed movable cone consists of classes with zero divisorial fixed part,
+$$
+\overline{\operatorname{Mov}}(X/S)
+=\{[D]\mid D\text{ pseudo-effective},\ N_\sigma(D/S)=0\}.
+$$
+It is a closed convex cone with
+$$
+\operatorname{Nef}(X/S)\subseteq
+\overline{\operatorname{Mov}}(X/S)\subseteq
+\overline{\operatorname{Eff}}(X/S).
+$$
+A birational map $\alpha:X\dashrightarrow Y$ over $S$ between normal $\mathbb Q$-factorial varieties, projective over $S$ and isomorphic in codimension one, identifies the movable cones by strict transform.
+:::
+
+::: {.proof}
+For convexity, positive scaling commutes with taking the fixed part. For $0<s<t$ the sum of effective representatives of $D_1+sH$ and $D_2+(t-s)H$ represents $D_1+D_2+tH$. Thus
+$$
+N_t(D_1+D_2)\le N_s(D_1)+N_{t-s}(D_2).
+$$
+Take $s=t/2$ and let $t$ decrease to zero. For closedness, if movable classes converge to $D$, then for each $t>0$ one may write $D+tH$ as a nearby movable class plus an ample class. This gives $N_t(D)=0$.
+:::
+
+::: {#thm-26-9-5}
+## Minimal models and the negative part
+Suppose $(X,B)$ is $\mathbb Q$-factorial DLT and $\alpha:X\dashrightarrow X'$ is a minimal model with $B'=\alpha_*B$. On any common resolution $p:W\to X$, $q:W\to X'$ put
+$$
+G=p^*(K_X+B)-q^*(K_{X'}+B').
+$$
+Then the decomposition exists and
+$$
+K_X+B=P+N,\qquad P=p_*q^*(K_{X'}+B'),\qquad N=p_*G.
+$$
+A prime divisor on $X$ is contracted by $\alpha$ precisely when it occurs in $N$.
+
+Conversely, for a $\mathbb Q$-factorial DLT pair, the criterion in the lecture uses a log resolution $f:(Y,C)\to(X,B)$ on which $K_Y+C$ has a Nakayama–Zariski decomposition with nef positive part. Under this hypothesis the pair admits a log minimal model.
+:::
+
+::: {#thm-26-9-6}
+## Nakayama's growth theorem
+Let $X$ be normal, projective and $\mathbb Q$-factorial, and let $D=P+N$ be the decomposition of a pseudo-effective divisor. If $P\not\equiv0$, there exists an ample Cartier divisor $H$ such that
+$$
+\lim_{m\to\infty}h^0(X,\lfloor mD\rfloor+H)=+\infty.
+$$
+:::
+
+::: {#rem-26-9-7}
+## Comparison with the surface decomposition
+On a surface write $N=\sum a_iC_i$ for the classical negative part. Since $P+tH$ is ample, $N_t\le N$. For the opposite bound take
+$$
+D'\equiv D+tH,\qquad D'=\sum b_iC_i+F\ge0,
+$$
+where $F$ contains none of the $C_i$. Intersecting with $C_j$ gives
+$$
+\sum_i b_i(C_i\cdot C_j)\le D'\cdot C_j
+=\sum_i a_i(C_i\cdot C_j)+tH\cdot C_j.
+$$
+Put $M=(C_i\cdot C_j)$ and $h=(H\cdot C_j)_j$. Then $M(b-a)\le th$. A negative definite matrix with nonnegative off-diagonal entries has entrywise nonpositive inverse. Hence
+$$
+b-a\ge tM^{-1}h.
+$$
+After taking the infimum and letting $t\downarrow0$ we get $N_\sigma=N$. In particular the closed movable cone of a smooth projective surface is its nef cone.
+:::
+
+## Numerical dimension
+
+::: {#def-26-9-8}
+## Numerical Iitaka dimension
+For a divisor $D$ on a projective variety, measure the growth of $h^0(X,\lfloor mD\rfloor+H)$ with a fixed ample twist. In the growth convention of the notes, $\nu(X,D)$ is the least nonnegative integer $k$ for which, for each ample Cartier divisor $H$, there is $c_H>0$ with
+$$
+h^0(X,\lfloor mD\rfloor+H)\le c_Hm^k\qquad(m\ge1).
+$$
+Set $\nu=-\infty$ outside the pseudo-effective cone. Indeed, for each fixed $H$ the perturbed classes eventually remain outside the cone, and the sections vanish for $m\gg0$.
+
+The invariant depends on the numerical class. For pseudo-effective $D$, the case $P_\sigma\equiv0$ gives $\nu=0$, whereas @thm-26-9-6 gives $\nu\ge1$ if $P_\sigma\not\equiv0$. In particular
+$$
+\kappa(X,D)\le\nu(X,D)\le\dim X.
+$$
+:::
+
+::: {#prp-26-9-9}
+## Nef and semiample divisors
+1. If $D$ is nef and $H$ ample on an $n$-fold, then
+   $$
+   \nu(X,D)=\max\{k\mid D^k\cdot H^{n-k}>0\}.
+   $$
+2. If $D$ is semiample, then $\nu(X,D)=\kappa(X,D)$.
+3. For a nef $\mathbb Q$-Cartier divisor on a $\mathbb Q$-factorial variety with $\kappa(X,D)=\nu(X,D)\ge0$, finite generation of $R(X,D)$ implies semiampleness.
+:::
+
+## Multiplier and adjoint ideals
+
+::: {#def-26-9-10}
+## Multiplier ideal
+For a pair $(X,B)$ take a log resolution $f:Y\to X$ with $K_Y+C=f^*(K_X+B)$. Define
+$$
+\mathcal J(X,B)=f_*\mathcal O_Y(\lceil-C\rceil).
+$$
+This coherent ideal is independent of the resolution, and
+$$
+R^pf_*\mathcal O_Y(\lceil-C\rceil)=0\qquad(p>0).
+$$
+The quotient $\mathcal O_X/\mathcal J(X,B)$ defines the non-KLT subscheme. Its support is the complement of the KLT locus. In particular $(X,B)$ is KLT exactly when $\mathcal J(X,B)=\mathcal O_X$.
+:::
+
+::: {#thm-26-9-11}
+## Nadel vanishing
+Let $\pi:X\to S$ be projective and $D$ Cartier. If $D-(K_X+B)$ is nef and big over $S$, then
+$$
+R^p\pi_*(\mathcal O_X(D)\otimes\mathcal J(X,B))=0\qquad(p>0).
+$$
+:::
+
+::: {#def-26-9-12}
+## Adjoint ideal
+Let $Z$ be a component of $B$ of coefficient one and $W=f_*^{-1}Z$ its strict transform on a log resolution as above. Put
+$$
+\mathcal J_Z(X,B)=f_*\mathcal O_Y(\lceil-C\rceil+W).
+$$
+The points of $Z$ where $(X,B)$ fails to be PLT form the closed non-PLT locus along $Z$. Its complement in $Z$ is denoted by $\operatorname{PLT}_Z(X,B)$.
+:::
+
+::: {#prp-26-9-13}
+## Local vanishing for the adjoint ideal
+The adjoint ideal is coherent and independent of the resolution. Moreover
+$$
+R^pf_*\mathcal O_Y(\lceil-C\rceil+W)=0\qquad(p>0).
+$$
+The intersection of $Z$ with the support of $\mathcal O_X/\mathcal J_Z(X,B)$ is the non-PLT locus along $Z$. Thus the ideal is trivial near $Z$ exactly when the pair is PLT there.
+:::
+
+::: {#lem-26-9-14}
+## Adjunction
+Assume $Z$ is normal. Set $C_W=(C-W)|_W$, $g=f|_W$ and $B_Z=g_*C_W$. Adjunction gives
+$$
+(K_Y+C)|_W=K_W+C_W,\qquad (K_X+B)|_Z=K_Z+B_Z.
+$$
+Restricting to $W$ and using local vanishing gives
+$$
+0\to\mathcal J(X,B)\to\mathcal J_Z(X,B)
+\to\mathcal J(Z,B_Z)\to0,
+$$
+where the last sheaf is viewed on $X$. In particular $\mathcal J_Z(X,B)\mathcal O_Z=\mathcal J(Z,B_Z)$. The non-PLT locus along $Z$ is the non-KLT locus of $(Z,B_Z)$, so
+$$
+(X,B)\text{ PLT near } Z\quad\Longleftrightarrow\quad (Z,B_Z)\text{ KLT}.
+$$
+:::
+
+## Extension of sections
+
+For both statements let $(X,B)$ be log smooth and PLT, $f:X\to S$ projective with $S$ affine, $Y=\lfloor B\rfloor$ irreducible and $D=m_0(K_X+B)$ integral for $m_0>0$. Assume that for some $m_1>0$ a general member of $|m_1D|$ contains no LC centre of $(X,\lceil B\rceil)$.
+
+::: {#thm-26-9-15}
+## Extension theorem I
+Suppose $B=Y+A+E$ with $A$ an ample $\mathbb Q$-divisor, $E\ge0$ rational and $(X,Y+E)$ PLT. Then the restriction
+$$
+H^0(X,\mathcal O_X(mD))\longrightarrow H^0(Y,\mathcal O_Y(mD|_Y))
+$$
+is surjective for $m>0$.
+:::
+
+::: {#thm-26-9-16}
+## Extension theorem II
+Suppose $K_X+B\sim_{\mathbb Q}A+E$ with $A$ an ample $\mathbb Q$-divisor and $E\ge0$ rational, $Y\not\subseteq\operatorname{Supp}E$. Assume also that $Y$ is vertical, i.e. $f(Y)\ne f(X)$. Then for $m>0$ the same restriction map
+$$
+H^0(X,\mathcal O_X(mD))\longrightarrow H^0(Y,\mathcal O_Y(mD|_Y))
+$$
+is surjective.
+:::

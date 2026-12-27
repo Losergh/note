@@ -59,7 +59,9 @@ website:
       style: docked
       collapse-level: 2
       contents:
-        auto: 26_mmp
+        - href: 26_mmp/index.qmd
+        - auto: "26_mmp/*.[0-9] *.qmd"
+        - auto: "26_mmp/*.[0-9][0-9] *.qmd"
 
     # Future topic sidebars can be added here, e.g.:
     # - id: cft-sidebar

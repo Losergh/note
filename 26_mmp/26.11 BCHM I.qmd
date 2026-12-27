@@ -1,0 +1,241 @@
+---
+title: "26.11 BCHM I"
+subtitle: "Birational Geometry (Chen Jiang, Fall 2026)"
+description: "The induction on dimension, special termination, crepant extraction and nonvanishing."
+date: last-modified
+number-sections: true
+sec: "26.11."
+---
+
+## The seven statements
+
+Throughout, $X$ is normal and $\mathbb Q$-factorial, $X\to S$ is projective and $S$ is quasi-projective. The induction uses two forms of the **BCHM hypotheses**.
+
+- In the **DLT case**, $(X,B)$ is DLT and $B-\lfloor B\rfloor=A+E$, where $A$ is effective and ample over $S$ and $E\ge0$.
+- In the **KLT case**, $(X,B)$ is KLT and $B$ is big over $S$.
+
+Write $n=\dim X$. The subscript on a statement records the dimension in which it is used.
+
+| Symbol | Statement |
+|:---|:---|
+| $\mathrm{Fl}$ | **Flips.** A small negative extremal contraction of a $\mathbb Q$-factorial DLT pair admits a flip. |
+| $\mathrm{PLF}$ | **Prelimiting flips.** The flip exists in the special case where a prime component $Z$ of $\lfloor B\rfloor$ has $-Z$ ample over the contraction target. |
+| $\mathrm{EMM}$ | **Existence of minimal models.** Under the BCHM hypotheses, if $K_X+B$ is pseudo-effective over $S$, then $(X,B)$ has a minimal model over $S$. |
+| $\mathrm{FMM}$ | **Finiteness.** For boundaries in a fixed polytope satisfying the hypotheses, finitely many marked minimal models suffice on the pseudo-effective locus. |
+| $\mathrm{Ter}$ | **Termination with scaling.** Suppose $(X,B)$ and $(X,B+H)$ satisfy the hypotheses and $K_X+B+H$ is nef over $S$. Every MMP with scaling of $H$ terminates. |
+| $\mathrm{SpT}$ | **Special termination.** In the scaled program with $\lfloor B+H\rfloor\ge\lfloor B\rfloor$, all sufficiently late steps are isomorphisms near the transform of $\lfloor B\rfloor$. |
+| $\mathrm{NV}$ | **Numerical nonvanishing.** Under the hypotheses, if $K_X+B$ is pseudo-effective over $S$, there exists $D\ge0$ with $K_X+B\equiv_S D$. |
+
+**Induction on dimension.** The first and fourth implications use adjunction in dimension $n-1$. The others relate statements in dimension $n$. In BCHM 7 the big case of existence enters through BCHM 2.
+
+| Step | Inputs | Output |
+|:---|:---|:---|
+| [BCHM 1](#thm-26-11-4) | $\mathrm{Fl}_{n-1},\ \mathrm{Ter}_{n-1}$ | $\mathrm{SpT}_n$ |
+| [BCHM 2](#thm-26-11-3) | $\mathrm{PLF}_n,\ \mathrm{SpT}_n,\ \mathrm{NV}_n$ | $\mathrm{EMM}_n$ |
+| [BCHM 3](#cor-26-11-8) | $\mathrm{PLF}_n,\ \mathrm{SpT}_n$ | $\mathrm{Fl}_n$ |
+| BCHM 4 | $\mathrm{EMM}_{n-1},\ \mathrm{FMM}_{n-1}$ | $\mathrm{PLF}_n$ |
+| [BCHM 5](#prp-26-11-0) | $\mathrm{EMM}_n$ | $\mathrm{FMM}_n$ |
+| [BCHM 6](#prp-26-11-0) | $\mathrm{FMM}_n$ | $\mathrm{Ter}_n$ |
+| [BCHM 7](#thm-26-11-9) | $\mathrm{PLF}_n,\ \mathrm{SpT}_n$ and existence in the big case | $\mathrm{NV}_n$ |
+
+## Passing between KLT and DLT
+
+::: {#prp-26-11-0}
+## First reductions
+1. Given a DLT boundary as above, there exists a KLT boundary $B'\sim_{\mathbb R,S}B$ satisfying the big-boundary hypothesis. Conversely a big KLT boundary admits the DLT presentation up to relative real linear equivalence.
+2. For a KLT pair the conditions involving a component of $\lfloor B\rfloor$ are vacuous.
+3. Flips imply PL flips, and termination implies special termination. In the KLT setting, existence of minimal models yields flips over a small contraction, and
+   $$
+   \mathrm{EMM}\Longrightarrow\mathrm{FMM}\Longrightarrow\mathrm{Ter}.
+   $$
+:::
+
+::: {.proof}
+Write $T=\lfloor B\rfloor$ and $B=T+A+E$. For $0<t\ll1$ the class $A+tT$ remains ample over $S$. Choose a general effective representative $A_1\sim_{\mathbb R,S}A+tT$ and put
+$$
+B'=(1-t)T+E+A_1.
+$$
+The pair $(X,(1-t)T+E)$ is KLT. On a fixed log resolution choose $A_1$ as a sum of general members with small coefficients, avoiding the centres of the exceptional divisors and meeting the existing support transversely. Then $(X,B')$ is KLT.
+
+Conversely write $B\sim_{\mathbb R,S}A_0+E_0$ by bigness. Take $A=tA_0$ and $E=(1-t)B+tE_0$. For small $t>0$ the pair $(X,E)$ is KLT, and adding a general representative of $A$ gives the desired presentation.
+
+Over a small birational contraction the adjoint divisor is relatively big. A minimal model and the base point free theorem give its canonical model, which realizes the flip. For finiteness and termination, apply [the polyhedral decomposition argument](26.10%20Polyhedral%20Decomposition.qmd#cor-26-10-6). The $i$-th model in a scaled run is a weak minimal model for the boundaries $B+tH$ between consecutive thresholds. Finiteness rules out an infinite sequence of distinct marked models.
+:::
+
+::: {#prp-26-11-1}
+## Equivalence of the two settings
+The DLT presentation is adapted to adjunction. The big-boundary condition is preserved under the birational steps of the program. The statements $\mathrm{Fl}$, $\mathrm{EMM}$, $\mathrm{FMM}$, $\mathrm{Ter}$ and $\mathrm{NV}$ pass between their DLT and KLT versions.
+:::
+
+::: {.proof}
+**Flips.** If $h:X\to Z$ is a small contraction for a DLT pair, set $B'=B-\varepsilon\lfloor B\rfloor$. For small positive $\varepsilon$, $(X,B')$ is KLT and $-(K_X+B')$ is still $h$-ample. Relative Picard number one makes the two negative classes positive multiples of each other. By [persistence of flips](26.7%20MMP%20with%20Scaling.qmd#prp-26-7-0), the flip for $B'$ also works for $B$.
+
+**Nonvanishing and termination.** Numerical nonvanishing depends only on the relative numerical class. For scaling, replace the two endpoint boundaries by KLT representatives and interpolate. The intersections with each ray and the thresholds stay the same. The contraction and the flip of each chosen ray agree on the two runs.
+
+**Existence.** The KLT statements on existence, finiteness and termination imply termination in the DLT setting by the preceding comparison. For a pseudo-effective log canonical class, [the output criterion](26.10%20Polyhedral%20Decomposition.qmd#lem-26-10-3) then gives a minimal model.
+
+**Finiteness.** For each vertex $B_i$ choose a KLT representative $C_i\sim_{\mathbb R,S}B_i$ as in @prp-26-11-0. Given $B=\sum b_iB_i$, put $C=\sum b_iC_i$ with the same convex coefficients. The comparison below shows that a minimal model for $B$ is also one for $C$. Apply KLT finiteness to the polytope spanned by the $C_i$.
+:::
+
+::: {#lem-26-11-2}
+## Changing a boundary on a minimal model
+Let $\alpha:X\dashrightarrow Y$ be a minimal model of $(X,B)/S$. Suppose $C\equiv_S B$ and $(X,C)$ is a pair of the required type. Then $(Y,\alpha_*C)$ satisfies the same minimal model inequalities for $(X,C)$.
+:::
+
+::: {.proof}
+Choose a common resolution $p:W\to X$, $q:W\to Y$ and form
+$$
+F=(p^*B-q^*\alpha_*B)-(p^*C-q^*\alpha_*C).
+$$
+Here $Y$ is $\mathbb Q$-factorial. The divisor $F$ is $q$-exceptional, since $\alpha$ extracts no divisors. For every $q$-contracted curve $\Gamma$,
+$$
+F\cdot\Gamma=(B-C)\cdot p_*\Gamma=0.
+$$
+Negativity applied to both signs gives $F=0$. Thus the two discrepancy differences agree. Also $q^*(\alpha_*B-\alpha_*C)=p^*(B-C)\equiv_S0$, so $\alpha_*B\equiv_S\alpha_*C$. This preserves nefness.
+:::
+
+## Existence and special termination
+
+::: {#thm-26-11-3}
+## BCHM 2
+Under the KLT hypotheses in dimension $n$, assume $\mathrm{PLF}_n$, $\mathrm{SpT}_n$ and numerical nonvanishing. If $K_X+B$ is pseudo-effective over $S$, then $(X,B)$ admits a minimal model over $S$.
+:::
+
+**Proof strategy.** Introduce an effective auxiliary divisor $C$ and study
+$$
+I=\{s\in[0,1]\mid (X,B+sC)\text{ has a minimal model over }S\}.
+$$
+The argument seeks to move left from every positive $s\in I$ and to construct a weak minimal model at $\inf I$. One must then pass from the weak model to a minimal model by crepant extraction. The notes outline these steps without proving the deformation and limiting arguments.
+
+::: {#thm-26-11-4}
+## BCHM 1
+Assume flips and termination of the MMP with scaling in dimension $n-1$. Under the DLT hypotheses in dimension $n$, special termination holds for the MMP with scaling.
+:::
+
+**Proof strategy.** Start with a given sequence of steps. Special termination concerns a neighbourhood of the integral boundary, so it makes sense even before existence of all flips in dimension $n$ is established.
+
+1. Follow a component $Z$ of $\lfloor B\rfloor$. It is normal by DLT adjunction. In the PLT case $(K_X+B)|_Z=K_Z+B_Z$ gives a KLT pair. In general one also treats the smaller LC strata.
+2. The coefficients of the induced boundaries satisfy the descending chain condition. The argument first reduces to the stage at which the maps $Z_i\dashrightarrow Z_{i+1}$ are isomorphisms in codimension one.
+3. Choose small $\mathbb Q$-factorializations $\widetilde Z_i\to Z_i$. Over the image of $Z_i$ in the contraction target, the next $Z_{i+1}$ is the relative canonical model in the induced diagram. Factor the transition on the $\widetilde Z_i$ by lower-dimensional MMP steps.
+4. Termination in dimension $n-1$ makes these transitions stationary. The ambient sequence then stabilizes near the integral boundary.
+
+## Extracting a divisor
+
+::: {#prp-26-11-5}
+## Weak crepant extraction
+Let $(X,B)/S$ be DLT. Fix a divisorial valuation $P$ centred on $X$ whose centre contains no LC centre. Realize it by a prime $E_P$ on a log resolution $f:Y\to X$, and write
+$$
+K_Y+C=f^*(K_X+B),\qquad 0\le\operatorname{coeff}_{E_P}C<1.
+$$
+Assume $\mathrm{PLF}_n$ and $\mathrm{SpT}_n$. There is a projective birational morphism $g:(X',B')\to(X,B)$ with $(X',B')$ $\mathbb Q$-factorial DLT and
+$$
+K_{X'}+B'=g^*(K_X+B).
+$$
+For $P$ exceptional over $X$, its centre on $X'$ is the only exceptional prime of $g$.
+:::
+
+::: {.proof}
+**Sketch.** Choose a resolution witnessing the DLT condition and carrying $E_P$. Raise the coefficients of all other exceptional primes to one, keeping the prescribed coefficient at $E_P$. Denote the resulting boundary by $C'$. Then
+$$
+K_Y+C'=f^*(K_X+B)+F,\qquad F=C'-C\ge0,
+$$
+where $F$ is exceptional and its support consists of the exceptional primes other than $E_P$.
+
+Choose a general ample divisor $H$ with $K_Y+C'+H$ nef over $X$. For small $t>0$ run the program for $K_Y+C'+tH$ over $X$ with scaling of $(1-t)H$. The initial negative rays satisfy
+$$
+(F+tH)\cdot R<0\quad\Longrightarrow\quad F\cdot R<0.
+$$
+At a positive scaling wall $F+\lambda H$ is trivial on the chosen ray. The same sign argument forces the step to meet a component of $F$ negatively. These components have coefficient one, so the small steps use PL flips. Special termination eventually excludes changes near those components.
+
+By @lem-26-11-6 the fixed part of $F$ over $X$ equals $F$. For sufficiently small $t>0$, every component of $F$ still occurs in the fixed part of $F+tH$. The [minimal model description](26.9%20Divisorial%20Zariski%20Decomposition.qmd#thm-26-9-5) then contracts those components and preserves $E_P$. Write $\alpha:Y\dashrightarrow X'$ for the resulting map. Pushing forward the displayed equality gives $K_{X'}+\alpha_*C'=g^*(K_X+B)$.
+:::
+
+::: {#lem-26-11-6}
+## Negativity lemma II
+Let $f:Y\to X$ be a projective birational morphism of normal varieties.
+
+1. If $D$ is $\mathbb R$-Cartier, $f_*D\ge0$ and $-D$ is nef over $X$, then $D\ge0$.
+2. If $F$ is effective, $\mathbb R$-Cartier and $f$-exceptional, then
+   $$
+   N_\sigma(F/X)=F,\qquad P_\sigma(F/X)=0.
+   $$
+:::
+
+::: {.proof}
+For (1), pull back to a resolution and push the result down, so we may work on a smooth variety. Write $D=D^+-D^-$ with no common components. Since $f_*D\ge0$, the negative part is exceptional. If it is nonzero, the exceptional divisor argument gives a contracted curve $\Gamma$ with $D^-\cdot\Gamma<0$ and $\Gamma\not\subseteq\operatorname{Supp}D^+$. Then $D\cdot\Gamma>0$, contradicting the nefness of $-D$.
+
+For (2), take $H$ relatively ample and $G\ge0$ with $G\equiv_X-H$, possible over a birational base. If $D_t\ge0$ and $D_t\equiv_X F+tH$, then
+$$
+D_t+tG-F\equiv_X0,\qquad f_*(D_t+tG-F)\ge0.
+$$
+Part (1) gives $D_t\ge F-tG$. Taking coefficientwise infima gives $N_t\ge F-tG$. Moving an ample representative gives $N_t\le F$. Let $t$ decrease to zero and use [the definition of the fixed part](26.9%20Divisorial%20Zariski%20Decomposition.qmd#def-26-9-0).
+
+For integral Cartier $F$, the corresponding statement about sections is $f_*\mathcal O_Y(mF)=\mathcal O_X$ for $m\ge0$, by normality of $X$.
+:::
+
+::: {#cor-26-11-7}
+## Small factorialization
+Under $\mathrm{SpT}_n$ and $\mathrm{PLF}_n$, a DLT pair admits a small crepant $\mathbb Q$-factorialization. In the extraction argument omit the distinguished valuation $P$. All exceptional primes on the resolution then belong to the fixed part.
+:::
+
+::: {#cor-26-11-8}
+## BCHM 3
+Assume $\mathrm{PLF}_n$ and $\mathrm{SpT}_n$. A negative small extremal contraction $h:X\to Y$ in the KLT setting admits a flip.
+:::
+
+::: {.proof}
+Perturb to a rational boundary negative on the same ray. Work over $Y$. Since $h$ is birational, the adjoint divisor is big over $Y$, so the required nonvanishing holds there. By @thm-26-11-3 take a minimal model $X\dashrightarrow X'$ over $Y$.
+
+Every prime on $X$ maps to a divisor on $Y$ by smallness, so none can be contracted on the way to $X'$. The nef and relatively big divisor $K_{X'}+B'$ is semiample by the base point free theorem. Its canonical model $X^+\to Y$ is also small, since every prime under consideration still dominates a divisor on $Y$. The transform $K_{X^+}+B^+$ is ample over $Y$. This gives the [flip](26.6%20Flips.qmd#def-26-6-3), and persistence returns us to the original boundary.
+:::
+
+## Nonvanishing and abundance
+
+::: {#thm-26-11-9}
+## BCHM 7
+In the KLT big-boundary setting, assume $\mathrm{SpT}_n$ and $\mathrm{PLF}_n$. For $K_X+B$ pseudo-effective over $S$, the desired conclusion is
+$$
+K_X+B\sim_{\mathbb R,S}D\qquad\text{for some }D\ge0.
+$$
+This is stronger than numerical nonvanishing.
+:::
+
+**Proof strategy.** The following are the reductions recorded in the lecture.
+
+1. Reduce to the absolute case and then to a log smooth KLT pair with big boundary. On a log resolution $f:Y\to X$ write $K_Y+C^+-C^-=f^*(K_X+B)$. If $K_Y+C^+\sim_{\mathbb R}D$ with $D\ge0$, then $C^-$ is exceptional and $K_X+B\sim_{\mathbb R}f_*D$.
+2. Pass to a PLT setting $B=A+E+Z$ with $Z=\lfloor B\rfloor$ prime. The aim is to produce sections along $Z$ and extend them.
+3. Vary the boundary $B_v$ in a rational polytope. On a fixed model $\alpha:X\dashrightarrow Y$ the transforms $C_v=\alpha_*B_v$ again form a rational polytope. At its rational vertices use base point freeness for the appropriate nef adjoint divisors. Since the set of vertices is finite one can choose a common multiple.
+4. Shrink the polytope to preserve the KLT conditions needed for vanishing. Lift sections for the rational boundaries, then take convex combinations of their effective representatives. The lifting argument uses the [extension results of §26.9](26.9%20Divisorial%20Zariski%20Decomposition.qmd#thm-26-9-15).
+
+::: {#rem-26-11-10}
+## Abundance
+For an LC pair with rational boundary the abundance conjecture predicts that $K_X+B$ nef over $S$ implies $K_X+B$ semiample over $S$. The resulting contraction gives the canonical model in the terminology of these notes.
+
+In the absolute nef case the numerical formulation compares the two dimensions
+$$
+\kappa(X,K_X+B)=\nu(X,K_X+B).
+$$
+Asking for this equality for all pseudo-effective log canonical classes is stronger. Nonvanishing addresses the first issue, namely the existence of an effective representative. For rational boundaries this gives $\kappa\ge0$ in the absolute case.
+:::
+
+::: {#prp-26-11-11}
+## Effectivity on a minimal model
+Under $\mathrm{SpT}_n$ and $\mathrm{PLF}_n$, for a KLT pair with big boundary,
+$$
+K_X+B\in\overline{\operatorname{Eff}}(X/S)
+\quad\Longleftrightarrow\quad
+K_X+B\sim_{\mathbb R,S}D\text{ for some }D\ge0.
+$$
+:::
+
+::: {.proof}
+The reverse implication is immediate. For the forward direction use numerical nonvanishing and @thm-26-11-3 to take a minimal model $\alpha:(X,B)\dashrightarrow(Y,C)$. The divisor $K_Y+C$ is nef and $C$ is big. Write $C\sim_{\mathbb R,S}A+E$ with $A$ ample and $E\ge0$. For small $\varepsilon>0$ put $\Delta=(1-\varepsilon)C+\varepsilon E$. Then $(Y,\Delta)$ is KLT and
+$$
+(K_Y+C)-(K_Y+\Delta)\sim_{\mathbb R,S}\varepsilon A.
+$$
+By [base point freeness for real divisors](26.5%20Cone%20Theorem.qmd#cor-bpf-r-div), $K_Y+C$ is semiample over $S$. Choose $D_Y\ge0$ in its relative real linear equivalence class. On a common resolution $p:W\to X$, $q:W\to Y$ we have
+$$
+p^*(K_X+B)=q^*(K_Y+C)+G\sim_{\mathbb R,S}q^*D_Y+G,\qquad G\ge0.
+$$
+Pushing down gives $D=p_*(q^*D_Y+G)\ge0$ as required.
+:::

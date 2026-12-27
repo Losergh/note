@@ -1,0 +1,201 @@
+---
+title: "26.6 Flips"
+subtitle: "Birational Geometry (Chen Jiang, Fall 2026)"
+description: "Extremal contractions, the flip algebra, and uniqueness of models."
+date: last-modified
+number-sections: true
+sec: "26.6."
+---
+
+Let $X\to S$ be projective with $S$ quasi-projective. Unless otherwise stated, an extremal ray $R$ is a $(K_X+B)$-negative extremal ray of $\overline{\operatorname{NE}}(X/S)$.
+
+For a resolution $f:Y\to X$ we write $K_Y+C=f^*(K_X+B)$. In the opposite direction, after a birational contraction $h:X\to Y$, the boundary on $Y$ is $C=h_*B$. What happens to the canonical divisor under this operation?
+
+## Extremal contractions
+
+::: {#thm-26-6-0}
+## Divisorial contractions
+Let $(X,B)$ be a $\mathbb Q$-factorial DLT pair. Suppose the contraction $h:X\to Y$ of $R$ is birational and its exceptional locus has codimension one. Set $C=h_*B$.
+
+1. $-(K_X+B)$ is $h$-ample.
+2. $\rho(X/Y)=1$ and $\rho(X/S)=\rho(Y/S)+1$.
+3. $\operatorname{Exc}(h)$ is a single prime divisor $E$, and $-E$ is $h$-ample.
+4. $Y$ is $\mathbb Q$-factorial. The contraction preserves LC, DLT and KLT singularities of the pair, as applicable.
+5. For some $e>0$,
+   $$
+   K_X+B=h^*(K_Y+C)+eE.
+   $$
+:::
+
+::: {.proof}
+The first two assertions follow from the [contraction theorem](26.5%20Cone%20Theorem.qmd#thm-contraction). Choose an exceptional prime $E$. It is $\mathbb Q$-Cartier. By the [negativity lemma](26.2%20Vanishing.qmd#prp-26-2-2) there is a contracted curve $\Gamma\subset E$ with $E\cdot\Gamma<0$. All contracted curves span the same ray, so $-E$ is relatively ample. A contracted curve passing through a point outside $E$ would have nonnegative intersection with $E$. This proves (3).
+
+For a prime Weil divisor $F$ on $Y$, write $\widetilde F$ for its strict transform. Choose $r\in\mathbb Q$ so that $\widetilde F+rE\equiv_Y0$. A sufficiently divisible multiple descends to a Cartier divisor on $Y$ by the contraction theorem. Pushing forward shows that a multiple of $F$ is Cartier.
+
+Now $K_Y+C$ is $\mathbb R$-Cartier. The difference of the two sides of the pullback formula is supported on $E$, and intersection with $\Gamma$ gives $e>0$. On a common resolution the boundary obtained by pulling back $K_Y+C$ is the one for $K_X+B$ minus the pullback of $eE$. Thus discrepancies do not decrease, and they increase over $E$. This gives the assertion on singularities.
+:::
+
+::: {#def-26-6-1}
+## Three types of contractions
+Suppose $K_X+B$ is not nef over $S$. The cone theorem supplies a negative extremal ray. Exactly one of the following occurs for its contraction $h:X\to Y$.
+
+| Type | Geometry of $h$ |
+|:---|:---|
+| Divisorial contraction | Birational, with a prime exceptional divisor |
+| Small contraction | Birational, with $\operatorname{codim}_X\operatorname{Exc}(h)\ge2$ |
+| Mori fibre space | $\dim Y<\dim X$ |
+
+Indeed, if the dimensions agree, the generic fibre is zero-dimensional. Since $h_*\mathcal O_X=\mathcal O_Y$, Stein factorization gives birationality. In codimension one the preceding theorem applies.
+:::
+
+::: {#prp-26-6-2}
+## The base of a Mori fibre space
+For a Mori fibre space $h:X\to Y$ as above, $Y$ is $\mathbb Q$-factorial.
+:::
+
+::: {.proof}
+For a prime divisor $E\subset Y$, choose a prime divisor $D\subset X$ dominating $E$. Take a curve in a fibre over $Y\setminus E$. Its intersection with $D$ is zero, so $\rho(X/Y)=1$ implies $D\equiv_Y0$. By descent there are a Cartier divisor $L$ on $Y$, an integer $d>0$ and a rational function $g$ with
+$$
+dD=h^*L+\operatorname{div}_X(g).
+$$
+The restriction of $g$ to the generic fibre has neither zeros nor poles. By normality and $h_*\mathcal O_X=\mathcal O_Y$ it belongs to $K(Y)^*$. Consequently $L+\operatorname{div}_Y(g)$ is Cartier and pulls back to $dD$. Its only component is $E$, so a positive multiple of $E$ is Cartier.
+:::
+
+## Small contractions and flips
+
+::: {#def-26-6-3}
+## Flip
+Suppose $h:X\to Y$ is small. If $K_Y+h_*B$ were $\mathbb R$-Cartier, its pullback would agree with $K_X+B$ in codimension one, hence everywhere. This contradicts negativity on $R$.
+
+A **flip** replaces $h$ by a small projective birational morphism $h^+:X^+\to Y$ from a normal variety, with $B^+=\phi_*B$ and $K_{X^+}+B^+$ $\mathbb R$-Cartier and $h^+$-ample.
+$$
+\begin{array}{ccc}
+(X,B)&\overset{\phi}{\dashrightarrow}&(X^+,B^+)\\
+{\scriptstyle h}\searrow &&\swarrow{\scriptstyle h^+}\\
+&Y&
+\end{array}
+$$
+The map $\phi$ is an isomorphism in codimension one. The sign of the relative log canonical class changes across the flip.
+:::
+
+::: {#lem-26-6-4}
+## Factoriality after a flip
+If $(X,B)$ is $\mathbb Q$-factorial DLT and its flip exists, then $X^+$ is $\mathbb Q$-factorial.
+:::
+
+::: {.proof}
+Let $F^+$ be prime on $X^+$ and $F$ its transform on $X$. Choose $r\in\mathbb R$ with $F+r(K_X+B)\equiv_Y0$. By descent this divisor is $\mathbb R$-linearly equivalent over $Y$ to zero. Transforming the relation in codimension one gives
+$$
+F^+\sim_{\mathbb R,Y}-r(K_{X^+}+B^+).
+$$
+Thus $F^+$ is $\mathbb R$-Cartier. An integral Weil divisor which is $\mathbb R$-Cartier is $\mathbb Q$-Cartier, by solving the local linear relations over $\mathbb Q$.
+:::
+
+::: {#prp-26-6-5}
+## Finite generation and existence of a flip
+Suppose in addition that $B$ is rational. The flip of $h$ exists if and only if the relative algebra
+$$
+R(X/Y,K_X+B)=
+\bigoplus_{m\ge0}h_*\mathcal O_X(\lfloor m(K_X+B)\rfloor)
+$$
+is finitely generated over $\mathcal O_Y$. In that case
+$$
+X^+\cong\operatorname{Proj}_Y R(X/Y,K_X+B),
+$$
+so the flip is unique over $Y$.
+:::
+
+::: {.proof}
+**From a flip to the algebra.** On the common open set the two log canonical divisors agree. Sections of divisorial sheaves on normal varieties extend across codimension two. Thus the graded pieces agree with those for $K_{X^+}+B^+$. Relative ampleness gives finite generation and recovers $X^+$ by relative Proj.
+
+**From the algebra to a flip.** Take the relative Proj and pass to a sufficiently divisible Veronese subalgebra. Write $H$ for its relatively ample Cartier divisor. For $m\gg0$ and a fixed divisible $r$ we have
+$$
+h^+_*\mathcal O_{X^+}(mH)=h_*\mathcal O_X(mr(K_X+B)).
+$$
+The right side is reflexive since $h$ is small. The divisorial algebra is normal, and the construction agrees with $X$ where $h$ is an isomorphism.
+
+If a prime $F$ were exceptional for $h^+$, consider
+$$
+0\to\mathcal O_{X^+}(mH)\to\mathcal O_{X^+}(mH+F)
+\to\mathcal F(mH)\to0,
+$$
+where $\mathcal F=\mathcal O_{X^+}(F)/\mathcal O_{X^+}$ is nonzero. For $m\gg0$ relative Serre vanishing gives exactness after pushforward, and $\mathcal F(mH)$ is relatively generated. Yet the first two pushforwards agree because the first is reflexive and the second adds sections only over a set of codimension at least two. This forces $h^+_*\mathcal F(mH)=0$, a contradiction.
+
+It follows that $h^+$ is small. On the common open set $r(K_{X^+}+B^+)$ corresponds to $H$, so the equality of divisor classes extends across codimension two. This gives the required ampleness.
+:::
+
+::: {#prp-26-6-6}
+## Change of discrepancies
+Let $X\dashrightarrow X'$ be a divisorial contraction or a flip, with boundary $B'$ the pushforward. On a common resolution $p:W\to X$, $q:W\to X'$ write
+$$
+p^*(K_X+B)=K_W+C,\qquad q^*(K_{X'}+B')=K_W+C'.
+$$
+Then $C-C'\ge0$ and
+$$
+\operatorname{Supp}(C-C')=p^{-1}(\operatorname{Exc}(h)).
+$$
+In the boundary convention the coefficients decrease. Equivalently, the discrepancies $a(E,X,B)=-\operatorname{coeff}_E C$ increase over the exceptional locus. In particular the step preserves the indicated LC, DLT or KLT condition.
+:::
+
+## Outputs of the program
+
+::: {#rem-26-6-7}
+## The MMP
+Start with a $\mathbb Q$-factorial DLT pair $(X,B)/S$.
+
+1. If $K_X+B$ is nef over $S$, stop with a minimal model.
+2. Otherwise contract a negative extremal ray. If the dimension drops, stop with a Mori fibre space.
+3. In the divisorial case replace $(X,B)$ by $(Y,h_*B)$. In the small case pass to $(X^+,B^+)$. Return to step 1.
+
+Divisorial contractions lower the relative Picard number. For flips the two remaining questions are **existence** and **termination**.
+
+![The two stopping cases of the minimal model program.](figures/mmp-steps.png){width=760 fig-align="center"}
+:::
+
+::: {#def-26-6-8}
+## Minimal and canonical models
+A birational map $\alpha:(X,B)\dashrightarrow(X',B')$ over $S$ between $\mathbb Q$-factorial DLT pairs is a **minimal model** if the following hold.
+
+1. $\alpha$ extracts no divisor and $B'=\alpha_*B$.
+2. On a common resolution as above,
+   $$
+   D=p^*(K_X+B)-q^*(K_{X'}+B')\ge0,
+   $$
+   and every strict transform of a divisor contracted by $\alpha$ occurs in $D$.
+3. $K_{X'}+B'$ is nef over $S$.
+
+If there is a contraction $u:X'\to Z$ with $K_{X'}+B'\sim_{\mathbb R,S}u^*H$ for an $S$-ample divisor $H$ on $Z$, we call $Z$ the **canonical model** in these notes. For rational boundary one can take $H$ rational and recover $Z$ as the relative Proj of the log canonical ring.
+:::
+
+::: {#prp-26-6-9}
+## Comparison of models
+With the notation above, $D$ is $q$-exceptional. Its pushforward $p_*D$ is supported precisely on the divisors contracted by $\alpha$.
+
+If $\alpha_i:X\dashrightarrow X_i$ are two minimal models with boundaries $B_i$, then $X_1\dashrightarrow X_2$ is an isomorphism in codimension one and on a common resolution
+$$
+q_1^*(K_{X_1}+B_1)=q_2^*(K_{X_2}+B_2).
+$$
+Their canonical models, when defined, are isomorphic over $S$ compatibly with the maps from $X$.
+:::
+
+::: {.proof}
+Since $\alpha$ extracts no divisor, the exceptional divisor groups fit into
+$$
+0\longrightarrow\ker p_*\longrightarrow\ker q_*
+\xrightarrow{p_*}\ker\alpha_*\longrightarrow0.
+$$
+Pushing $D$ to $X'$ gives zero. The strict inequality in the definition gives the support statement.
+
+On a resolution dominating both models put $L_i=q_i^*(K_{X_i}+B_i)$ and $G_i=p^*(K_X+B)-L_i$. Then $G_i$ is effective and $q_i$-exceptional. Write
+$$
+G_1-G_2=L_2-L_1=E^+-E^-
+$$
+with no common components. The positive part is $q_1$-exceptional. If it is nonzero, negativity gives a $q_1$-contracted curve $\Gamma$ in its support, outside $\operatorname{Supp}E^-$ at the generic point, with $E^+\cdot\Gamma<0$. But $(L_2-L_1)\cdot\Gamma\ge0$. Interchanging the indices gives $E^-=0$ as well.
+
+Thus $G_1=G_2$. Their pushforwards to $X$ show that the two maps contract exactly the same divisors. Finally, if $L_i=(u_iq_i)^*H_i$ with $H_i$ relatively ample, the two contractions from the resolution contract exactly the same curves. They factor through one another.
+:::
+
+::: {#rem-26-6-10}
+## Uniqueness
+A minimal model is unique in codimension one. The canonical model is unique up to compatible isomorphism. If the MMP ends with a nef log canonical divisor, adding the pullback differences from @prp-26-6-6 gives the minimal model inequalities. For an actual run, the support records the loci changed by the successive steps.
+:::

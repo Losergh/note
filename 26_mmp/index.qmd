@@ -10,6 +10,24 @@ format:
     toc-depth: 3
 ---
 
+## Lecture notes
+
+The first six lectures build the tools for contracting a negative extremal ray. The later lectures follow the resulting birational maps, study how the model changes with the boundary, and introduce the induction in BCHM.
+
+| Lecture | Main question |
+|:---|:---|
+| [26.0 Introduction](<26.0 Introduction.qmd>) | What replaces the contraction of a $(-1)$-curve in higher dimension? |
+| [26.1 Divisors](<26.1 Divisors.qmd>) | How do linear systems and positivity behave under birational maps? |
+| [26.2 Vanishing](<26.2 Vanishing.qmd>) | Which positivity hypotheses force higher direct images to vanish? |
+| [26.3 KLT](<26.3 KLT.qmd>) | How do singularities of pairs behave under adjunction? |
+| [26.4 Base Point Free Theorem](<26.4 BPF Theorem.qmd>) | When does a nef divisor define a morphism? |
+| [26.5 Cone Theorem](<26.5 Cone Theorem.qmd>) | Which rays of the cone of curves can we contract? |
+| [26.6 Flips](<26.6 Flips.qmd>) | How can the program continue after a small contraction? |
+| [26.7 MMP with Scaling](<26.7 MMP with Scaling.qmd>) | How does a nef threshold select the next extremal ray? |
+| [26.9 Divisorial Zariski Decomposition](<26.9 Divisorial Zariski Decomposition.qmd>) | Which divisors disappear on a minimal model? |
+| [26.10 Polyhedral Decomposition](<26.10 Polyhedral Decomposition.qmd>) | How does the model vary as the boundary moves through a polytope? |
+| [26.11 BCHM I](<26.11 BCHM I.qmd>) | How do flips, special termination and nonvanishing enter the induction? |
+
 ## Chapter Overview
 
 This chapter covers the foundations of modern higher-dimensional birational geometry and the Minimal Model Program (MMP). The central theme is the **classification of algebraic varieties up to birational equivalence**, developing the theory from classical surface classification to modern singularities of pairs and vanishing theorems.

@@ -1,0 +1,185 @@
+---
+title: "26.10 Polyhedral Decomposition"
+subtitle: "Birational Geometry (Chen Jiang, Fall 2026)"
+description: "Nef polytopes, geography of models, termination and crepant blowups."
+date: last-modified
+number-sections: true
+sec: "26.10."
+---
+
+## Rational polytopes and nef thresholds
+
+::: {#def-26-10-0}
+## Polytope
+A polytope is the convex hull of finitely many points, equivalently a bounded intersection of finitely many closed half-spaces in a finite-dimensional affine space. It is **rational** if the points, or equivalently the defining inequalities, can be taken rational. Thus
+$$
+\mathcal P=\operatorname{Conv}(B_1,\ldots,B_m)
+=\left\{\sum_i a_i B_i\ \middle|\ a_i\ge0,\ \sum_i a_i=1\right\}.
+$$
+We work inside the real span of finitely many prime divisors on $X$. To transfer a property from rational to real boundaries, one seeks a rational polytope containing the given boundary on which the relevant geometry is controlled by the vertices.
+:::
+
+::: {#thm-26-10-1}
+## The nef polytope
+Let $X$ be $\mathbb Q$-factorial and projective over $S$. Suppose $\mathcal P$ is a rational polytope of boundaries for which every $(X,B)$ is LC. Then
+$$
+\mathcal N=\{B\in\mathcal P\mid K_X+B\text{ is nef over }S\}
+$$
+is a rational polytope if nonempty.
+:::
+
+::: {.proof}
+**Idea of the proof.** Consider the extremal rays $R_j$ negative for at least one $K_X+B$ with $B\in\mathcal P$. Each such ray is negative at a vertex, since
+$$
+(K_X+B)\cdot R_j=\sum_i a_i(K_X+B_i)\cdot R_j.
+$$
+Choose a rational curve $C_j$ spanning $R_j$. The wall
+$$
+H_j=\{B\mid (K_X+B)\cdot C_j=0\}
+$$
+is rational, because the intersections with the rational vertices are rational. We have $\mathcal N=\mathcal P\cap\bigcap_j H_j^+$, with the positive half-space defined by nonnegative intersection.
+
+![The shaded nef region inside the boundary polytope is cut out by extremal rays.](figures/nef-polytope.png){width=318 fig-align="center"}
+
+The issue is finiteness. The length bound for extremal rays controls negative intersections, and the Cartier indices of the vertices give bounded denominators. In the local argument one uses these bounds to retain finitely many relevant inequalities near a nef point. On the boundary one restricts to proper rational faces and argues by induction on dimension. Compactness then gives the finite description. The lecture sketches this reduction and leaves the length-bound argument implicit.
+:::
+
+::: {#cor-26-10-2}
+## Supporting ray for scaling
+Suppose $(X,B)$ and $(X,B')$ are LC, $K_X+B'$ is nef over $S$ and $K_X+B$ is not. Write
+$$
+B_t=(1-t)B+tB',\qquad
+t_0=\min\{t\in[0,1]\mid K_X+B_t\text{ is nef over }S\}.
+$$
+There is a $(K_X+B)$-negative extremal ray $R$ with $(K_X+B_{t_0})\cdot R=0$.
+:::
+
+::: {.proof}
+Put both boundaries in the rational polytope of LC boundaries supported on the union of their components. On a fixed log resolution, the coefficients of the log pullback are rational affine functions of the boundary coefficients. The LC condition imposes finitely many inequalities of the form $c_i\le1$.
+
+For each negative ray $R_j$ let $t_j$ be the zero of $(K_X+B_t)\cdot R_j$. Nefness on this segment is equivalent to $t\ge\sup_j t_j$. If the supremum were never attained, the relevant walls would approach the threshold from below. The local finite-inequality argument in @thm-26-10-1 gives a maximum among the defining rays. This is the ray required in [the scaled MMP](26.7%20MMP%20with%20Scaling.qmd#lem-26-7-5).
+:::
+
+## Models in families of boundaries
+
+::: {#lem-26-10-3}
+## Which output occurs?
+Suppose an MMP for a $\mathbb Q$-factorial $\overline{\mathrm{KLT}}$ pair terminates. Its output is a minimal model if and only if $K_X+B$ is pseudo-effective over $S$.
+:::
+
+::: {.proof}
+Across a divisorial contraction or flip take a common resolution $p:W\to X$, $q:W\to X'$. The comparison formula reads
+$$
+p^*(K_X+B)=q^*(K_{X'}+B')+G,\qquad G\ge0,\quad q_*G=0.
+$$
+Push forward by $q$ for one implication and by $p$ for the converse. Pseudo-effectivity is therefore unchanged.
+
+On a Mori fibre space the contracted curves cover the variety. For an effective divisor choose a point outside its support and a contracted curve through that point. Its intersection with the divisor is nonnegative. All such curves span the same ray, so every limit of effective classes is nonnegative there. This excludes the log canonical class. On a minimal model the log canonical divisor is nef, hence pseudo-effective.
+:::
+
+::: {#def-26-10-4}
+## Weak minimal, minimal and canonical models
+Let $(X,B)$ be a pair, with $B$ a real boundary and $K_X+B$ $\mathbb R$-Cartier. Let $\alpha:X\dashrightarrow Y$ be a birational contraction over $S$ and $C=\alpha_*B$. Suppose $K_Y+C$ is nef over $S$. On a common resolution $p:W\to X$, $q:W\to Y$ write
+$$
+G=p^*(K_X+B)-q^*(K_Y+C).
+$$
+
+- A **weak minimal model** requires $G\ge0$.
+- A **minimal model** additionally requires $\operatorname{Supp}p_*G$ to be the divisorial part of $\operatorname{Exc}(\alpha)$. Thus every contracted divisor contributes strictly.
+- If $g:Y\to Z$ is a contraction and $K_Y+C\sim_{\mathbb R,S}g^*H$ for an $S$-ample divisor $H$, the induced map $X\dashrightarrow Z$ gives the **canonical model**.
+
+We keep the relevant singularity conditions on the transformed pair.
+:::
+
+For the two decomposition theorems let $X$ be normal, $\mathbb Q$-factorial and projective over $S$. Fix a polytope $\mathcal P'$ of $\overline{\mathrm{KLT}}$ boundaries and set
+$$
+\mathcal P=\{B\in\mathcal P'\mid K_X+B\in\overline{\operatorname{Eff}}(X/S)\}.
+$$
+This is closed and convex. The lecture uses two existence hypotheses.
+
+1. Each $B\in\mathcal P$ admits a minimal model $\alpha:X\dashrightarrow Y$ and a canonical model $g:Y\to Z$ over $S$.
+2. For each such $B$ take a polytopal neighbourhood $\mathcal P'_B$ in $\mathcal P'$. Whenever $B'\in\mathcal P'_B$ and $K_Y+\alpha_*B'$ is pseudo-effective over $Z$, require $(Y,\alpha_*B')$ to be LC and admit minimal and canonical models over $Z$.
+
+::: {#thm-26-10-5}
+## Polyhedral decomposition I
+Under these hypotheses there is a finite disjoint decomposition $\mathcal P=\bigsqcup_j\mathcal P_j$ into locally closed sets and rational maps $f_j:X\dashrightarrow Z_j$ over $S$ such that
+
+1. $B\in\mathcal P_j$ exactly when $f_j$ is the canonical model map of $(X,B)$.
+2. Each $\overline{\mathcal P_j}$ is a finite union of polytopes. In particular $\mathcal P$ is a polytope.
+3. If $\mathcal P_i\cap\overline{\mathcal P_j}\ne\varnothing$, there is a contraction $g_{ji}:Z_j\to Z_i$ with $f_i=g_{ji}\circ f_j$.
+4. When $\mathcal P'$ is rational the polytopes in the closures can be taken rational, and $\mathcal P$ is rational.
+
+A piece need not be connected. A nonempty intersection in (3) does not imply $\mathcal P_i\subseteq\overline{\mathcal P_j}$.
+:::
+
+::: {#cor-26-10-6}
+## From existence to termination
+Assume existence of minimal models for KLT pairs with big boundary and pseudo-effective log canonical class.
+
+1. In a polytope of KLT pairs with big boundaries there are finitely many canonical models on the pseudo-effective locus. The finiteness argument also controls the marked $\mathbb Q$-factorial minimal models. Semiampleness on the nef models follows from the base point free theorem with big boundary.
+2. If $(X,B)$ and $(X,B+H)$ are KLT with big boundaries and $K_X+B+H$ is nef over $S$, an MMP with scaling of $H$ terminates.
+:::
+
+::: {.proof}
+For (2), consider $\mathcal P'=[B,B+H]$. Let $X_i$ denote the successive models, with transforms $B_i,H_i$ and nonincreasing thresholds $\lambda_i$. For $\lambda_i\le t\le\lambda_{i-1}$, the divisor $K_{X_i}+B_i+tH_i$ is nef. We claim $X_i$ gives a weak minimal model for $B+tH$.
+
+Take a common resolution of the first $i$ steps, with maps $p_j:W\to X_j$. Write $L_j(t)=K_{X_j}+B_j+tH_j$. The difference telescopes,
+$$
+p_0^*L_0(t)-p_i^*L_i(t)=
+\sum_{j=0}^{i-1}\bigl(p_j^*L_j(t)-p_{j+1}^*L_{j+1}(t)\bigr).
+$$
+For $j<i$ we have $t\le\lambda_j$. The class $L_j(t)$ is nonpositive on the ray of step $j$ and is trivial there at $t=\lambda_j$. In the divisorial case
+$$
+L_j(t)=h_j^*L_{j+1}(t)+a_jE_j,\qquad a_j\ge0,
+$$
+with $a_j>0$ when $t<\lambda_j$. In the flipping case the difference is exceptional over the next model and anti-nef there. Negativity makes each summand effective. This proves the claim, including the possibility of equality at a wall.
+
+Finiteness of the possible marked models then rules out an infinite sequence. Indeed a divisorial contraction lowers the Picard number and a flip strictly improves some discrepancies for the original boundary. A marked model cannot recur.
+:::
+
+::: {#thm-26-10-7}
+## Polyhedral decomposition II
+With the same hypotheses and notation as in @thm-26-10-5, there is a finite refinement
+$$
+\mathcal P_j=\bigsqcup_{k=1}^{t_j}\mathcal Q_{jk}.
+$$
+For a fixed birational contraction $\alpha:X\dashrightarrow Y$ giving a minimal model for some boundary in $\mathcal P$, set
+$$
+\mathcal Q(\alpha)=\{B\in\mathcal P\mid\alpha\text{ is a minimal model of }(X,B)/S\}.
+$$
+Writing $\mathcal Q=\mathcal Q(\alpha)$, we have the following properties.
+
+1. $\mathcal Q$ is locally closed and $\overline{\mathcal Q}$ is a polytope.
+2. There is a unique $j$ with $\operatorname{relint}\mathcal Q\subseteq\mathcal P_j$, and $\mathcal Q\subseteq\overline{\mathcal P_j}$.
+3. Each nonempty $\mathcal Q\cap\mathcal P_j$ is a piece $\mathcal Q_{jk}$.
+4. Each $\overline{\mathcal Q_{jk}}$ is a polytope.
+5. Every $\mathcal Q$ is a union of pieces of this finite refinement. There are finitely many such loci, so one may choose finitely many maps $X\dashrightarrow Y_\ell$ that supply a minimal model for every $B\in\mathcal P$.
+:::
+
+## Crepant blowups
+
+::: {#cor-26-10-8}
+## Maximal crepant blowups
+A **crepant blowup** of a KLT pair $(X,B)$ is a projective birational morphism $g:(Y,C)\to(X,B)$ with $Y$ $\mathbb Q$-factorial, $C\ge0$ and
+$$
+K_Y+C=g^*(K_X+B).
+$$
+It is **maximal** if every further crepant blowup of $(Y,C)$ is an isomorphism. Assuming existence of minimal models for KLT pairs with big boundary, maximal crepant blowups exist and there are only finitely many crepant blowups up to isomorphism over $X$.
+:::
+
+::: {.proof}
+**Construction.** Choose a log resolution $p:\widetilde Y\to X$ sufficiently refined to separate the relevant boundary components. Write
+$$
+K_{\widetilde Y}+\widetilde C=p^*(K_X+B),\qquad
+\widetilde C=C^+-C^-.
+$$
+Take a minimal model of $(\widetilde Y,C^+)$ over $X$. The divisor $K_{\widetilde Y}+C^+$ is numerically equivalent over $X$ to $C^-$. Since $C^-$ is effective and exceptional, the [second negativity lemma](26.11%20BCHM%20I.qmd#lem-26-11-6) identifies it with the relative fixed part. By [the description of the negative part](26.9%20Divisorial%20Zariski%20Decomposition.qmd#thm-26-9-5) the model contracts precisely its components. The remaining boundary gives a crepant morphism $Y\to X$.
+
+**Maximality.** The resolution is chosen so that further exceptional divisors have negative coefficient in the log pullback. A further crepant extraction would require such a coefficient to be nonnegative. A small projective birational morphism onto the $\mathbb Q$-factorial $Y$ must be an isomorphism, as can be seen by pushing forward a relatively ample divisor and pulling it back.
+
+**Finiteness.** Two maximal models agree in codimension one. Choose a basis $D_i$ of $N^1(Y/X)_{\mathbb R}$ and effective representatives $D_i^\pm$ of the classes $\pm D_i$ over $X$. For small $\varepsilon>0$ the polytope
+$$
+\operatorname{Conv}\{C+\varepsilon D_i^+,C+\varepsilon D_i^-\mid 1\le i\le\rho(Y/X)\}
+$$
+consists of KLT boundaries. The transform of a sufficiently small ample class on any other maximal model lies in the translated polytope of classes. That model occurs as a canonical model for the perturbation, so @thm-26-10-5 gives only finitely many possibilities. The remaining crepant models arise by contractions from maximal ones, corresponding to faces of their relative nef cones in this construction.
+:::

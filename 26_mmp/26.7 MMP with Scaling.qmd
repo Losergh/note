@@ -1,0 +1,164 @@
+---
+title: "26.7 MMP with Scaling"
+subtitle: "Birational Geometry (Chen Jiang, Fall 2026)"
+description: "Persistence under flips, nef thresholds, wall crossing and termination."
+date: last-modified
+number-sections: true
+sec: "26.7."
+---
+
+## Changing the boundary
+
+::: {#prp-26-7-0}
+## Persistence of the flip
+Let $(X,B)$ be a $\mathbb Q$-factorial DLT pair and $h:X\to Y$ a small contraction of a negative extremal ray $R$.
+
+1. Suppose $0\le B'\le B$, $B'$ is $\mathbb Q$-Cartier and $(K_X+B')\cdot R<0$. The flip for $B$ exists if and only if $R(X/Y,K_X+B')$ is finitely generated. In that case the same relative Proj gives the flip for $B$.
+2. For a flip $\alpha:X\dashrightarrow X^+$ with $h^+:X^+\to Y$,
+   $$
+   \operatorname{Exc}(\alpha)=\operatorname{Exc}(h),\qquad
+   \operatorname{Exc}(\alpha^{-1})=\operatorname{Exc}(h^+).
+   $$
+   Their images in $Y$ coincide. The transformed pair retains the LC, DLT or KLT condition of the original pair.
+:::
+
+::: {.proof}
+For (1), both negative classes span the same half-line of $N^1(X/Y)_{\mathbb R}$. Under strict transform the relative ample cones on the two sides of the flip are opposite half-lines. Thus a flip for either boundary works for the other. Apply [the finite generation criterion](26.6%20Flips.qmd#prp-26-6-5) to $B'$.
+
+For (2), take a common log resolution $p:W\to X$, $q:W\to X^+$. The difference
+$$
+p^*(K_X+B)-q^*(K_{X^+}+B^+)
+$$
+is effective with support $p^{-1}(\operatorname{Exc}(h))$ by [the discrepancy comparison](26.6%20Flips.qmd#prp-26-6-6). The two models agree away from the exceptional fibres. If $\alpha$ were a local isomorphism at a point of $\operatorname{Exc}(h)$, the two pullbacks would agree over that neighbourhood, contradicting the support equality. The same comparison on the other side gives the second equality. The common open set on the base is the complement of both exceptional images.
+:::
+
+::: {#rem-26-7-1}
+## Termination of flips
+The inverse map $X^+\dashrightarrow X$ is called an **anti-flip**. Over $Y$ the flip gives both a minimal and a canonical model, since $K_{X^+}+B^+$ is relatively ample and no divisor is contracted by $\alpha$.
+
+For a sequence of flips we identify the spaces
+$$
+N^1(X_0/S)_{\mathbb R}\simeq N^1(X_1/S)_{\mathbb R}
+\simeq\cdots\simeq N^1(X_m/S)_{\mathbb R}
+$$
+by strict transform. The nef cones occupy different chambers in this common space. An arbitrary choice of ray need not move along a fixed line. Scaling specifies such a line by choosing an auxiliary divisor $H$.
+:::
+
+::: {#prp-26-7-2}
+## The MMP for $\overline{\mathrm{KLT}}$ pairs
+We use the [convention of §26.3](26.3%20KLT.qmd#def-26-3-5). Here a pair with $\mathbb Q$-Cartier boundary is $\overline{\mathrm{KLT}}$ if it is LC and $(X,0)$ is KLT.
+
+1. A DLT pair with $\mathbb Q$-Cartier boundary is $\overline{\mathrm{KLT}}$.
+2. One can run the extremal steps of the MMP for $\mathbb Q$-factorial $\overline{\mathrm{KLT}}$ pairs, assuming the required flips exist.
+:::
+
+::: {.proof}
+Write $f^*(K_X+B)=K_W+C$ on a log resolution witnessing the DLT condition. Then
+$$
+C-f^*B\le C-f_*^{-1}B<1.
+$$
+Indeed, $f^*B-f_*^{-1}B$ is effective. This proves that $(X,0)$ is KLT.
+
+If $K_X+B$ fails to be nef, choose a curve witnessing negativity. For small $\varepsilon>0$ it remains negative for $K_X+(1-\varepsilon)B$, and the latter pair is KLT. Choose a ray negative for both boundaries using the cone theorem and perturbation. On a divisorial contraction push both boundaries forward. In the small case use @prp-26-7-0. The full boundary remains LC and the perturbed one remains KLT, so the new underlying variety is KLT.
+:::
+
+## The scaled program
+
+::: {#def-26-7-3}
+## Scale
+For a $\mathbb Q$-factorial $\overline{\mathrm{KLT}}$ pair $(X,B)/S$, a **scale** is an effective $\mathbb R$-Cartier divisor $H$ such that $(X,B+H)$ is $\overline{\mathrm{KLT}}$ and $K_X+B+H$ is nef over $S$. One may start with a general effective ample representative.
+:::
+
+::: {#thm-26-7-4}
+## Existence of the scaled MMP
+Assume the necessary flips exist. Start at $(X_0,B_0,H_0)=(X,B,H)$ with $\lambda_{-1}=1$. At stage $i$, if $K_{X_i}+B_i$ is nef over $S$, stop. Otherwise set
+$$
+\lambda_i=\min\{t\ge0\mid K_{X_i}+B_i+tH_i\text{ is nef over }S\}.
+$$
+There is a $(K_{X_i}+B_i)$-negative extremal ray $R_i$ such that
+$$
+(K_{X_i}+B_i+\lambda_i H_i)\cdot R_i=0.
+$$
+Contract $R_i$ and proceed according to the type of contraction.
+
+| Contraction | Next step |
+|:---|:---|
+| Mori fibre space | Stop with the fibre space. |
+| Divisorial $h_i:X_i\to Y_i$ | Take $X_{i+1}=Y_i$ and push forward $B_i,H_i$ by $h_i$. |
+| Small | Flip and take the strict transforms of $B_i,H_i$ on $X_i^+$. |
+
+At every subsequent stage the preceding threshold is still admissible. In particular,
+$$
+1\ge\lambda_0\ge\lambda_1\ge\cdots>0
+$$
+as long as the process continues.
+
+![The scaled program updates the boundary, the scale and the threshold at each step. The supporting ray is given by Lemma 26.7.5.](figures/scaling-steps.png){width=760 fig-align="center"}
+:::
+
+::: {.proof}
+Use the following lemma to choose $R_i$, rescaling by $\lambda_{i-1}$ if necessary. Suppress the index and put $L=K_X+B+\lambda H$. Since $L$ is trivial on the ray, it descends as $L\sim_{\mathbb R,S}h^*D$ for a divisor $D$ on the contraction target. The surjectivity of $h$ and nefness of $L$ imply that $D$ is nef over $S$.
+
+In the divisorial case $D\sim_{\mathbb R,S}K_Y+h_*B+\lambda h_*H$. In the small case
+$$
+K_{X^+}+B^++\lambda H^+\sim_{\mathbb R,S}(h^+)^*D.
+$$
+The step is crepant for the boundary at the threshold. Thus the scaled pair remains LC, while the underlying variety is KLT by the perturbation argument. The same $\lambda$ works on the new model, proving the monotonicity.
+:::
+
+::: {#lem-26-7-5}
+## Existence of a supporting ray
+Suppose $(X,B)$ and $(X,B+C)$ are $\overline{\mathrm{KLT}}$, $K_X+B+C$ is nef over $S$ and $K_X+B$ is not. At
+$$
+t_0=\min\{t\ge0\mid K_X+B+tC\text{ is nef over }S\}
+$$
+some negative extremal ray of $K_X+B$ is orthogonal to $K_X+B+t_0C$.
+:::
+
+The lecture refers to Kawamata, Corollary 2.10.12. A polytope argument appears in [§26.10](26.10%20Polyhedral%20Decomposition.qmd#cor-26-10-2).
+
+::: {#rem-26-7-6}
+## Why enlarge the class of pairs?
+Let $h:X=\operatorname{Bl}_p\mathbb P^2\to\mathbb P^2$ have exceptional curve $E$. Take three distinct lines $L_i'$ through $p$, their strict transforms $L_i$, and a general smooth plane curve $D$ of degree at least three avoiding $p$. Set
+$$
+B=0,\qquad H=\tfrac23(L_1+L_2+L_3)+E+\tfrac12h^*D.
+$$
+The lines meet $E$ at separate points. Thus $(X,H)$ is DLT. Writing $\ell$ for a line class, we obtain
+$$
+\begin{aligned}
+K_X+H
+&=-3h^*\ell+E+2(h^*\ell-E)+E+\tfrac12h^*D\\
+&=\tfrac12h^*(D-2\ell).
+\end{aligned}
+$$
+This is nef. Since $K_X\cdot E=-1$ and $H\cdot E=1$, the threshold is $1$.
+
+On the plane $H'=\tfrac23\sum L_i'+\tfrac12D$. The pullback of $K_{\mathbb P^2}+H'$ is $K_X+H$, with coefficient one on $E$. Hence $p$ is an LC centre, yet the three lines through $p$ do not have simple normal crossings. The pushed-forward pair is LC and fails to be DLT. This is why the program uses $\overline{\mathrm{KLT}}$ at the threshold.
+:::
+
+## Nef chambers
+
+::: {#rem-26-7-7}
+## Wall crossing
+For a flip over $Y$, the pushforward $h^+_*:N_1(X^+/S)\to N_1(Y/S)$ is surjective with one-dimensional kernel. Put
+$$
+R^+=\ker h^+_*\cap\overline{\operatorname{NE}}(X^+/S).
+$$
+If $A$ is ample on $Y/S$, the projection formula gives
+$$
+(h^+)^*A\cdot\gamma=0\quad\Longleftrightarrow\quad
+h^+_*\gamma=0
+$$
+for effective curve classes in the closed cone. This exhibits $R^+$ as an extremal ray, now positive for $K_{X^+}+B^+$. Its dual face is $(h^+)^*\operatorname{Nef}(Y/S)$, the common wall of the old and new nef cones under strict transform.
+
+Scaling follows the segment from $K_X+B+H$ towards $K_X+B$. Even on a fixed segment one could encounter ever smaller chambers. Monotonicity of the thresholds alone does not prove termination.
+
+![The path from the initial nef class on the right towards the log canonical class on the left may cross increasingly narrow chambers.](figures/nef-chambers.png){width=760 fig-align="center"}
+:::
+
+::: {#rem-26-7-8}
+## Termination with big boundary
+For a $\mathbb Q$-factorial KLT pair with $B$ big over $S$, the BCHM termination statement applies to the MMP with scaling. The manuscript also mentions termination without scaling separately. The argument developed here concerns scaling.
+
+When $K_X+B$ is big over $S$, a small perturbation by an effective representative of its class reduces the existence of minimal and canonical models to the big-boundary case.
+:::
